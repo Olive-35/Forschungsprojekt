@@ -4,23 +4,25 @@
 
 The DPS (Delivery and Pickup Station) serves as the input/output point for the factory. It handles workpiece delivery to the factory and shipping of finished products. It includes an NFC reader/writer for workpiece tracking.
 
-**Module Type**: `DPS`  
+**Module Type**: `DPS`
 **Serial Number**: Cleaned variant of the SPS serial number
 
 ## Supported Commands
 
-| Command | Purpose | Metadata | Use Case |
-|---------|---------|----------|----------|
-| `DROP` | Deliver raw workpiece to factory | `StoreMetadata` (type, workpieceId) | Input new workpiece |
-| `PICK` | Ship finished workpiece | `DeliveryMetadata` (history) | Output completed product |
+| Command  | Purpose                          | Metadata                              | Use Case                 |
+| -------- | -------------------------------- | ------------------------------------- | ------------------------ |
+| `DROP` | Deliver raw workpiece to factory | `StoreMetadata` (type, workpieceId) | Input new workpiece      |
+| `PICK` | Ship finished workpiece          | `DeliveryMetadata` (history)        | Output completed product |
 
 ⚠️ **Note**: DPS has inverted logic compared to other modules:
+
 - `DROP` = **Input** to factory (module "drops" a new workpiece onto AGV)
 - `PICK` = **Output** from factory (module "picks" finished workpiece from AGV for delivery)
 
 ## MQTT Topics
 
 Standard module topics:
+
 - Subscribe: `module/v1/ff/<serial>/order`, `module/v1/ff/<serial>/instantAction`
 - Publish: `module/v1/ff/<serial>/state`, `module/v1/ff/<serial>/connection`, `module/v1/ff/<serial>/factsheet`
 
@@ -29,6 +31,7 @@ Standard module topics:
 ### Example 1: DROP (Input Raw Workpiece)
 
 **Command**:
+
 ```json
 {
   "timestamp": "2024-12-08T08:00:00.000Z",
@@ -47,12 +50,14 @@ Standard module topics:
 ```
 
 **Behavior**:
+
 1. Module reads NFC tag (if present)
 2. Places workpiece on FTS loading bay
 3. Writes workpiece metadata to NFC
 4. Activates status LED (green)
 
 **State Response** (Finished):
+
 ```json
 {
   "headerId": 10,
@@ -76,6 +81,7 @@ Standard module topics:
 ### Example 2: PICK (Output Finished Product)
 
 **Command**:
+
 ```json
 {
   "timestamp": "2024-12-08T08:30:00.000Z",
@@ -119,6 +125,7 @@ Standard module topics:
 ```
 
 **NFC Position Codes** (from metadata.workpiece.history):
+
 - `100` - DPS DROP (Input)
 - `200` - AIQS CHECK_QUALITY
 - `300` - HBW PICK (Storage retrieval)
@@ -129,12 +136,14 @@ Standard module topics:
 - `800` - DPS PICK (Output)
 
 **Behavior**:
+
 1. Module picks workpiece from FTS
 2. Writes complete history to NFC tag
 3. Outputs workpiece to delivery chute
 4. Activates status LED sequence
 
 **State Response** (Finished):
+
 ```json
 {
   "headerId": 15,
@@ -188,7 +197,8 @@ See [Module Commands](../04-message-structure.md) for the complete mapping of mo
 ## Hardware Details
 
 ### PLC I/O
-**Inputs**: Light barrier, NFC reader, camera for position detection  
+
+**Inputs**: Light barrier, NFC reader, camera for position detection
 **Outputs**: Conveyor motors (PWM), status LEDs (RGB), NFC writer
 
 ## Status LED Control
@@ -196,6 +206,7 @@ See [Module Commands](../04-message-structure.md) for the complete mapping of mo
 The DPS has RGB status LEDs that can be controlled via instant action:
 
 **Instant Action**:
+
 ```json
 {
   "serialNumber": "DPS001",
@@ -217,6 +228,7 @@ The DPS has RGB status LEDs that can be controlled via instant action:
 ## Calibration
 
 The DPS supports calibration of:
+
 - **Camera Position**: X/Y coordinates for different stations
 - **Color Sensor**: RGB thresholds
 - **Timing**: Conveyor and NFC operation timings
@@ -229,11 +241,14 @@ The DPS supports calibration of:
 ## Special Considerations
 
 ### Command Logic
+
 Unlike other modules where PICK takes from FTS and DROP places on FTS:
+
 - **DPS DROP**: Places NEW workpiece onto FTS (factory input)
 - **DPS PICK**: Takes FINISHED workpiece from FTS (factory output)
 
 ### NFC Tag Management
+
 - Raw workpieces may not have NFC tags initially
 - Tags are written during DROP operation
 - Complete history is written during PICK operation

@@ -57,6 +57,12 @@ ORDER_DESCRIPTIONS = {
     },
 }
 
+PROCESS_FINISHED_COMMANDS = {
+    "SVR3QL1089": {"DRILL": "Drilling"},
+    "SVR4H77011": {"CHECK_QUALITY": "Quality inspection"},
+    "SVR4H88474": {"MILL": "Milling"},
+}
+
 EVENT_COLUMNS = [
     "case_id",
     "activity",
@@ -162,11 +168,15 @@ def _module_completion_activity(
             return "Finished workpiece shipped from the DPS", "COMPLETE"
         return None
 
+    process_name = PROCESS_FINISHED_COMMANDS.get(serial, {}).get(command)
+    if process_name:
+        return f"{process_name} completed", "COMPLETE"
+
     process_name = MODULE_LABELS[serial][1]
     if command == "PICK":
         return f"{process_name} started", "START"
     if command == "DROP":
-        return f"{process_name} completed", "COMPLETE"
+        return f"Workpiece picked up by the FTS after {process_name.lower()}", "COMPLETE"
     return None
 
 
@@ -180,6 +190,22 @@ def _transport_end_activity(origin: str | None, destination: str | None) -> str:
     origin_label = _location_label(origin)
     destination_label = _location_label(destination)
     return f"Transport arrived at {destination_label} from {origin_label}"
+
+
+def _empty_transport_start_activity(
+    origin: str | None, destination: str | None
+) -> str:
+    origin_label = _location_label(origin)
+    destination_label = _location_label(destination)
+    return f"Empty transport departed from {origin_label} to {destination_label}"
+
+
+def _empty_transport_end_activity(
+    origin: str | None, destination: str | None
+) -> str:
+    origin_label = _location_label(origin)
+    destination_label = _location_label(destination)
+    return f"Empty transport arrived at {destination_label} from {origin_label}"
 
 
 def _load_objects(payload: dict[str, Any]) -> list[dict[str, Any]]:
@@ -241,7 +267,7 @@ def build_filtered_event_log(
     case_id: str,
     order_to_workpiece: dict[str, str],
 ) -> pd.DataFrame:
-    """Create normalized module events and per-workpiece FTS movement events."""
+    """Create normalized module events and loaded/empty FTS movement events."""
     events: list[dict[str, Any]] = []
     fts_driving: dict[str, bool] = {}
     fts_last_location: dict[str, str] = {}
@@ -364,7 +390,7 @@ def build_filtered_event_log(
                             for item in _load_objects(payload)
                             if _find_value(item, "loadId")
                         ]
-                        if workpieces:
+                        if workpieces or origin:
                             trip_number += 1
                             route: list[str] = []
                             trip = {
@@ -373,6 +399,9 @@ def build_filtered_event_log(
                                 "route": route,
                                 "last_route_location": origin,
                                 "workpieces": workpieces,
+                                "empty_transport": not workpieces,
+                                "start_record": record,
+                                "start_payload": payload,
                                 "start_events": [],
                                 "start_order_id": _find_value(payload, "orderId"),
                                 "arrival_record": None,
@@ -425,14 +454,15 @@ def build_filtered_event_log(
                             and _location_label(trip["origin"])
                             == _location_label(destination)
                         ):
-                            start_event_ids = {
-                                id(event) for event in trip["start_events"]
-                            }
-                            events[:] = [
-                                event
-                                for event in events
-                                if id(event) not in start_event_ids
-                            ]
+                            if trip["start_events"]:
+                                start_event_ids = {
+                                    id(event) for event in trip["start_events"]
+                                }
+                                events[:] = [
+                                    event
+                                    for event in events
+                                    if id(event) not in start_event_ids
+                                ]
                             arrived_ids: set[str] = set()
                         else:
                             trip["route"][:] = [
@@ -451,6 +481,45 @@ def build_filtered_event_log(
                                     start_event["activity"] = _transport_start_activity(
                                         trip["origin"], destination
                                     )
+                        if trip["empty_transport"]:
+                            if (
+                                _location_label(trip["origin"])
+                                != _location_label(destination)
+                                or trip["route"]
+                            ):
+                                start_record = trip["start_record"]
+                                start_payload = trip["start_payload"]
+                                add_event(
+                                    start_record,
+                                    start_payload,
+                                    _empty_transport_start_activity(
+                                        trip["origin"], destination
+                                    ),
+                                    "START",
+                                    resource,
+                                    trip_id=trip["trip_id"],
+                                    origin=_location_label(trip["origin"]),
+                                    destination=_location_label(destination),
+                                    route=trip["route"],
+                                    order_id=trip["start_order_id"],
+                                )
+                                add_event(
+                                    end_record,
+                                    end_payload,
+                                    _empty_transport_end_activity(
+                                        trip["origin"], destination
+                                    ),
+                                    "COMPLETE",
+                                    resource,
+                                    trip_id=trip["trip_id"],
+                                    origin=_location_label(trip["origin"]),
+                                    destination=_location_label(destination),
+                                    route=trip["route"],
+                                    order_id=(
+                                        trip["start_order_id"]
+                                        or _find_value(end_payload, "orderId")
+                                    ),
+                                )
                         for load in trip["workpieces"]:
                             piece_id = _find_value(load, "loadId")
                             if piece_id not in arrived_ids:
