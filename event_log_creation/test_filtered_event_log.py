@@ -93,6 +93,7 @@ class FilteredEventLogTests(unittest.TestCase):
                     "driving": False,
                     "lastNodeId": "HBW",
                     "waitingForLoadHandling": True,
+                    "load": [{"loadId": "workpiece-picked-at-HBW"}],
                 },
                 4,
             ),

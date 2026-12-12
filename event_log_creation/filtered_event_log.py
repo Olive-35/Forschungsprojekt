@@ -288,6 +288,7 @@ def build_filtered_event_log(
         destination: str | None = None,
         route: list[str] | None = None,
         order_id: str | None = None,
+        include_payload_workpiece: bool = True,
     ) -> None:
         timestamp = _event_time(record, payload, action)
         if pd.isna(timestamp):
@@ -302,10 +303,20 @@ def build_filtered_event_log(
                 "source_topic": record["topic"],
                 "lifecycle": lifecycle,
                 "order_id": order_id or _find_value(payload, "orderId"),
-                "workpiece_id": piece_id or _workpiece_id(payload, order_to_workpiece),
+                "workpiece_id": piece_id
+                if piece_id is not None
+                else (
+                    _workpiece_id(payload, order_to_workpiece)
+                    if include_payload_workpiece
+                    else None
+                ),
                 "workpiece_type": piece_type
-                or _find_value(event_payload, "type")
-                or _find_value(event_payload, "loadType"),
+                or (
+                    _find_value(event_payload, "type")
+                    or _find_value(event_payload, "loadType")
+                    if include_payload_workpiece
+                    else None
+                ),
                 "source_line": record.get("_source_line"),
                 "details": json.dumps(
                     event_payload, ensure_ascii=False, separators=(",", ":")
@@ -502,6 +513,7 @@ def build_filtered_event_log(
                                     destination=_location_label(destination),
                                     route=trip["route"],
                                     order_id=trip["start_order_id"],
+                                    include_payload_workpiece=False,
                                 )
                                 add_event(
                                     end_record,
@@ -519,6 +531,7 @@ def build_filtered_event_log(
                                         trip["start_order_id"]
                                         or _find_value(end_payload, "orderId")
                                     ),
+                                    include_payload_workpiece=False,
                                 )
                         for load in trip["workpieces"]:
                             piece_id = _find_value(load, "loadId")

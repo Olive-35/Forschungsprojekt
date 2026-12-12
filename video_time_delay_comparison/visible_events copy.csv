@@ -1,0 +1,271 @@
+﻿Occurrence;Event group;Event label;Expected video time;Real video time;Event name (filtered event log);Event log timestamp (UTC);Elapsed log time (s);Origin;Destination;Resource;FTS trip ID;Workpiece ID;Workpiece type;Source line(s)
+1;DPS;Raw workpiece handed over to the FTS;00:54.141;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:03:26.237019 UTC;33,529019;;;SVR4H92774;;04fe8eca341290;BLUE;[208,211]
+1;Transport;Transport departed;00:55.435;;Transport departed from DPS to HBW;2026-07-08 08:03:27.531354 UTC;34,823354;DPS;HBW;1mO4;1mO4:2;04fe8eca341290;BLUE;227
+1;Transport;Transport arrived;01:06.296;;Transport arrived at HBW from DPS;2026-07-08 08:03:38.391792 UTC;45,683792;DPS;HBW;1mO4;1mO4:2;04fe8eca341290;BLUE;296
+1;HBW;Workpiece stored;01:23.495;;Workpiece stored in the HBW;2026-07-08 08:03:55.591000 UTC;62,883;;;SVR4H73901;;04fe8eca341290;BLUE;357
+1;HBW;Workpiece retrieved;02:33.652;;Workpiece retrieved from the HBW;2026-07-08 08:05:05.748000 UTC;133,04;;;SVR4H73901;;04fe8eca341290;BLUE;638
+1;Transport;Transport departed;02:33.998;;Transport departed from HBW to DPS;2026-07-08 08:05:06.094195 UTC;133,386195;HBW;DPS;1mO4;1mO4:4;04fe8eca341290;BLUE;660
+1;Transport;Transport arrived;02:45.414;;Transport arrived at DPS from HBW;2026-07-08 08:05:17.509548 UTC;144,801548;HBW;DPS;1mO4;1mO4:4;04fe8eca341290;BLUE;722
+2;DPS;Raw workpiece handed over to the FTS;02:59.471;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:05:31.566658 UTC;158,858658;;;SVR4H92774;;045b27aad87280;RED;[780,783]
+1;Transport;Transport departed;03:00.802;;Transport departed from DPS to Drill;2026-07-08 08:05:32.897999 UTC;160,189999;DPS;Drill;1mO4;1mO4:5;04fe8eca341290;BLUE;801
+2;Transport;Transport departed;03:00.802;;Transport departed from DPS to Drill;2026-07-08 08:05:32.897999 UTC;160,189999;DPS;Drill;1mO4;1mO4:5;045b27aad87280;RED;801
+1;Transport;Transport arrived;03:15.910;;Transport arrived at Drill from DPS;2026-07-08 08:05:48.005737 UTC;175,297737;DPS;Drill;1mO4;1mO4:5;04fe8eca341290;BLUE;893
+2;Transport;Transport arrived;03:15.910;;Transport arrived at Drill from DPS;2026-07-08 08:05:48.005737 UTC;175,297737;DPS;Drill;1mO4;1mO4:5;045b27aad87280;RED;893
+1;Drilling;Drilling started;03:26.917;;Drilling started;2026-07-08 08:05:59.013000 UTC;186,305;;;SVR3QL1089;;04fe8eca341290;;940
+1;Transport;Transport departed;03:27.157;;Transport departed from Drill to HBW;2026-07-08 08:05:59.253137 UTC;186,545137;Drill;HBW;1mO4;1mO4:6;045b27aad87280;RED;959
+1;Drilling;Drilling completed;03:35.861;;Drilling completed;2026-07-08 08:06:07.957000 UTC;195,249;;;SVR3QL1089;;04fe8eca341290;;1015
+1;Transport;Transport arrived;03:44.824;;Transport arrived at HBW from Drill;2026-07-08 08:06:16.919764 UTC;204,211764;Drill;HBW;1mO4;1mO4:6;045b27aad87280;RED;1084
+2;HBW;Workpiece stored;04:01.574;;Workpiece stored in the HBW;2026-07-08 08:06:33.670000 UTC;220,962;;;SVR4H73901;;045b27aad87280;RED;1147
+1;Empty transport;Empty transport departed;04:01.805;;Empty transport departed from HBW to Drill;2026-07-08 08:06:33.900644 UTC;221,192644;HBW;Drill;1mO4;1mO4:7;;;1171
+1;Empty transport;Empty transport arrived;04:17.225;;Empty transport arrived at Drill from HBW;2026-07-08 08:06:49.321059 UTC;236,613059;HBW;Drill;1mO4;1mO4:7;;;1275
+1;FTS handover;Workpiece picked up by the FTS after drilling;04:26.878;;Workpiece picked up by the FTS after drilling;2026-07-08 08:06:58.974000 UTC;246,266;;;SVR3QL1089;;04fe8eca341290;;1320
+1;Transport;Transport departed;04:27.464;;Transport departed from Drill to DPS;2026-07-08 08:06:59.559633 UTC;246,851633;Drill;DPS;1mO4;1mO4:8;04fe8eca341290;BLUE;1338
+1;Transport;Transport arrived;04:40.878;;Transport arrived at DPS from Drill;2026-07-08 08:07:12.974246 UTC;260,266246;Drill;DPS;1mO4;1mO4:8;04fe8eca341290;BLUE;1417
+3;DPS;Raw workpiece handed over to the FTS;04:54.786;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:07:26.881879 UTC;274,173879;;;SVR4H92774;;04a08eca341290;RED;[1463,1475]
+2;Transport;Transport departed;04:56.353;;Transport departed from DPS to HBW;2026-07-08 08:07:28.449061 UTC;275,741061;DPS;HBW;1mO4;1mO4:9;04fe8eca341290;BLUE;1499
+3;Transport;Transport departed;04:56.353;;Transport departed from DPS to HBW;2026-07-08 08:07:28.449061 UTC;275,741061;DPS;HBW;1mO4;1mO4:9;04a08eca341290;RED;1499
+2;Transport;Transport arrived;05:06.591;;Transport arrived at HBW from DPS;2026-07-08 08:07:38.686589 UTC;285,978589;DPS;HBW;1mO4;1mO4:9;04fe8eca341290;BLUE;1549
+3;Transport;Transport arrived;05:06.591;;Transport arrived at HBW from DPS;2026-07-08 08:07:38.686589 UTC;285,978589;DPS;HBW;1mO4;1mO4:9;04a08eca341290;RED;1549
+2;HBW;Workpiece retrieved;05:46.501;;Workpiece retrieved from the HBW;2026-07-08 08:08:18.597000 UTC;325,889;;;SVR4H73901;;045b27aad87280;RED;1703
+1;Transport;Transport departed;05:46.721;;Transport departed from HBW to Mill;2026-07-08 08:08:18.816698 UTC;326,108698;HBW;Mill;1mO4;1mO4:10;04fe8eca341290;BLUE;1722
+2;Transport;Transport departed;05:46.721;;Transport departed from HBW to Mill;2026-07-08 08:08:18.816698 UTC;326,108698;HBW;Mill;1mO4;1mO4:10;045b27aad87280;RED;1722
+3;Transport;Transport departed;05:46.721;;Transport departed from HBW to Mill;2026-07-08 08:08:18.816698 UTC;326,108698;HBW;Mill;1mO4;1mO4:10;04a08eca341290;RED;1722
+1;Transport;Transport arrived;05:58.335;;Transport arrived at Mill from HBW;2026-07-08 08:08:30.430869 UTC;337,722869;HBW;Mill;1mO4;1mO4:10;04fe8eca341290;BLUE;1787
+2;Transport;Transport arrived;05:58.335;;Transport arrived at Mill from HBW;2026-07-08 08:08:30.430869 UTC;337,722869;HBW;Mill;1mO4;1mO4:10;045b27aad87280;RED;1787
+3;Transport;Transport arrived;05:58.335;;Transport arrived at Mill from HBW;2026-07-08 08:08:30.430869 UTC;337,722869;HBW;Mill;1mO4;1mO4:10;04a08eca341290;RED;1787
+1;Milling;Milling started;06:08.560;;Milling started;2026-07-08 08:08:40.656000 UTC;347,948;;;SVR4H88474;;04fe8eca341290;;1819
+1;Transport;Transport departed;06:08.857;;Transport departed from Mill to HBW;2026-07-08 08:08:40.952810 UTC;348,24481;Mill;HBW;1mO4;1mO4:11;045b27aad87280;RED;1841
+2;Transport;Transport departed;06:08.857;;Transport departed from Mill to HBW;2026-07-08 08:08:40.952810 UTC;348,24481;Mill;HBW;1mO4;1mO4:11;04a08eca341290;RED;1841
+1;Milling;Milling completed;06:17.502;;Milling completed;2026-07-08 08:08:49.598000 UTC;356,89;;;SVR4H88474;;04fe8eca341290;;1896
+1;Transport;Transport arrived;06:18.432;;Transport arrived at HBW from Mill;2026-07-08 08:08:50.528194 UTC;357,820194;Mill;HBW;1mO4;1mO4:11;045b27aad87280;RED;1904
+2;Transport;Transport arrived;06:18.432;;Transport arrived at HBW from Mill;2026-07-08 08:08:50.528194 UTC;357,820194;Mill;HBW;1mO4;1mO4:11;04a08eca341290;RED;1904
+3;HBW;Workpiece stored;06:35.579;;Workpiece stored in the HBW;2026-07-08 08:09:07.675000 UTC;374,967;;;SVR4H73901;;04a08eca341290;RED;1964
+2;Transport;Transport departed;06:35.806;;Transport departed from HBW to DPS;2026-07-08 08:09:07.902016 UTC;375,194016;HBW;DPS;1mO4;1mO4:12;045b27aad87280;RED;1988
+2;Transport;Transport arrived;06:46.785;;Transport arrived at DPS from HBW;2026-07-08 08:09:18.881477 UTC;386,173477;HBW;DPS;1mO4;1mO4:12;045b27aad87280;RED;2057
+4;DPS;Raw workpiece handed over to the FTS;07:00.757;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:09:32.852651 UTC;400,144651;;;SVR4H92774;;048a26aad87280;WHITE;[2115,2118]
+1;Transport;Transport departed;07:02.087;;Transport departed from DPS to Mill;2026-07-08 08:09:34.182949 UTC;401,474949;DPS;Mill;1mO4;1mO4:13;048a26aad87280;WHITE;2136
+2;Transport;Transport departed;07:02.087;;Transport departed from DPS to Mill;2026-07-08 08:09:34.182949 UTC;401,474949;DPS;Mill;1mO4;1mO4:13;045b27aad87280;RED;2136
+1;Transport;Transport arrived;07:13.768;;Transport arrived at Mill from DPS;2026-07-08 08:09:45.864058 UTC;413,156058;DPS;Mill;1mO4;1mO4:13;048a26aad87280;WHITE;2212
+2;Transport;Transport arrived;07:13.768;;Transport arrived at Mill from DPS;2026-07-08 08:09:45.864058 UTC;413,156058;DPS;Mill;1mO4;1mO4:13;045b27aad87280;RED;2212
+1;FTS handover;Workpiece picked up by the FTS after milling;07:22.679;;Workpiece picked up by the FTS after milling;2026-07-08 08:09:54.775000 UTC;422,067;;;SVR4H88474;;04fe8eca341290;;2240
+2;Milling;Milling started;07:34.629;;Milling started;2026-07-08 08:10:06.725000 UTC;434,017;;;SVR4H88474;;045b27aad87280;;2320
+3;Transport;Transport departed;07:34.939;;Transport departed from Mill to HBW;2026-07-08 08:10:07.034864 UTC;434,326864;Mill;HBW;1mO4;1mO4:15;048a26aad87280;WHITE;2342
+4;Transport;Transport departed;07:34.939;;Transport departed from Mill to HBW;2026-07-08 08:10:07.034864 UTC;434,326864;Mill;HBW;1mO4;1mO4:15;04fe8eca341290;BLUE;2342
+2;Milling;Milling completed;07:43.621;;Milling completed;2026-07-08 08:10:15.717000 UTC;443,009;;;SVR4H88474;;045b27aad87280;;2397
+3;Transport;Transport arrived;07:44.798;;Transport arrived at HBW from Mill;2026-07-08 08:10:16.893855 UTC;444,185855;Mill;HBW;1mO4;1mO4:15;048a26aad87280;WHITE;2411
+4;Transport;Transport arrived;07:44.798;;Transport arrived at HBW from Mill;2026-07-08 08:10:16.893855 UTC;444,185855;Mill;HBW;1mO4;1mO4:15;04fe8eca341290;BLUE;2411
+4;HBW;Workpiece stored;08:01.519;;Workpiece stored in the HBW;2026-07-08 08:10:33.615000 UTC;460,907;;;SVR4H73901;;048a26aad87280;WHITE;2479
+3;HBW;Workpiece retrieved;09:10.657;;Workpiece retrieved from the HBW;2026-07-08 08:11:42.753000 UTC;530,045;;;SVR4H73901;;048a26aad87280;RED;2728
+1;Transport;Transport departed;09:11.230;;Transport departed from HBW to AIQS;2026-07-08 08:11:43.326310 UTC;530,61831;HBW;AIQS;1mO4;1mO4:17;04a08eca341290;RED;2759
+2;Transport;Transport departed;09:11.230;;Transport departed from HBW to AIQS;2026-07-08 08:11:43.326310 UTC;530,61831;HBW;AIQS;1mO4;1mO4:17;04fe8eca341290;BLUE;2759
+1;Transport;Transport arrived;09:24.210;;Transport arrived at AIQS from HBW;2026-07-08 08:11:56.305859 UTC;543,597859;HBW;AIQS;1mO4;1mO4:17;04a08eca341290;RED;2820
+2;Transport;Transport arrived;09:24.210;;Transport arrived at AIQS from HBW;2026-07-08 08:11:56.305859 UTC;543,597859;HBW;AIQS;1mO4;1mO4:17;04fe8eca341290;BLUE;2820
+1;Quality inspection;Quality inspection started;09:32.338;;Quality inspection started;2026-07-08 08:12:04.434000 UTC;551,726;;;SVR4H77011;;04fe8eca341290;BLUE;2861
+1;Transport;Transport departed;09:32.831;;Transport departed from AIQS to Mill;2026-07-08 08:12:04.926772 UTC;552,218772;AIQS;Mill;1mO4;1mO4:18;04a08eca341290;RED;2881
+1;Quality inspection;Quality inspection completed;09:39.392;;Quality inspection completed;2026-07-08 08:12:11.488396 UTC;558,780396;;;SVR4H77011;;04fe8eca341290;;2930
+2;Quality inspection;Quality inspection completed;09:41.297;;Quality inspection completed;2026-07-08 08:12:13.393000 UTC;560,685;;;SVR4H77011;;04fe8eca341290;BLUE;2958
+1;Transport;Transport arrived;09:45.124;;Transport arrived at Mill from AIQS;2026-07-08 08:12:17.220290 UTC;564,51229;AIQS;Mill;1mO4;1mO4:18;04a08eca341290;RED;2976
+2;FTS handover;Workpiece picked up by the FTS after milling;09:53.552;;Workpiece picked up by the FTS after milling;2026-07-08 08:12:25.648000 UTC;572,94;;;SVR4H88474;;045b27aad87280;;3003
+1;Transport;Transport departed;09:53.730;;Transport departed from Mill to DPS;2026-07-08 08:12:25.826025 UTC;573,118025;Mill;DPS;1mO4;1mO4:19;04a08eca341290;RED;3021
+2;Transport;Transport departed;09:53.730;;Transport departed from Mill to DPS;2026-07-08 08:12:25.826025 UTC;573,118025;Mill;DPS;1mO4;1mO4:19;045b27aad87280;RED;3021
+1;Transport;Transport arrived;10:05.476;;Transport arrived at DPS from Mill;2026-07-08 08:12:37.572122 UTC;584,864122;Mill;DPS;1mO4;1mO4:19;04a08eca341290;RED;3105
+2;Transport;Transport arrived;10:05.476;;Transport arrived at DPS from Mill;2026-07-08 08:12:37.572122 UTC;584,864122;Mill;DPS;1mO4;1mO4:19;045b27aad87280;RED;3105
+5;DPS;Raw workpiece handed over to the FTS;10:20.286;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:12:52.382083 UTC;599,674083;;;SVR4H92774;;048eb37adb7281;WHITE;[3151,3154]
+3;Transport;Transport departed;10:21.674;;Transport departed from DPS to Mill;2026-07-08 08:12:53.769839 UTC;601,061839;DPS;Mill;1mO4;1mO4:20;04a08eca341290;RED;3169
+4;Transport;Transport departed;10:21.674;;Transport departed from DPS to Mill;2026-07-08 08:12:53.769839 UTC;601,061839;DPS;Mill;1mO4;1mO4:20;048eb37adb7281;WHITE;3169
+5;Transport;Transport departed;10:21.674;;Transport departed from DPS to Mill;2026-07-08 08:12:53.769839 UTC;601,061839;DPS;Mill;1mO4;1mO4:20;045b27aad87280;RED;3169
+3;Transport;Transport arrived;10:34.792;;Transport arrived at Mill from DPS;2026-07-08 08:13:06.887796 UTC;614,179796;DPS;Mill;1mO4;1mO4:20;04a08eca341290;RED;3250
+4;Transport;Transport arrived;10:34.792;;Transport arrived at Mill from DPS;2026-07-08 08:13:06.887796 UTC;614,179796;DPS;Mill;1mO4;1mO4:20;048eb37adb7281;WHITE;3250
+5;Transport;Transport arrived;10:34.792;;Transport arrived at Mill from DPS;2026-07-08 08:13:06.887796 UTC;614,179796;DPS;Mill;1mO4;1mO4:20;045b27aad87280;RED;3250
+3;Milling;Milling started;10:44.586;;Milling started;2026-07-08 08:13:16.682000 UTC;623,974;;;SVR4H88474;;04a08eca341290;;3296
+5;Transport;Transport departed;10:44.936;;Transport departed from Mill to HBW;2026-07-08 08:13:17.032396 UTC;624,324396;Mill;HBW;1mO4;1mO4:21;048eb37adb7281;WHITE;3318
+6;Transport;Transport departed;10:44.936;;Transport departed from Mill to HBW;2026-07-08 08:13:17.032396 UTC;624,324396;Mill;HBW;1mO4;1mO4:21;045b27aad87280;RED;3318
+3;Milling;Milling completed;10:54.539;;Milling completed;2026-07-08 08:13:26.635000 UTC;633,927;;;SVR4H88474;;04a08eca341290;;3368
+5;Transport;Transport arrived;10:54.675;;Transport arrived at HBW from Mill;2026-07-08 08:13:26.770653 UTC;634,062653;Mill;HBW;1mO4;1mO4:21;048eb37adb7281;WHITE;3374
+6;Transport;Transport arrived;10:54.675;;Transport arrived at HBW from Mill;2026-07-08 08:13:26.770653 UTC;634,062653;Mill;HBW;1mO4;1mO4:21;045b27aad87280;RED;3374
+4;HBW;Workpiece retrieved;11:34.663;;Workpiece retrieved from the HBW;2026-07-08 08:14:06.759000 UTC;674,051;;;SVR4H73901;;048a26aad87280;WHITE;3520
+3;Transport;Transport departed;11:34.888;;Transport departed from HBW to AIQS;2026-07-08 08:14:06.984319 UTC;674,276319;HBW;AIQS;1mO4;1mO4:22;048a26aad87280;WHITE;3542
+4;Transport;Transport departed;11:34.888;;Transport departed from HBW to AIQS;2026-07-08 08:14:06.984319 UTC;674,276319;HBW;AIQS;1mO4;1mO4:22;048eb37adb7281;WHITE;3542
+5;Transport;Transport departed;11:34.888;;Transport departed from HBW to AIQS;2026-07-08 08:14:06.984319 UTC;674,276319;HBW;AIQS;1mO4;1mO4:22;045b27aad87280;RED;3542
+3;Transport;Transport arrived;11:48.182;;Transport arrived at AIQS from HBW;2026-07-08 08:14:20.278083 UTC;687,570083;HBW;AIQS;1mO4;1mO4:22;048a26aad87280;WHITE;3617
+4;Transport;Transport arrived;11:48.182;;Transport arrived at AIQS from HBW;2026-07-08 08:14:20.278083 UTC;687,570083;HBW;AIQS;1mO4;1mO4:22;048eb37adb7281;WHITE;3617
+5;Transport;Transport arrived;11:48.182;;Transport arrived at AIQS from HBW;2026-07-08 08:14:20.278083 UTC;687,570083;HBW;AIQS;1mO4;1mO4:22;045b27aad87280;RED;3617
+2;Quality inspection;Quality inspection started;11:56.331;;Quality inspection started;2026-07-08 08:14:28.427000 UTC;695,719;;;SVR4H77011;;045b27aad87280;RED;3659
+1;Transport;Transport departed;11:56.576;;Transport departed from AIQS to HBW;2026-07-08 08:14:28.672253 UTC;695,964253;AIQS;HBW;1mO4;1mO4:23;048a26aad87280;WHITE;3681
+2;Transport;Transport departed;11:56.576;;Transport departed from AIQS to HBW;2026-07-08 08:14:28.672253 UTC;695,964253;AIQS;HBW;1mO4;1mO4:23;048eb37adb7281;WHITE;3681
+3;Quality inspection;Quality inspection completed;12:03.260;;Quality inspection completed;2026-07-08 08:14:35.356084 UTC;702,648084;;;SVR4H77011;;045b27aad87280;;3728
+4;Quality inspection;Quality inspection completed;12:05.271;;Quality inspection completed;2026-07-08 08:14:37.367000 UTC;704,659;;;SVR4H77011;;045b27aad87280;RED;3736
+1;Transport;Transport arrived;12:08.241;;Transport arrived at HBW from AIQS;2026-07-08 08:14:40.336624 UTC;707,628624;AIQS;HBW;1mO4;1mO4:23;048a26aad87280;WHITE;3749
+2;Transport;Transport arrived;12:08.241;;Transport arrived at HBW from AIQS;2026-07-08 08:14:40.336624 UTC;707,628624;AIQS;HBW;1mO4;1mO4:23;048eb37adb7281;WHITE;3749
+5;HBW;Workpiece stored;12:25.589;;Workpiece stored in the HBW;2026-07-08 08:14:57.685000 UTC;724,977;;;SVR4H73901;;048eb37adb7281;WHITE;3811
+4;Transport;Transport departed;12:26.084;;Transport departed from HBW to Mill;2026-07-08 08:14:58.179764 UTC;725,471764;HBW;Mill;1mO4;1mO4:24;048a26aad87280;WHITE;3845
+4;Transport;Transport arrived;12:35.263;;Transport arrived at Mill from HBW;2026-07-08 08:15:07.358842 UTC;734,650842;HBW;Mill;1mO4;1mO4:24;048a26aad87280;WHITE;3893
+3;FTS handover;Workpiece picked up by the FTS after milling;12:43.641;;Workpiece picked up by the FTS after milling;2026-07-08 08:15:15.737000 UTC;743,029;;;SVR4H88474;;04a08eca341290;;3934
+3;Transport;Transport departed;12:43.857;;Transport departed from Mill to DPS;2026-07-08 08:15:15.952659 UTC;743,244659;Mill;DPS;1mO4;1mO4:25;048a26aad87280;WHITE;3952
+4;Transport;Transport departed;12:43.857;;Transport departed from Mill to DPS;2026-07-08 08:15:15.952659 UTC;743,244659;Mill;DPS;1mO4;1mO4:25;04a08eca341290;RED;3952
+3;Transport;Transport arrived;12:57.437;;Transport arrived at DPS from Mill;2026-07-08 08:15:29.533356 UTC;756,825356;Mill;DPS;1mO4;1mO4:25;048a26aad87280;WHITE;4035
+4;Transport;Transport arrived;12:57.437;;Transport arrived at DPS from Mill;2026-07-08 08:15:29.533356 UTC;756,825356;Mill;DPS;1mO4;1mO4:25;04a08eca341290;RED;4035
+6;DPS;Raw workpiece handed over to the FTS;13:11.283;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:15:43.379247 UTC;770,671247;;;SVR4H92774;;04a226aad87280;BLUE;[4091,4094]
+3;Transport;Transport departed;13:13.523;;Transport departed from DPS to Drill;2026-07-08 08:15:45.619480 UTC;772,91148;DPS;Drill;1mO4;1mO4:26;048a26aad87280;WHITE;4112
+4;Transport;Transport departed;13:13.523;;Transport departed from DPS to Drill;2026-07-08 08:15:45.619480 UTC;772,91148;DPS;Drill;1mO4;1mO4:26;04a226aad87280;BLUE;4112
+5;Transport;Transport departed;13:13.523;;Transport departed from DPS to Drill;2026-07-08 08:15:45.619480 UTC;772,91148;DPS;Drill;1mO4;1mO4:26;04a08eca341290;RED;4112
+3;Transport;Transport arrived;13:27.100;;Transport arrived at Drill from DPS;2026-07-08 08:15:59.195577 UTC;786,487577;DPS;Drill;1mO4;1mO4:26;048a26aad87280;WHITE;4203
+4;Transport;Transport arrived;13:27.100;;Transport arrived at Drill from DPS;2026-07-08 08:15:59.195577 UTC;786,487577;DPS;Drill;1mO4;1mO4:26;04a226aad87280;BLUE;4203
+5;Transport;Transport arrived;13:27.100;;Transport arrived at Drill from DPS;2026-07-08 08:15:59.195577 UTC;786,487577;DPS;Drill;1mO4;1mO4:26;04a08eca341290;RED;4203
+2;Drilling;Drilling started;13:38.043;;Drilling started;2026-07-08 08:16:10.139000 UTC;797,431;;;SVR3QL1089;;048a26aad87280;;4235
+1;Transport;Transport departed;13:38.359;;Transport departed from Drill to AIQS;2026-07-08 08:16:10.455129 UTC;797,747129;Drill;AIQS;1mO4;1mO4:27;04a226aad87280;BLUE;4257
+2;Transport;Transport departed;13:38.359;;Transport departed from Drill to AIQS;2026-07-08 08:16:10.455129 UTC;797,747129;Drill;AIQS;1mO4;1mO4:27;04a08eca341290;RED;4257
+2;Drilling;Drilling completed;13:46.980;;Drilling completed;2026-07-08 08:16:19.076000 UTC;806,368;;;SVR3QL1089;;048a26aad87280;;4330
+1;Transport;Transport arrived;13:50.120;;Transport arrived at AIQS from Drill;2026-07-08 08:16:22.215949 UTC;809,507949;Drill;AIQS;1mO4;1mO4:27;04a226aad87280;BLUE;4342
+2;Transport;Transport arrived;13:50.120;;Transport arrived at AIQS from Drill;2026-07-08 08:16:22.215949 UTC;809,507949;Drill;AIQS;1mO4;1mO4:27;04a08eca341290;RED;4342
+3;Quality inspection;Quality inspection started;13:58.369;;Quality inspection started;2026-07-08 08:16:30.465000 UTC;817,757;;;SVR4H77011;;04a08eca341290;RED;4384
+3;Transport;Transport departed;13:58.679;;Transport departed from AIQS to HBW;2026-07-08 08:16:30.774965 UTC;818,066965;AIQS;HBW;1mO4;1mO4:28;04a226aad87280;BLUE;4406
+5;Quality inspection;Quality inspection completed;14:05.246;;Quality inspection completed;2026-07-08 08:16:37.341574 UTC;824,633574;;;SVR4H77011;;04a08eca341290;;4465
+6;Quality inspection;Quality inspection completed;14:07.307;;Quality inspection completed;2026-07-08 08:16:39.403000 UTC;826,695;;;SVR4H77011;;04a08eca341290;RED;4473
+3;Transport;Transport arrived;14:10.485;;Transport arrived at HBW from AIQS;2026-07-08 08:16:42.581279 UTC;829,873279;AIQS;HBW;1mO4;1mO4:28;04a226aad87280;BLUE;4486
+5;HBW;Workpiece retrieved;14:50.662;;Workpiece retrieved from the HBW;2026-07-08 08:17:22.758000 UTC;870,05;;;SVR4H73901;;048eb37adb7281;WHITE;4621
+6;HBW;Workpiece stored;15:14.651;;Workpiece stored in the HBW;2026-07-08 08:17:46.747000 UTC;894,039;;;SVR4H73901;;04a226aad87280;BLUE;4740
+1;Transport;Transport departed;15:14.781;;Transport departed from HBW to Drill;2026-07-08 08:17:46.877385 UTC;894,169385;HBW;Drill;1mO4;1mO4:30;048eb37adb7281;WHITE;4761
+1;Transport;Transport arrived;15:32.418;;Transport arrived at Drill from HBW;2026-07-08 08:18:04.513895 UTC;911,805895;HBW;Drill;1mO4;1mO4:30;048eb37adb7281;WHITE;4870
+2;FTS handover;Workpiece picked up by the FTS after drilling;15:41.915;;Workpiece picked up by the FTS after drilling;2026-07-08 08:18:14.011000 UTC;921,303;;;SVR3QL1089;;048a26aad87280;;4909
+2;Transport;Transport departed;15:42.301;;Transport departed from Drill to DPS;2026-07-08 08:18:14.396825 UTC;921,688825;Drill;DPS;1mO4;1mO4:31;048eb37adb7281;WHITE;4924
+3;Transport;Transport departed;15:42.301;;Transport departed from Drill to DPS;2026-07-08 08:18:14.396825 UTC;921,688825;Drill;DPS;1mO4;1mO4:31;048a26aad87280;WHITE;4924
+2;Transport;Transport arrived;15:55.740;;Transport arrived at DPS from Drill;2026-07-08 08:18:27.836225 UTC;935,128225;Drill;DPS;1mO4;1mO4:31;048eb37adb7281;WHITE;5005
+3;Transport;Transport arrived;15:55.740;;Transport arrived at DPS from Drill;2026-07-08 08:18:27.836225 UTC;935,128225;Drill;DPS;1mO4;1mO4:31;048a26aad87280;WHITE;5005
+7;DPS;Raw workpiece handed over to the FTS;16:09.596;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:18:41.691527 UTC;948,983527;;;SVR4H92774;;04a326aad87280;BLUE;[5052,5061]
+6;Transport;Transport departed;16:10.972;;Transport departed from DPS to Drill;2026-07-08 08:18:43.068258 UTC;950,360258;DPS;Drill;1mO4;1mO4:32;048eb37adb7281;WHITE;5085
+7;Transport;Transport departed;16:10.972;;Transport departed from DPS to Drill;2026-07-08 08:18:43.068258 UTC;950,360258;DPS;Drill;1mO4;1mO4:32;04a326aad87280;BLUE;5085
+8;Transport;Transport departed;16:10.972;;Transport departed from DPS to Drill;2026-07-08 08:18:43.068258 UTC;950,360258;DPS;Drill;1mO4;1mO4:32;048a26aad87280;WHITE;5085
+6;Transport;Transport arrived;16:26.549;;Transport arrived at Drill from DPS;2026-07-08 08:18:58.645126 UTC;965,937126;DPS;Drill;1mO4;1mO4:32;048eb37adb7281;WHITE;5182
+7;Transport;Transport arrived;16:26.549;;Transport arrived at Drill from DPS;2026-07-08 08:18:58.645126 UTC;965,937126;DPS;Drill;1mO4;1mO4:32;04a326aad87280;BLUE;5182
+8;Transport;Transport arrived;16:26.549;;Transport arrived at Drill from DPS;2026-07-08 08:18:58.645126 UTC;965,937126;DPS;Drill;1mO4;1mO4:32;048a26aad87280;WHITE;5182
+3;Drilling;Drilling started;16:38.018;;Drilling started;2026-07-08 08:19:10.114000 UTC;977,406;;;SVR3QL1089;;048eb37adb7281;;5214
+3;Transport;Transport departed;16:38.425;;Transport departed from Drill to AIQS;2026-07-08 08:19:10.521263 UTC;977,813263;Drill;AIQS;1mO4;1mO4:33;04a326aad87280;BLUE;5234
+4;Transport;Transport departed;16:38.425;;Transport departed from Drill to AIQS;2026-07-08 08:19:10.521263 UTC;977,813263;Drill;AIQS;1mO4;1mO4:33;048a26aad87280;WHITE;5234
+3;Drilling;Drilling completed;16:46.963;;Drilling completed;2026-07-08 08:19:19.059000 UTC;986,351;;;SVR3QL1089;;048eb37adb7281;;5307
+3;Transport;Transport arrived;16:50.160;;Transport arrived at AIQS from Drill;2026-07-08 08:19:22.256228 UTC;989,548228;Drill;AIQS;1mO4;1mO4:33;04a326aad87280;BLUE;5320
+4;Transport;Transport arrived;16:50.160;;Transport arrived at AIQS from Drill;2026-07-08 08:19:22.256228 UTC;989,548228;Drill;AIQS;1mO4;1mO4:33;048a26aad87280;WHITE;5320
+4;Quality inspection;Quality inspection started;16:58.434;;Quality inspection started;2026-07-08 08:19:30.530000 UTC;997,822;;;SVR4H77011;;048a26aad87280;WHITE;5362
+4;Transport;Transport departed;16:58.656;;Transport departed from AIQS to HBW;2026-07-08 08:19:30.752389 UTC;998,044389;AIQS;HBW;1mO4;1mO4:34;04a326aad87280;BLUE;5384
+7;Quality inspection;Quality inspection completed;17:05.081;;Quality inspection completed;2026-07-08 08:19:37.176959 UTC;1004,468959;;;SVR4H77011;;048a26aad87280;;5443
+8;Quality inspection;Quality inspection completed;17:06.377;;Quality inspection completed;2026-07-08 08:19:38.473000 UTC;1005,765;;;SVR4H77011;;048a26aad87280;WHITE;5446
+4;Transport;Transport arrived;17:13.364;;Transport arrived at HBW from AIQS;2026-07-08 08:19:45.460142 UTC;1012,752142;AIQS;HBW;1mO4;1mO4:34;04a326aad87280;BLUE;5485
+7;HBW;Workpiece stored;17:30.563;;Workpiece stored in the HBW;2026-07-08 08:20:02.659000 UTC;1029,951;;;SVR4H73901;;04a326aad87280;BLUE;5552
+2;Empty transport;Empty transport departed;17:30.865;;Empty transport departed from HBW to Drill;2026-07-08 08:20:02.960534 UTC;1030,252534;HBW;Drill;1mO4;1mO4:35;;;5574
+2;Empty transport;Empty transport arrived;17:47.178;;Empty transport arrived at Drill from HBW;2026-07-08 08:20:19.274048 UTC;1046,566048;HBW;Drill;1mO4;1mO4:35;;;5676
+3;FTS handover;Workpiece picked up by the FTS after drilling;17:57.022;;Workpiece picked up by the FTS after drilling;2026-07-08 08:20:29.118000 UTC;1056,41;;;SVR3QL1089;;048eb37adb7281;;5721
+4;Transport;Transport departed;17:57.191;;Transport departed from Drill to DPS;2026-07-08 08:20:29.286813 UTC;1056,578813;Drill;DPS;1mO4;1mO4:36;048eb37adb7281;WHITE;5738
+4;Transport;Transport arrived;18:10.916;;Transport arrived at DPS from Drill;2026-07-08 08:20:43.011953 UTC;1070,303953;Drill;DPS;1mO4;1mO4:36;048eb37adb7281;WHITE;5827
+8;DPS;Raw workpiece handed over to the FTS;18:24.720;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:20:56.815805 UTC;1084,107805;;;SVR4H92774;;048926aad87280;WHITE;[5870,5880]
+4;Transport;Transport departed;18:26.103;;Transport departed from DPS to HBW;2026-07-08 08:20:58.199496 UTC;1085,491496;DPS;HBW;1mO4;1mO4:37;048eb37adb7281;WHITE;5902
+5;Transport;Transport departed;18:26.103;;Transport departed from DPS to HBW;2026-07-08 08:20:58.199496 UTC;1085,491496;DPS;HBW;1mO4;1mO4:37;048926aad87280;WHITE;5902
+4;Transport;Transport arrived;18:39.105;;Transport arrived at HBW from DPS;2026-07-08 08:21:11.201309 UTC;1098,493309;DPS;HBW;1mO4;1mO4:37;048eb37adb7281;WHITE;5961
+5;Transport;Transport arrived;18:39.105;;Transport arrived at HBW from DPS;2026-07-08 08:21:11.201309 UTC;1098,493309;DPS;HBW;1mO4;1mO4:37;048926aad87280;WHITE;5961
+6;HBW;Workpiece retrieved;19:18.535;;Workpiece retrieved from the HBW;2026-07-08 08:21:50.631000 UTC;1137,923;;;SVR4H73901;;04a326aad87280;BLUE;6115
+6;Transport;Transport departed;19:18.687;;Transport departed from HBW to AIQS;2026-07-08 08:21:50.782948 UTC;1138,074948;HBW;AIQS;1mO4;1mO4:38;048eb37adb7281;WHITE;6137
+7;Transport;Transport departed;19:18.687;;Transport departed from HBW to AIQS;2026-07-08 08:21:50.782948 UTC;1138,074948;HBW;AIQS;1mO4;1mO4:38;04a226aad87280;BLUE;6137
+8;Transport;Transport departed;19:18.687;;Transport departed from HBW to AIQS;2026-07-08 08:21:50.782948 UTC;1138,074948;HBW;AIQS;1mO4;1mO4:38;048926aad87280;WHITE;6137
+6;Transport;Transport arrived;19:32.122;;Transport arrived at AIQS from HBW;2026-07-08 08:22:04.217779 UTC;1151,509779;HBW;AIQS;1mO4;1mO4:38;048eb37adb7281;WHITE;6211
+7;Transport;Transport arrived;19:32.122;;Transport arrived at AIQS from HBW;2026-07-08 08:22:04.217779 UTC;1151,509779;HBW;AIQS;1mO4;1mO4:38;04a226aad87280;BLUE;6211
+8;Transport;Transport arrived;19:32.122;;Transport arrived at AIQS from HBW;2026-07-08 08:22:04.217779 UTC;1151,509779;HBW;AIQS;1mO4;1mO4:38;048926aad87280;WHITE;6211
+5;Quality inspection;Quality inspection started;19:40.328;;Quality inspection started;2026-07-08 08:22:12.424000 UTC;1159,716;;;SVR4H77011;;048eb37adb7281;WHITE;6238
+5;Transport;Transport departed;19:40.561;;Transport departed from AIQS to HBW;2026-07-08 08:22:12.656554 UTC;1159,948554;AIQS;HBW;1mO4;1mO4:39;04a226aad87280;BLUE;6266
+6;Transport;Transport departed;19:40.561;;Transport departed from AIQS to HBW;2026-07-08 08:22:12.656554 UTC;1159,948554;AIQS;HBW;1mO4;1mO4:39;048926aad87280;WHITE;6266
+9;Quality inspection;Quality inspection completed;19:47.584;;Quality inspection completed;2026-07-08 08:22:19.680135 UTC;1166,972135;;;SVR4H77011;;048eb37adb7281;;6324
+10;Quality inspection;Quality inspection completed;19:49.519;;Quality inspection completed;2026-07-08 08:22:21.615000 UTC;1168,907;;;SVR4H77011;;048eb37adb7281;WHITE;6331
+5;Transport;Transport arrived;19:53.357;;Transport arrived at HBW from AIQS;2026-07-08 08:22:25.453021 UTC;1172,745021;AIQS;HBW;1mO4;1mO4:39;04a226aad87280;BLUE;6347
+6;Transport;Transport arrived;19:53.357;;Transport arrived at HBW from AIQS;2026-07-08 08:22:25.453021 UTC;1172,745021;AIQS;HBW;1mO4;1mO4:39;048926aad87280;WHITE;6347
+7;HBW;Workpiece retrieved;20:32.570;;Workpiece retrieved from the HBW;2026-07-08 08:23:04.666000 UTC;1211,958;;;SVR4H73901;;04a326aad87280;BLUE;6481
+8;HBW;Workpiece stored;20:56.619;;Workpiece stored in the HBW;2026-07-08 08:23:28.715000 UTC;1236,007;;;SVR4H73901;;048926aad87280;WHITE;6598
+3;Transport;Transport departed;20:56.833;;Transport departed from HBW to DPS;2026-07-08 08:23:28.929076 UTC;1236,221076;HBW;DPS;1mO4;1mO4:41;04a326aad87280;BLUE;6621
+4;Transport;Transport departed;20:56.833;;Transport departed from HBW to DPS;2026-07-08 08:23:28.929076 UTC;1236,221076;HBW;DPS;1mO4;1mO4:41;04a226aad87280;BLUE;6621
+3;Transport;Transport arrived;21:06.791;;Transport arrived at DPS from HBW;2026-07-08 08:23:38.887157 UTC;1246,179157;HBW;DPS;1mO4;1mO4:41;04a326aad87280;BLUE;6675
+4;Transport;Transport arrived;21:06.791;;Transport arrived at DPS from HBW;2026-07-08 08:23:38.887157 UTC;1246,179157;HBW;DPS;1mO4;1mO4:41;04a226aad87280;BLUE;6675
+9;DPS;Raw workpiece handed over to the FTS;21:20.701;;Raw workpiece delivered to the FTS at the DPS;2026-07-08 08:23:52.796734 UTC;1260,088734;;;SVR4H92774;;049627aad87280;RED;[6730,6733]
+9;Transport;Transport departed;21:22.189;;Transport departed from DPS to Drill;2026-07-08 08:23:54.284770 UTC;1261,57677;DPS;Drill;1mO4;1mO4:42;04a326aad87280;BLUE;6751
+10;Transport;Transport departed;21:22.189;;Transport departed from DPS to Drill;2026-07-08 08:23:54.284770 UTC;1261,57677;DPS;Drill;1mO4;1mO4:42;04a226aad87280;BLUE;6751
+11;Transport;Transport departed;21:22.189;;Transport departed from DPS to Drill;2026-07-08 08:23:54.284770 UTC;1261,57677;DPS;Drill;1mO4;1mO4:42;049627aad87280;RED;6751
+9;Transport;Transport arrived;21:35.386;;Transport arrived at Drill from DPS;2026-07-08 08:24:07.481980 UTC;1274,77398;DPS;Drill;1mO4;1mO4:42;04a326aad87280;BLUE;6834
+10;Transport;Transport arrived;21:35.386;;Transport arrived at Drill from DPS;2026-07-08 08:24:07.481980 UTC;1274,77398;DPS;Drill;1mO4;1mO4:42;04a226aad87280;BLUE;6834
+11;Transport;Transport arrived;21:35.386;;Transport arrived at Drill from DPS;2026-07-08 08:24:07.481980 UTC;1274,77398;DPS;Drill;1mO4;1mO4:42;049627aad87280;RED;6834
+4;Drilling;Drilling started;21:45.917;;Drilling started;2026-07-08 08:24:18.013000 UTC;1285,305;;;SVR3QL1089;;04a226aad87280;;6880
+2;Transport;Transport departed;21:46.142;;Transport departed from Drill to HBW;2026-07-08 08:24:18.237619 UTC;1285,529619;Drill;HBW;1mO4;1mO4:43;04a326aad87280;BLUE;6900
+3;Transport;Transport departed;21:46.142;;Transport departed from Drill to HBW;2026-07-08 08:24:18.237619 UTC;1285,529619;Drill;HBW;1mO4;1mO4:43;049627aad87280;RED;6900
+4;Drilling;Drilling completed;21:56.076;;Drilling completed;2026-07-08 08:24:28.172000 UTC;1295,464;;;SVR3QL1089;;04a226aad87280;;6972
+2;Transport;Transport arrived;22:02.434;;Transport arrived at HBW from Drill;2026-07-08 08:24:34.529543 UTC;1301,821543;Drill;HBW;1mO4;1mO4:43;04a326aad87280;BLUE;7017
+3;Transport;Transport arrived;22:02.434;;Transport arrived at HBW from Drill;2026-07-08 08:24:34.529543 UTC;1301,821543;Drill;HBW;1mO4;1mO4:43;049627aad87280;RED;7017
+9;HBW;Workpiece stored;22:19.706;;Workpiece stored in the HBW;2026-07-08 08:24:51.802000 UTC;1319,094;;;SVR4H73901;;049627aad87280;RED;7068
+8;HBW;Workpiece retrieved;23:28.647;;Workpiece retrieved from the HBW;2026-07-08 08:26:00.743000 UTC;1388,035;;;SVR4H73901;;049627aad87280;WHITE;7327
+2;Transport;Transport departed;23:28.872;;Transport departed from HBW to Drill;2026-07-08 08:26:00.968003 UTC;1388,260003;HBW;Drill;1mO4;1mO4:45;04a326aad87280;BLUE;7349
+3;Transport;Transport departed;23:28.872;;Transport departed from HBW to Drill;2026-07-08 08:26:00.968003 UTC;1388,260003;HBW;Drill;1mO4;1mO4:45;048926aad87280;WHITE;7349
+2;Transport;Transport arrived;23:44.380;;Transport arrived at Drill from HBW;2026-07-08 08:26:16.475880 UTC;1403,76788;HBW;Drill;1mO4;1mO4:45;04a326aad87280;BLUE;7446
+3;Transport;Transport arrived;23:44.380;;Transport arrived at Drill from HBW;2026-07-08 08:26:16.475880 UTC;1403,76788;HBW;Drill;1mO4;1mO4:45;048926aad87280;WHITE;7446
+4;FTS handover;Workpiece picked up by the FTS after drilling;23:54.065;;Workpiece picked up by the FTS after drilling;2026-07-08 08:26:26.161000 UTC;1413,453;;;SVR3QL1089;;04a226aad87280;;7476
+5;Drilling;Drilling started;24:07.049;;Drilling started;2026-07-08 08:26:39.145000 UTC;1426,437;;;SVR3QL1089;;04a326aad87280;;7551
+4;Transport;Transport departed;24:07.293;;Transport departed from Drill to HBW;2026-07-08 08:26:39.389170 UTC;1426,68117;Drill;HBW;1mO4;1mO4:47;04a226aad87280;BLUE;7573
+5;Transport;Transport departed;24:07.293;;Transport departed from Drill to HBW;2026-07-08 08:26:39.389170 UTC;1426,68117;Drill;HBW;1mO4;1mO4:47;048926aad87280;WHITE;7573
+5;Drilling;Drilling completed;24:17.032;;Drilling completed;2026-07-08 08:26:49.128000 UTC;1436,42;;;SVR3QL1089;;04a326aad87280;;7646
+4;Transport;Transport arrived;24:23.272;;Transport arrived at HBW from Drill;2026-07-08 08:26:55.367528 UTC;1442,659528;Drill;HBW;1mO4;1mO4:47;04a226aad87280;BLUE;7676
+5;Transport;Transport arrived;24:23.272;;Transport arrived at HBW from Drill;2026-07-08 08:26:55.367528 UTC;1442,659528;Drill;HBW;1mO4;1mO4:47;048926aad87280;WHITE;7676
+9;HBW;Workpiece retrieved;25:02.682;;Workpiece retrieved from the HBW;2026-07-08 08:27:34.778000 UTC;1482,07;;;SVR4H73901;;049627aad87280;RED;7810
+5;Transport;Transport departed;25:02.831;;Transport departed from HBW to Mill;2026-07-08 08:27:34.927394 UTC;1482,219394;HBW;Mill;1mO4;1mO4:48;049627aad87280;RED;7832
+6;Transport;Transport departed;25:02.831;;Transport departed from HBW to Mill;2026-07-08 08:27:34.927394 UTC;1482,219394;HBW;Mill;1mO4;1mO4:48;04a226aad87280;BLUE;7832
+7;Transport;Transport departed;25:02.831;;Transport departed from HBW to Mill;2026-07-08 08:27:34.927394 UTC;1482,219394;HBW;Mill;1mO4;1mO4:48;048926aad87280;WHITE;7832
+5;Transport;Transport arrived;25:12.559;;Transport arrived at Mill from HBW;2026-07-08 08:27:44.654692 UTC;1491,946692;HBW;Mill;1mO4;1mO4:48;049627aad87280;RED;7891
+6;Transport;Transport arrived;25:12.559;;Transport arrived at Mill from HBW;2026-07-08 08:27:44.654692 UTC;1491,946692;HBW;Mill;1mO4;1mO4:48;04a226aad87280;BLUE;7891
+7;Transport;Transport arrived;25:12.559;;Transport arrived at Mill from HBW;2026-07-08 08:27:44.654692 UTC;1491,946692;HBW;Mill;1mO4;1mO4:48;048926aad87280;WHITE;7891
+4;Milling;Milling started;25:22.753;;Milling started;2026-07-08 08:27:54.849000 UTC;1502,141;;;SVR4H88474;;04a226aad87280;;7921
+4;Milling;Milling completed;25:31.702;;Milling completed;2026-07-08 08:28:03.798000 UTC;1511,09;;;SVR4H88474;;04a226aad87280;;7966
+4;FTS handover;Workpiece picked up by the FTS after milling;25:41.678;;Workpiece picked up by the FTS after milling;2026-07-08 08:28:13.774000 UTC;1521,066;;;SVR4H88474;;04a226aad87280;;8012
+5;Milling;Milling started;25:53.650;;Milling started;2026-07-08 08:28:25.746000 UTC;1533,038;;;SVR4H88474;;049627aad87280;;8070
+1;Transport;Transport departed;25:53.942;;Transport departed from Mill to AIQS;2026-07-08 08:28:26.038004 UTC;1533,330004;Mill;AIQS;1mO4;1mO4:50;04a226aad87280;BLUE;8092
+2;Transport;Transport departed;25:53.942;;Transport departed from Mill to AIQS;2026-07-08 08:28:26.038004 UTC;1533,330004;Mill;AIQS;1mO4;1mO4:50;048926aad87280;WHITE;8092
+5;Milling;Milling completed;26:03.599;;Milling completed;2026-07-08 08:28:35.695000 UTC;1542,987;;;SVR4H88474;;049627aad87280;;8164
+1;Transport;Transport arrived;26:08.889;;Transport arrived at AIQS from Mill;2026-07-08 08:28:40.984747 UTC;1548,276747;Mill;AIQS;1mO4;1mO4:50;04a226aad87280;BLUE;8185
+2;Transport;Transport arrived;26:08.889;;Transport arrived at AIQS from Mill;2026-07-08 08:28:40.984747 UTC;1548,276747;Mill;AIQS;1mO4;1mO4:50;048926aad87280;WHITE;8185
+6;Quality inspection;Quality inspection started;26:17.471;;Quality inspection started;2026-07-08 08:28:49.567000 UTC;1556,859;;;SVR4H77011;;04a226aad87280;BLUE;8227
+1;Transport;Transport departed;26:18.002;;Transport departed from AIQS to Drill;2026-07-08 08:28:50.097821 UTC;1557,389821;AIQS;Drill;1mO4;1mO4:51;048926aad87280;WHITE;8249
+11;Quality inspection;Quality inspection completed;26:24.483;;Quality inspection completed;2026-07-08 08:28:56.579430 UTC;1563,87143;;;SVR4H77011;;04a226aad87280;;8296
+12;Quality inspection;Quality inspection completed;26:26.409;;Quality inspection completed;2026-07-08 08:28:58.505000 UTC;1565,797;;;SVR4H77011;;04a226aad87280;BLUE;8318
+1;Transport;Transport arrived;26:30.703;;Transport arrived at Drill from AIQS;2026-07-08 08:29:02.798729 UTC;1570,090729;AIQS;Drill;1mO4;1mO4:51;048926aad87280;WHITE;8334
+5;FTS handover;Workpiece picked up by the FTS after drilling;26:40.099;;Workpiece picked up by the FTS after drilling;2026-07-08 08:29:12.195000 UTC;1579,487;;;SVR3QL1089;;04a326aad87280;;8362
+6;Drilling;Drilling started;26:53.066;;Drilling started;2026-07-08 08:29:25.162000 UTC;1592,454;;;SVR3QL1089;;048926aad87280;;8437
+1;Transport;Transport departed;26:53.267;;Transport departed from Drill to Mill;2026-07-08 08:29:25.362795 UTC;1592,654795;Drill;Mill;1mO4;1mO4:53;04a326aad87280;BLUE;8456
+6;Drilling;Drilling completed;27:02.002;;Drilling completed;2026-07-08 08:29:34.098000 UTC;1601,39;;;SVR3QL1089;;048926aad87280;;8530
+1;Transport;Transport arrived;27:10.183;;Transport arrived at Mill from Drill;2026-07-08 08:29:42.278522 UTC;1609,570522;Drill;Mill;1mO4;1mO4:53;04a326aad87280;BLUE;8580
+5;FTS handover;Workpiece picked up by the FTS after milling;27:18.703;;Workpiece picked up by the FTS after milling;2026-07-08 08:29:50.799000 UTC;1618,091;;;SVR4H88474;;049627aad87280;;8616
+6;Milling;Milling started;27:30.685;;Milling started;2026-07-08 08:30:02.781000 UTC;1630,073;;;SVR4H88474;;04a326aad87280;;8689
+1;Transport;Transport departed;27:31.113;;Transport departed from Mill to Drill;2026-07-08 08:30:03.208783 UTC;1630,500783;Mill;Drill;1mO4;1mO4:55;049627aad87280;RED;8711
+6;Milling;Milling completed;27:39.629;;Milling completed;2026-07-08 08:30:11.725000 UTC;1639,017;;;SVR4H88474;;04a326aad87280;;8751
+1;Transport;Transport arrived;27:50.902;;Transport arrived at Drill from Mill;2026-07-08 08:30:22.997816 UTC;1650,289816;Mill;Drill;1mO4;1mO4:55;049627aad87280;RED;8829
+6;FTS handover;Workpiece picked up by the FTS after drilling;28:00.118;;Workpiece picked up by the FTS after drilling;2026-07-08 08:30:32.214000 UTC;1659,506;;;SVR3QL1089;;048926aad87280;;8874
+5;Transport;Transport departed;28:00.307;;Transport departed from Drill to AIQS;2026-07-08 08:30:32.403445 UTC;1659,695445;Drill;AIQS;1mO4;1mO4:56;048926aad87280;WHITE;8892
+6;Transport;Transport departed;28:00.307;;Transport departed from Drill to AIQS;2026-07-08 08:30:32.403445 UTC;1659,695445;Drill;AIQS;1mO4;1mO4:56;049627aad87280;RED;8892
+5;Transport;Transport arrived;28:12.230;;Transport arrived at AIQS from Drill;2026-07-08 08:30:44.326467 UTC;1671,618467;Drill;AIQS;1mO4;1mO4:56;048926aad87280;WHITE;8965
+6;Transport;Transport arrived;28:12.230;;Transport arrived at AIQS from Drill;2026-07-08 08:30:44.326467 UTC;1671,618467;Drill;AIQS;1mO4;1mO4:56;049627aad87280;RED;8965
+7;Quality inspection;Quality inspection started;28:20.480;;Quality inspection started;2026-07-08 08:30:52.576000 UTC;1679,868;;;SVR4H77011;;049627aad87280;RED;8991
+2;Transport;Transport departed;28:20.751;;Transport departed from AIQS to Mill;2026-07-08 08:30:52.846595 UTC;1680,138595;AIQS;Mill;1mO4;1mO4:57;048926aad87280;WHITE;9011
+13;Quality inspection;Quality inspection completed;28:27.014;;Quality inspection completed;2026-07-08 08:30:59.109805 UTC;1686,401805;;;SVR4H77011;;049627aad87280;;9074
+14;Quality inspection;Quality inspection completed;28:28.414;;Quality inspection completed;2026-07-08 08:31:00.510000 UTC;1687,802;;;SVR4H77011;;049627aad87280;RED;9086
+2;Transport;Transport arrived;28:33.595;;Transport arrived at Mill from AIQS;2026-07-08 08:31:05.691355 UTC;1692,983355;AIQS;Mill;1mO4;1mO4:57;048926aad87280;WHITE;9106
+6;FTS handover;Workpiece picked up by the FTS after milling;28:41.759;;Workpiece picked up by the FTS after milling;2026-07-08 08:31:13.855000 UTC;1701,147;;;SVR4H88474;;04a326aad87280;;9147
+3;Transport;Transport departed;28:41.889;;Transport departed from Mill to AIQS;2026-07-08 08:31:13.985227 UTC;1701,277227;Mill;AIQS;1mO4;1mO4:58;048926aad87280;WHITE;9163
+4;Transport;Transport departed;28:41.889;;Transport departed from Mill to AIQS;2026-07-08 08:31:13.985227 UTC;1701,277227;Mill;AIQS;1mO4;1mO4:58;04a326aad87280;BLUE;9163
+3;Transport;Transport arrived;28:55.081;;Transport arrived at AIQS from Mill;2026-07-08 08:31:27.176665 UTC;1714,468665;Mill;AIQS;1mO4;1mO4:58;048926aad87280;WHITE;9234
+4;Transport;Transport arrived;28:55.081;;Transport arrived at AIQS from Mill;2026-07-08 08:31:27.176665 UTC;1714,468665;Mill;AIQS;1mO4;1mO4:58;04a326aad87280;BLUE;9234
+8;Quality inspection;Quality inspection started;29:03.522;;Quality inspection started;2026-07-08 08:31:35.618000 UTC;1722,91;;;SVR4H77011;;048926aad87280;WHITE;9276
+15;Quality inspection;Quality inspection completed;29:10.288;;Quality inspection completed;2026-07-08 08:31:42.384225 UTC;1729,676225;;;SVR4H77011;;048926aad87280;;9307
+16;Quality inspection;Quality inspection completed;29:11.454;;Quality inspection completed;2026-07-08 08:31:43.550000 UTC;1730,842;;;SVR4H77011;;048926aad87280;WHITE;9325
+1;FTS handover;Workpiece picked up by the FTS after quality inspection;29:20.331;;Workpiece picked up by the FTS after quality inspection;2026-07-08 08:31:52.427000 UTC;1739,719;;;SVR4H77011;;048926aad87280;WHITE;9353
+9;Quality inspection;Quality inspection started;29:30.468;;Quality inspection started;2026-07-08 08:32:02.564000 UTC;1749,856;;;SVR4H77011;;04a326aad87280;BLUE;9422
+1;Transport;Transport departed;29:30.772;;Transport departed from AIQS to DPS;2026-07-08 08:32:02.868453 UTC;1750,160453;AIQS;DPS;1mO4;1mO4:60;048926aad87280;WHITE;9445
+17;Quality inspection;Quality inspection completed;29:38.302;;Quality inspection completed;2026-07-08 08:32:10.397607 UTC;1757,689607;;;SVR4H77011;;04a326aad87280;;9487
+18;Quality inspection;Quality inspection completed;29:39.382;;Quality inspection completed;2026-07-08 08:32:11.478000 UTC;1758,77;;;SVR4H77011;;04a326aad87280;BLUE;9490
+1;Transport;Transport arrived;29:40.063;;Transport arrived at DPS from AIQS;2026-07-08 08:32:12.159003 UTC;1759,451003;AIQS;DPS;1mO4;1mO4:60;048926aad87280;WHITE;9498
+1;DPS;Finished workpiece shipped;30:03.202;;Finished workpiece shipped from the DPS;2026-07-08 08:32:35.298132 UTC;1782,590132;;;SVR4H92774;;048926aad87280;WHITE;[9586,9589]
+1;Empty transport;Empty transport departed;30:04.668;;Empty transport departed from DPS to AIQS;2026-07-08 08:32:36.763873 UTC;1784,055873;DPS;AIQS;1mO4;1mO4:61;;;9609
+1;Empty transport;Empty transport arrived;30:14.303;;Empty transport arrived at AIQS from DPS;2026-07-08 08:32:46.398513 UTC;1793,690513;DPS;AIQS;1mO4;1mO4:61;;;9669
+2;FTS handover;Workpiece picked up by the FTS after quality inspection;30:22.329;;Workpiece picked up by the FTS after quality inspection;2026-07-08 08:32:54.425000 UTC;1801,717;;;SVR4H77011;;04a326aad87280;BLUE;9695
+2;Transport;Transport departed;30:22.594;;Transport departed from AIQS to DPS;2026-07-08 08:32:54.690082 UTC;1801,982082;AIQS;DPS;1mO4;1mO4:62;04a326aad87280;BLUE;9712
+2;Transport;Transport arrived;30:32.653;;Transport arrived at DPS from AIQS;2026-07-08 08:33:04.748723 UTC;1812,040723;AIQS;DPS;1mO4;1mO4:62;04a326aad87280;BLUE;9773
+2;DPS;Finished workpiece shipped;31:00.158;;Finished workpiece shipped from the DPS;2026-07-08 08:33:32.253838 UTC;1839,545838;;;SVR4H92774;;04a326aad87280;BLUE;[9870,9873]
