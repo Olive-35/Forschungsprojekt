@@ -1,0 +1,32 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Drilling started,WHITE,clean,6,0
+Empty transport departed from AIQS to HBW,RED,clean,2,0
+Empty transport departed from AIQS to HBW,,clean,2,0
+Milling started,RED,clean,3,0
+Milling started,WHITE,clean,6,0
+Quality inspection started,WHITE,clean,3,0
+Transport departed from DPS to Drill,RED,clean,2,0
+Transport departed from DPS to Drill,WHITE,clean,1,0
+Transport departed from DPS to Drill,,clean,4,0
+Transport departed from DPS to HBW,WHITE,clean,3,0
+Transport departed from DPS to HBW,,clean,1,0
+Transport departed from DPS to Unknown,BLUE,degraded,2,0
+Transport departed from DPS to Unknown,WHITE,clean,1,0
+Transport departed from DPS to Unknown,,clean,2,0
+Transport departed from DPS to Unknown,,degraded,2,0
+Transport departed from Drill to HBW,RED,clean,4,0
+Transport departed from Drill to HBW,WHITE,clean,1,0
+Transport departed from Drill to HBW,,clean,1,0
+Transport departed from HBW to AIQS,,clean,2,0
+Transport departed from HBW to Mill,RED,clean,2,0
+Transport departed from HBW to Mill,WHITE,clean,12,0
+Transport departed from HBW to Mill,,clean,2,0
+Transport departed from Mill to Drill,WHITE,clean,4,0
+Transport departed from Mill to Drill,,clean,6,0
+,BLUE,clean,1,1
+,BLUE,degraded,1,1
+,RED,clean,1,1
+,WHITE,clean,4,4
+,WHITE,degraded,2,2
+,,clean,3,3
+,,degraded,2,2

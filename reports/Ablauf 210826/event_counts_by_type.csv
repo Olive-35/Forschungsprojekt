@@ -1,0 +1,81 @@
+﻿recording,event_type,count
+Ablauf 210826,FTS action state changed,519
+Ablauf 210826,Production step state changed,353
+Ablauf 210826,Resource availability changed,311
+Ablauf 210826,FTS control state changed,289
+Ablauf 210826,Module action state changed,146
+Ablauf 210826,Control queue snapshot,139
+Ablauf 210826,Inventory snapshot observed,58
+Ablauf 210826,Module control state changed,55
+Ablauf 210826,Order control state changed,27
+Ablauf 210826,Storage slot state changed,21
+Ablauf 210826,Order requested,15
+Ablauf 210826,Order created: Inspect the workpiece quality,14
+Ablauf 210826,Quality inspection completed,14
+Ablauf 210826,Storage slot state observed,9
+Ablauf 210826,Order created: Read or write the workpiece NFC data,8
+Ablauf 210826,Resource availability observed,7
+Ablauf 210826,Order created: Introduce a raw workpiece into the factory at the DPS,7
+Ablauf 210826,Raw workpiece delivered to the FTS at the DPS,7
+Ablauf 210826,Order created: Read the workpiece color,7
+Ablauf 210826,Order created: Store the workpiece in the HBW,7
+Ablauf 210826,Workpiece stored in the HBW,7
+Ablauf 210826,Order created: Retrieve the workpiece from the HBW,7
+Ablauf 210826,Workpiece retrieved from the HBW,7
+Ablauf 210826,Order created: Receive the workpiece at the quality inspection station,7
+Ablauf 210826,Quality inspection started,7
+Ablauf 210826,Resource connection state observed,6
+Ablauf 210826,Order created: Receive the workpiece at the drilling station,6
+Ablauf 210826,Drilling started,6
+Ablauf 210826,Order created: Drill the workpiece,6
+Ablauf 210826,Drilling completed,6
+Ablauf 210826,Order created: Return the workpiece from the drilling station to the FTS,6
+Ablauf 210826,Workpiece picked up by the FTS after drilling,6
+Ablauf 210826,Module control state observed,5
+Ablauf 210826,Transport departed from HBW to Drill,5
+Ablauf 210826,Transport arrived at Drill from HBW,5
+Ablauf 210826,Transport departed from Drill to AIQS,5
+Ablauf 210826,Transport arrived at AIQS from Drill,5
+Ablauf 210826,Order created: Receive the workpiece at the milling station,4
+Ablauf 210826,Milling started,4
+Ablauf 210826,Order created: Mill the workpiece,4
+Ablauf 210826,Milling completed,4
+Ablauf 210826,Order created: Return the workpiece from the milling station to the FTS,4
+Ablauf 210826,Workpiece picked up by the FTS after milling,4
+Ablauf 210826,Transport departed from DPS to Drill,4
+Ablauf 210826,Transport arrived at Drill from DPS,4
+Ablauf 210826,Transport departed from Mill to HBW,3
+Ablauf 210826,Transport arrived at HBW from Mill,3
+Ablauf 210826,Transport departed from AIQS to HBW,3
+Ablauf 210826,Transport arrived at HBW from AIQS,3
+Ablauf 210826,Transport departed from Drill to Mill,3
+Ablauf 210826,Transport arrived at Mill from Drill,3
+Ablauf 210826,Transport departed from HBW to DPS,2
+Ablauf 210826,Transport arrived at DPS from HBW,2
+Ablauf 210826,Transport departed from Drill to DPS,2
+Ablauf 210826,Transport arrived at DPS from Drill,2
+Ablauf 210826,Transport departed from Mill to AIQS,2
+Ablauf 210826,Transport arrived at AIQS from Mill,2
+Ablauf 210826,Order created: Return the workpiece from the quality inspection station to the FTS,2
+Ablauf 210826,Workpiece picked up by the FTS after quality inspection,2
+Ablauf 210826,FTS control state observed,1
+Ablauf 210826,Transport departed from DPS to HBW,1
+Ablauf 210826,Transport arrived at HBW from DPS,1
+Ablauf 210826,Transport departed from DPS to Mill,1
+Ablauf 210826,Transport arrived at Mill from DPS,1
+Ablauf 210826,Empty transport departed from HBW to Mill,1
+Ablauf 210826,Empty transport arrived at Mill from HBW,1
+Ablauf 210826,Transport departed from Mill to DPS,1
+Ablauf 210826,Transport arrived at DPS from Mill,1
+Ablauf 210826,Transport departed from DPS to AIQS,1
+Ablauf 210826,Transport arrived at AIQS from DPS,1
+Ablauf 210826,Transport departed from Drill to HBW,1
+Ablauf 210826,Transport arrived at HBW from Drill,1
+Ablauf 210826,Transport departed from AIQS to DPS,1
+Ablauf 210826,Transport arrived at DPS from AIQS,1
+Ablauf 210826,Transport departed from AIQS to Drill,1
+Ablauf 210826,Transport arrived at Drill from AIQS,1
+Ablauf 210826,Empty transport departed from AIQS to Drill,1
+Ablauf 210826,Empty transport arrived at Drill from AIQS,1
+Ablauf 210826,Transport departed from AIQS to Mill,1
+Ablauf 210826,Transport arrived at Mill from AIQS,1

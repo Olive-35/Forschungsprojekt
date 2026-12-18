@@ -1,0 +1,11 @@
+﻿workpiece_id,order_id,module_event,ccu_event,module_minus_ccu_seconds
+04e826aad87280,b4e7ebd1-f3e2-4461-918b-35a82d627b46,Milling started,Production step state changed,-0.052000000000000046
+04e826aad87280,b4e7ebd1-f3e2-4461-918b-35a82d627b46,Milling completed,Production step state changed,-0.06000000000000005
+045b27aad87280,0aea891e-c477-4390-98a5-653ef5a85cfd,Milling started,Production step state changed,-0.06599999999999995
+045b27aad87280,0aea891e-c477-4390-98a5-653ef5a85cfd,Milling completed,Production step state changed,-0.05600000000000005
+04e826aad87280,b4e7ebd1-f3e2-4461-918b-35a82d627b46,Quality inspection started,Production step state changed,-0.06299999999999994
+04e826aad87280,b4e7ebd1-f3e2-4461-918b-35a82d627b46,Quality inspection completed,Production step state changed,-1.811495
+04e826aad87280,b4e7ebd1-f3e2-4461-918b-35a82d627b46,Quality inspection completed,Production step state changed,-0.13
+045b27aad87280,0aea891e-c477-4390-98a5-653ef5a85cfd,Quality inspection started,Production step state changed,-0.05500000000000005
+045b27aad87280,0aea891e-c477-4390-98a5-653ef5a85cfd,Quality inspection completed,Production step state changed,-2.010039
+045b27aad87280,0aea891e-c477-4390-98a5-653ef5a85cfd,Quality inspection completed,Production step state changed,-0.05900000000000005

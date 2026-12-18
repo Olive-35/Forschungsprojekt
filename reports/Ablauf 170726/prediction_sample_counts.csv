@@ -1,0 +1,6 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Drilling started,BLUE,clean,129,0
+,BLUE,clean,101,101
+,BLUE,degraded,4,4
+,RED,degraded,6,6
+,WHITE,degraded,208,208

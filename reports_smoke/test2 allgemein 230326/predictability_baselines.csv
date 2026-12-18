@@ -1,0 +1,4 @@
+﻿recording,target_step,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+test2 allgemein 230326,Transport departed from DPS to HBW,global_median_LOORO,0,,,leave-one-recording-out
+test2 allgemein 230326,Transport departed from DPS to HBW,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+test2 allgemein 230326,Transport departed from DPS to HBW,recording_median_in_sample,2,6.934212,6.934212,in-sample descriptive only

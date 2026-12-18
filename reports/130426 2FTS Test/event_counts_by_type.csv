@@ -1,0 +1,62 @@
+﻿recording,event_type,count
+130426 2FTS Test,FTS action state changed,197
+130426 2FTS Test,Production step state changed,154
+130426 2FTS Test,Resource availability changed,134
+130426 2FTS Test,FTS control state changed,115
+130426 2FTS Test,Module action state changed,60
+130426 2FTS Test,Control queue snapshot,54
+130426 2FTS Test,Module control state changed,33
+130426 2FTS Test,Inventory snapshot observed,28
+130426 2FTS Test,Order control state changed,12
+130426 2FTS Test,Storage slot state observed,9
+130426 2FTS Test,Storage slot state changed,9
+130426 2FTS Test,Resource availability observed,8
+130426 2FTS Test,Resource connection state observed,7
+130426 2FTS Test,Order requested,7
+130426 2FTS Test,Module control state observed,5
+130426 2FTS Test,Raw workpiece delivered to the FTS at the DPS,5
+130426 2FTS Test,Order created: Read the workpiece color,4
+130426 2FTS Test,Order created: Read or write the workpiece NFC data,4
+130426 2FTS Test,Order created: Introduce a raw workpiece into the factory at the DPS,4
+130426 2FTS Test,Order created: Store the workpiece in the HBW,3
+130426 2FTS Test,Workpiece stored in the HBW,3
+130426 2FTS Test,Order created: Retrieve the workpiece from the HBW,3
+130426 2FTS Test,Workpiece retrieved from the HBW,3
+130426 2FTS Test,Transport departed from HBW to Mill,3
+130426 2FTS Test,Transport arrived at Mill from HBW,3
+130426 2FTS Test,Order created: Receive the workpiece at the milling station,3
+130426 2FTS Test,Milling started,3
+130426 2FTS Test,Order created: Mill the workpiece,3
+130426 2FTS Test,Milling completed,3
+130426 2FTS Test,FTS control state observed,2
+130426 2FTS Test,Transport departed from DPS to HBW,2
+130426 2FTS Test,Transport arrived at HBW from DPS,2
+130426 2FTS Test,Order created: Return the workpiece from the milling station to the FTS,2
+130426 2FTS Test,Workpiece picked up by the FTS after milling,2
+130426 2FTS Test,Transport departed from Mill to Drill,2
+130426 2FTS Test,Transport arrived at Drill from Mill,2
+130426 2FTS Test,Order created: Receive the workpiece at the drilling station,2
+130426 2FTS Test,Drilling started,2
+130426 2FTS Test,Order created: Drill the workpiece,2
+130426 2FTS Test,Empty transport departed from Drill to DPS,2
+130426 2FTS Test,Drilling completed,2
+130426 2FTS Test,Empty transport arrived at DPS from Drill,2
+130426 2FTS Test,Order created: Inspect the workpiece quality,2
+130426 2FTS Test,Quality inspection completed,2
+130426 2FTS Test,Empty transport departed from UNKNOWN to DPS,1
+130426 2FTS Test,Empty transport arrived at DPS from UNKNOWN,1
+130426 2FTS Test,Transport departed from DPS to Drill,1
+130426 2FTS Test,Transport arrived at Drill from DPS,1
+130426 2FTS Test,Order created: Return the workpiece from the drilling station to the FTS,1
+130426 2FTS Test,Workpiece picked up by the FTS after drilling,1
+130426 2FTS Test,Transport departed from Drill to HBW,1
+130426 2FTS Test,Transport arrived at HBW from Drill,1
+130426 2FTS Test,Transport departed from HBW to AIQS,1
+130426 2FTS Test,Transport arrived at AIQS from HBW,1
+130426 2FTS Test,Order created: Receive the workpiece at the quality inspection station,1
+130426 2FTS Test,Quality inspection started,1
+130426 2FTS Test,Empty transport departed from AIQS to HBW,1
+130426 2FTS Test,Empty transport arrived at HBW from AIQS,1
+130426 2FTS Test,Transport departed from DPS to Unknown,1
+130426 2FTS Test,Empty transport departed from Mill to DPS,1
+130426 2FTS Test,Empty transport arrived at DPS from Mill,1

@@ -1,0 +1,11 @@
+﻿metric,value
+observation_start,2026-09-01 10:52:55.813495+00:00
+observation_end,2026-09-03 09:27:51.235878+00:00
+complete_traces,9
+left_censored_traces,0
+right_censored_traces,0
+starts_without_end,0
+ends_without_start,0
+prediction_samples,3644
+samples_lost_if_censored_traces_dropped,0
+sample_loss_pct_if_censored_traces_dropped,0.0

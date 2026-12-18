@@ -1,0 +1,46 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A1,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,41.26437
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,11.738724
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,10.552135
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A5,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,15.072067
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A6,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,16.125509
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A7,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,19.321792
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A8,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,14.834516
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A9,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,11.200179
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A10,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,14.23936
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A11,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,12.40392
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A12,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,12.042247
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A13,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,16.157272
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A14,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,19.002121
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A16,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,121.784534
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A17,Transport departed from Drill to DPS,loaded,3,True,Drill,DPS,2,14.89106
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A18,Transport departed from DPS to Mill,loaded,3,True,DPS,Mill,2,14.276204
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A19,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,12.427967
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A20,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,10.285793
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A22,Transport departed from Mill to DPS,loaded,2,True,Mill,DPS,2,11.988859
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A23,Transport departed from DPS to AIQS,loaded,2,True,DPS,AIQS,1,10.155086
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A24,Transport departed from AIQS to Mill,loaded,2,True,AIQS,Mill,2,16.792819
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A25,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,10.147669
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A26,Transport departed from HBW to AIQS,loaded,1,False,HBW,AIQS,2,13.10661
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A27,Empty transport departed from AIQS to DPS,empty,1,False,AIQS,DPS,1,9.54918
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A28,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,10.750751
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A31,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,11.186827
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A32,Transport departed from DPS to Drill,loaded,3,True,DPS,Drill,2,15.735389
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A33,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,17.429455
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A34,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,15.847792
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A36,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,17.056875
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A37,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,9.932435
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A38,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,18.278091
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A40,Transport departed from Drill to Mill,loaded,2,True,Drill,Mill,3,19.531069
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A42,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,17.862676
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A43,Transport departed from Drill to DPS,loaded,3,True,Drill,DPS,2,15.291486
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A44,Transport departed from DPS to AIQS,loaded,3,True,DPS,AIQS,1,11.169859
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A45,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,12.479568
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A46,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,10.50726
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A47,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,13.299858
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A48,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,11.30627
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A49,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,11.738638
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A51,Transport departed from AIQS to Mill,loaded,2,True,AIQS,Mill,2,13.481328
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A52,Transport departed from Mill to DPS,loaded,1,False,Mill,DPS,2,13.537315
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A53,Empty transport departed from DPS to Mill,empty,1,False,DPS,Mill,2,14.165566
+1. Ablauf 100626,transporttrip:1.%20Ablauf%20100626:ylK4%3A54,Transport departed from Mill to Unknown,loaded,1,False,Mill,,3,

@@ -1,0 +1,4 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf 270826,workpiece:Ablauf%20270826:04fe8eca341290,16,16,True,True,False,False,0,0,True,clean
+Ablauf 270826,workpiece:Ablauf%20270826:045c26aad87280,7,7,False,False,False,False,0,0,False,degraded
+Ablauf 270826,workpiece:Ablauf%20270826:049627aad87280,0,0,False,False,False,False,0,0,False,degraded

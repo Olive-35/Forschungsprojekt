@@ -1,0 +1,8 @@
+﻿event_timestamp_source,n,median_latency_seconds,p95_latency_seconds,max_latency_seconds
+action.timestamp,815,3.942608,4.2998749,351.713308
+capture.timestamp,832,0.0,0.0,0.0
+payload.stoppedAt,39,3.902585,3.927989,4.419355
+payload.timestamp,910,3.92446,4.337192,518048.295487
+payload.ts,131,3.8964,351.344817,351.344817
+step.startedAt,118,3.9323699999999997,12.925692649999997,18.399372
+step.stoppedAt,152,3.9274674999999997,4.3016586,4.644137

@@ -1,0 +1,27 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,11.687181
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,9.642436
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A5,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,12.366542
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A6,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,14.388764
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A7,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,16.270083
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A8,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,14.979904
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A9,Transport departed from HBW to AIQS,loaded,2,True,HBW,AIQS,2,11.66664
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A10,Transport departed from AIQS to DPS,loaded,2,True,AIQS,DPS,1,9.494659
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A11,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,14.009891
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A12,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,14.763463
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A13,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,16.041161
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A14,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,15.030857
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A15,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,9.081336
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A16,Transport departed from Mill to DPS,loaded,2,True,Mill,DPS,2,11.644522
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A17,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,10.574084
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A18,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,9.337247
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A20,Transport departed from Mill to DPS,loaded,3,True,Mill,DPS,2,13.897956
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A21,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.300774
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A22,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,11.720032
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A23,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.531776
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A24,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,10.606059
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A25,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.52852
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A26,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,10.889628
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A27,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.83181
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A28,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,11.678329
+Ablauf 010726,transporttrip:Ablauf%20010726:1mO4%3A29,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.63768

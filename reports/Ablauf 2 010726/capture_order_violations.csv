@@ -1,0 +1,4 @@
+﻿topic,previous_line,current_line,previous_event_time,current_event_time,backwards_seconds
+ccu/order/active,7,147,2026-07-01 09:07:31.902820+00:00,2026-07-01 09:07:01.876+00:00,30.02682
+ccu/order/active,383,463,2026-07-01 09:08:45.644131+00:00,2026-07-01 09:08:09.414+00:00,36.230131
+ccu/order/completed,8,379,2026-07-01 09:07:31.902882+00:00,2026-07-01 09:07:01.876+00:00,30.026882

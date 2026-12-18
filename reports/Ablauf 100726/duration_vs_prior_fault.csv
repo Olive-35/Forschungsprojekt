@@ -1,0 +1,3 @@
+﻿prior_fault_observed,n,median_seconds,p25_seconds,p75_seconds
+False,12,9.0565,8.53855675,9.8556915
+True,2,8.4974035,7.66160525,9.33320175

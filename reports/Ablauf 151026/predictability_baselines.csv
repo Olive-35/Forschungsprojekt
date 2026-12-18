@@ -1,0 +1,370 @@
+﻿recording,target_transition,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+Ablauf 151026,Drilling completed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling completed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling completed -> Milling started,recording_median_in_sample,3,19.694666666666667,23.230000000000004,in-sample descriptive only
+Ablauf 151026,Drilling completed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling completed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling completed -> Quality inspection started,recording_median_in_sample,3,13.065999999999997,18.212999999999994,in-sample descriptive only
+Ablauf 151026,Drilling started -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling started -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling started -> Milling started,recording_median_in_sample,3,19.290666666666663,23.028000000000006,in-sample descriptive only
+Ablauf 151026,Drilling started -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling started -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Drilling started -> Quality inspection started,recording_median_in_sample,3,13.568999999999997,19.76599999999999,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at DPS from Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from Drill -> Drilling started,recording_median_in_sample,2,73.92269150000001,73.92269150000001,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at DPS from UNKNOWN -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from UNKNOWN -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at DPS from UNKNOWN -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at Drill from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Drill from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Drill from AIQS -> Milling started,recording_median_in_sample,2,8.4544855,8.4544855,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at Drill from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Drill from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Drill from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport arrived at Mill from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Mill from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport arrived at Mill from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to DPS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport departed from AIQS to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from AIQS to Drill -> Milling started,recording_median_in_sample,2,8.772910499999998,8.772910499999998,in-sample descriptive only
+Ablauf 151026,Empty transport departed from Drill to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from Drill to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from Drill to DPS -> Drilling started,recording_median_in_sample,2,74.10398199999999,74.10398199999999,in-sample descriptive only
+Ablauf 151026,Empty transport departed from HBW to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from HBW to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from HBW to Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Empty transport departed from HBW to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from HBW to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Empty transport departed from HBW to Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,FTS action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Drilling started,recording_median_in_sample,391,116.21432828644501,123.32918799999999,in-sample descriptive only
+Ablauf 151026,FTS action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Milling started,recording_median_in_sample,233,75.0576401802575,34.42660600000001,in-sample descriptive only
+Ablauf 151026,FTS action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS action state changed -> Quality inspection started,recording_median_in_sample,224,25.016770258928574,16.3519505,in-sample descriptive only
+Ablauf 151026,FTS control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Drilling started,recording_median_in_sample,230,109.21730597391306,108.338,in-sample descriptive only
+Ablauf 151026,FTS control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Milling started,recording_median_in_sample,140,83.93109187857142,46.524041,in-sample descriptive only
+Ablauf 151026,FTS control state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,FTS control state changed -> Quality inspection started,recording_median_in_sample,126,26.100961055555555,17.465967000000003,in-sample descriptive only
+Ablauf 151026,Inventory snapshot observed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Inventory snapshot observed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Inventory snapshot observed -> Drilling started,recording_median_in_sample,45,34.074511111111114,32.36500000000001,in-sample descriptive only
+Ablauf 151026,Inventory snapshot observed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Inventory snapshot observed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Inventory snapshot observed -> Milling started,recording_median_in_sample,25,26.26996,29.302999999999997,in-sample descriptive only
+Ablauf 151026,Milling completed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Milling completed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Milling completed -> Quality inspection started,recording_median_in_sample,6,50.72483333333333,38.55600000000001,in-sample descriptive only
+Ablauf 151026,Milling started -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Milling started -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Milling started -> Quality inspection started,recording_median_in_sample,6,50.72416666666667,38.053000000000004,in-sample descriptive only
+Ablauf 151026,Module action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Drilling started,recording_median_in_sample,36,102.16846855555555,89.90257000000003,in-sample descriptive only
+Ablauf 151026,Module action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Milling started,recording_median_in_sample,27,111.9699052962963,136.22,in-sample descriptive only
+Ablauf 151026,Module action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module action state changed -> Quality inspection started,recording_median_in_sample,27,33.72825925925926,31.339,in-sample descriptive only
+Ablauf 151026,Module control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module control state changed -> Drilling started,recording_median_in_sample,11,52.326375181818186,36.88417599999997,in-sample descriptive only
+Ablauf 151026,Module control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Module control state changed -> Milling started,recording_median_in_sample,6,14.728482500000013,8.237021499999997,in-sample descriptive only
+Ablauf 151026,Order control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order control state changed -> Drilling started,recording_median_in_sample,18,64.08035772222223,28.529061,in-sample descriptive only
+Ablauf 151026,Order control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order control state changed -> Milling started,recording_median_in_sample,9,49.42195633333333,19.529644999999988,in-sample descriptive only
+Ablauf 151026,Order created: Drill the workpiece -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Drill the workpiece -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Drill the workpiece -> Milling started,recording_median_in_sample,3,19.289666666666665,23.021,in-sample descriptive only
+Ablauf 151026,Order created: Drill the workpiece -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Drill the workpiece -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Drill the workpiece -> Quality inspection started,recording_median_in_sample,3,13.560000000000002,19.75,in-sample descriptive only
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,recording_median_in_sample,6,61.761,53.1665,in-sample descriptive only
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,recording_median_in_sample,3,14.713999999999999,8.257000000000005,in-sample descriptive only
+Ablauf 151026,Order created: Mill the workpiece -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Mill the workpiece -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Mill the workpiece -> Quality inspection started,recording_median_in_sample,6,50.71933333333334,38.0655,in-sample descriptive only
+Ablauf 151026,Order created: Receive the workpiece at the drilling station -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the drilling station -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the drilling station -> Drilling started,recording_median_in_sample,6,0.8815000000000003,0.2084999999999999,in-sample descriptive only
+Ablauf 151026,Order created: Receive the workpiece at the milling station -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the milling station -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the milling station -> Milling started,recording_median_in_sample,6,0.2876666666666668,0.23250000000000082,in-sample descriptive only
+Ablauf 151026,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,recording_median_in_sample,9,0.17466666666666678,0.11700000000000088,in-sample descriptive only
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Drilling started,recording_median_in_sample,6,18.47433333333333,13.392500000000005,in-sample descriptive only
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW -> Milling started,recording_median_in_sample,3,11.974999999999994,1.7129999999999939,in-sample descriptive only
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,recording_median_in_sample,3,6.194,1.5560000000000045,in-sample descriptive only
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,recording_median_in_sample,3,4.131,0.6859999999999999,in-sample descriptive only
+Ablauf 151026,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,recording_median_in_sample,6,27.19416666666666,20.216,in-sample descriptive only
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Drilling started,recording_median_in_sample,6,28.435166666666664,14.176000000000002,in-sample descriptive only
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order created: Store the workpiece in the HBW -> Milling started,recording_median_in_sample,3,5.351999999999994,5.248999999999995,in-sample descriptive only
+Ablauf 151026,Order requested -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order requested -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order requested -> Drilling started,recording_median_in_sample,6,73.33533333333334,55.47149999999999,in-sample descriptive only
+Ablauf 151026,Order requested -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order requested -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Order requested -> Milling started,recording_median_in_sample,3,18.238999999999994,17.411,in-sample descriptive only
+Ablauf 151026,Production step state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Drilling started,recording_median_in_sample,186,68.39466541935484,42.288477,in-sample descriptive only
+Ablauf 151026,Production step state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Milling started,recording_median_in_sample,118,77.19485900847457,76.601993,in-sample descriptive only
+Ablauf 151026,Production step state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Production step state changed -> Quality inspection started,recording_median_in_sample,81,36.63711791358025,32.86600000000001,in-sample descriptive only
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Drilling started,recording_median_in_sample,6,61.81909583333334,53.231097000000005,in-sample descriptive only
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS -> Milling started,recording_median_in_sample,3,14.778488666666666,8.619326000000001,in-sample descriptive only
+Ablauf 151026,Storage slot state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Storage slot state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Storage slot state changed -> Drilling started,recording_median_in_sample,12,25.13116666666666,12.472499999999997,in-sample descriptive only
+Ablauf 151026,Storage slot state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Storage slot state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Storage slot state changed -> Milling started,recording_median_in_sample,6,6.7473333333333345,4.904500000000013,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Drilling started,recording_median_in_sample,2,7.181410499999998,7.181410499999998,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Drill -> Quality inspection started,recording_median_in_sample,5,0.14011219999999974,0.12613499999999966,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from HBW -> Drilling started,recording_median_in_sample,2,15.959499999999998,15.959499999999998,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at AIQS from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at AIQS from Mill -> Quality inspection started,recording_median_in_sample,3,0.24117633333333366,0.10842599999999969,in-sample descriptive only
+Ablauf 151026,Transport arrived at DPS from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at DPS from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at DPS from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at DPS from Mill -> Drilling started,recording_median_in_sample,2,15.959499999999991,15.959499999999991,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from AIQS -> Drilling started,recording_median_in_sample,2,15.959499999999998,15.959499999999998,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from DPS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from HBW -> Drilling started,recording_median_in_sample,2,0.074268,0.074268,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from HBW -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Drilling started,recording_median_in_sample,3,105.93912366666667,4.343977000000001,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Drill from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Drill from Mill -> Quality inspection started,recording_median_in_sample,2,3.525302999999999,3.525302999999999,in-sample descriptive only
+Ablauf 151026,Transport arrived at HBW from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from DPS -> Drilling started,recording_median_in_sample,6,34.727877,22.526325999999997,in-sample descriptive only
+Ablauf 151026,Transport arrived at HBW from DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from DPS -> Milling started,recording_median_in_sample,3,11.606868,5.21607800000001,in-sample descriptive only
+Ablauf 151026,Transport arrived at HBW from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at HBW from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at HBW from Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from DPS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from Drill -> Milling started,recording_median_in_sample,3,0.2639956666666669,0.3402270000000005,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Drilling started,recording_median_in_sample,2,6.077031999999999,6.077031999999999,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Milling started,recording_median_in_sample,2,5.899532,5.899532,in-sample descriptive only
+Ablauf 151026,Transport arrived at Mill from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport arrived at Mill from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from AIQS to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from AIQS to DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to DPS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from AIQS to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Drill -> Drilling started,recording_median_in_sample,2,15.959499999999998,15.959499999999998,in-sample descriptive only
+Ablauf 151026,Transport departed from AIQS to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from AIQS to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from AIQS to Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Drill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to HBW -> Drilling started,recording_median_in_sample,6,34.863778833333335,23.192866500000008,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to HBW -> Milling started,recording_median_in_sample,3,11.585442666666674,7.182749000000001,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from DPS to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from DPS to Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from Drill to AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Drilling started,recording_median_in_sample,2,5.54982849999999,5.54982849999999,in-sample descriptive only
+Ablauf 151026,Transport departed from Drill to AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from Drill to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to AIQS -> Quality inspection started,recording_median_in_sample,5,0.7653360000000007,0.5466690000000014,in-sample descriptive only
+Ablauf 151026,Transport departed from Drill to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Drill to Mill -> Milling started,recording_median_in_sample,3,3.072716666666667,2.3114559999999997,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to AIQS -> Drilling started,recording_median_in_sample,2,15.959500000000002,15.959500000000002,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to AIQS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Drill -> Drilling started,recording_median_in_sample,2,0.028036999999999423,0.028036999999999423,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Drilling started,recording_median_in_sample,2,1.2443310000000025,1.2443310000000025,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Milling started,recording_median_in_sample,2,1.421831000000001,1.421831000000001,in-sample descriptive only
+Ablauf 151026,Transport departed from HBW to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from HBW to Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to AIQS -> Quality inspection started,recording_median_in_sample,3,0.9744449999999993,0.8627859999999998,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to DPS -> Drilling started,recording_median_in_sample,2,15.959499999999991,15.959499999999991,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Drilling started,recording_median_in_sample,3,106.62911433333333,2.2439360000000015,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to Drill -> Quality inspection started,recording_median_in_sample,2,1.4402964999999988,1.4402964999999988,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to HBW -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Transport departed from Mill to HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Transport departed from Mill to HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Milling started,recording_median_in_sample,3,5.937666666666665,1.6809999999999974,in-sample descriptive only
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after drilling -> Quality inspection started,recording_median_in_sample,3,3.651333333333332,0.9619999999999997,in-sample descriptive only
+Ablauf 151026,Workpiece picked up by the FTS after milling -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after milling -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece picked up by the FTS after milling -> Quality inspection started,recording_median_in_sample,6,27.684833333333334,20.56,in-sample descriptive only
+Ablauf 151026,Workpiece retrieved from the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece retrieved from the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece retrieved from the HBW -> Drilling started,recording_median_in_sample,9,23.78333333333333,16.15299999999999,in-sample descriptive only
+Ablauf 151026,Workpiece retrieved from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece retrieved from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece retrieved from the HBW -> Milling started,recording_median_in_sample,4,12.67725,7.900500000000008,in-sample descriptive only
+Ablauf 151026,Workpiece stored in the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece stored in the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece stored in the HBW -> Drilling started,recording_median_in_sample,6,22.91066666666667,7.744,in-sample descriptive only
+Ablauf 151026,Workpiece stored in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece stored in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf 151026,Workpiece stored in the HBW -> Milling started,recording_median_in_sample,3,5.925000000000002,4.867000000000019,in-sample descriptive only

@@ -1,0 +1,409 @@
+﻿recording,target_transition,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+1. Ablauf 100626,Drilling completed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling completed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling completed -> Milling started,recording_median_in_sample,3,68.35833333333332,9.113,in-sample descriptive only
+1. Ablauf 100626,Drilling completed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling completed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling completed -> Quality inspection started,recording_median_in_sample,2,10.974000000000004,10.974000000000004,in-sample descriptive only
+1. Ablauf 100626,Drilling started -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling started -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling started -> Milling started,recording_median_in_sample,3,68.29133333333333,7.915999999999997,in-sample descriptive only
+1. Ablauf 100626,Drilling started -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling started -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Drilling started -> Quality inspection started,recording_median_in_sample,2,11.06349999999999,11.06349999999999,in-sample descriptive only
+1. Ablauf 100626,Empty transport arrived at DPS from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at DPS from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at DPS from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Empty transport arrived at DPS from UNKNOWN -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at DPS from UNKNOWN -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at DPS from UNKNOWN -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Empty transport arrived at Drill from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at Drill from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport arrived at Drill from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Empty transport departed from AIQS to DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport departed from AIQS to DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport departed from AIQS to DPS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Empty transport departed from HBW to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport departed from HBW to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Empty transport departed from HBW to Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,FTS action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Drilling started,recording_median_in_sample,387,180.2112237622739,96.778621,in-sample descriptive only
+1. Ablauf 100626,FTS action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Milling started,recording_median_in_sample,299,134.843209729097,55.373988,in-sample descriptive only
+1. Ablauf 100626,FTS action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS action state changed -> Quality inspection started,recording_median_in_sample,297,35.00451335353535,33.999703999999994,in-sample descriptive only
+1. Ablauf 100626,FTS control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Drilling started,recording_median_in_sample,224,173.28751274107142,100.306892,in-sample descriptive only
+1. Ablauf 100626,FTS control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Milling started,recording_median_in_sample,167,142.13626763473053,56.833004,in-sample descriptive only
+1. Ablauf 100626,FTS control state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,FTS control state changed -> Quality inspection started,recording_median_in_sample,164,35.28895202439024,35.191717,in-sample descriptive only
+1. Ablauf 100626,Inventory snapshot observed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Inventory snapshot observed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Inventory snapshot observed -> Drilling started,recording_median_in_sample,65,116.9005076923077,79.94299999999998,in-sample descriptive only
+1. Ablauf 100626,Inventory snapshot observed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Inventory snapshot observed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Inventory snapshot observed -> Milling started,recording_median_in_sample,28,130.3462857142857,105.29249999999999,in-sample descriptive only
+1. Ablauf 100626,Milling completed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Milling completed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Milling completed -> Quality inspection started,recording_median_in_sample,4,40.811749999999996,25.573000000000008,in-sample descriptive only
+1. Ablauf 100626,Milling started -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Milling started -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Milling started -> Quality inspection started,recording_median_in_sample,4,41.057,26.070000000000007,in-sample descriptive only
+1. Ablauf 100626,Module action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Drilling started,recording_median_in_sample,27,204.72706474074076,225.612,in-sample descriptive only
+1. Ablauf 100626,Module action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Milling started,recording_median_in_sample,20,200.23198095000004,145.454,in-sample descriptive only
+1. Ablauf 100626,Module action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module action state changed -> Quality inspection started,recording_median_in_sample,18,59.54299999999999,61.045000000000016,in-sample descriptive only
+1. Ablauf 100626,Module control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Drilling started,recording_median_in_sample,14,176.35861914285715,222.23143149999999,in-sample descriptive only
+1. Ablauf 100626,Module control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Milling started,recording_median_in_sample,5,93.62837579999999,0.306461000000013,in-sample descriptive only
+1. Ablauf 100626,Module control state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Module control state changed -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Order control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order control state changed -> Drilling started,recording_median_in_sample,18,188.56721505555555,183.18571499999996,in-sample descriptive only
+1. Ablauf 100626,Order control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order control state changed -> Milling started,recording_median_in_sample,7,167.10450685714287,133.589475,in-sample descriptive only
+1. Ablauf 100626,Order created: Drill the workpiece -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Drill the workpiece -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Drill the workpiece -> Milling started,recording_median_in_sample,3,68.29133333333334,7.893000000000001,in-sample descriptive only
+1. Ablauf 100626,Order created: Drill the workpiece -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Drill the workpiece -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Drill the workpiece -> Quality inspection started,recording_median_in_sample,2,11.059999999999988,11.059999999999988,in-sample descriptive only
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Drilling started,recording_median_in_sample,5,160.42260000000002,222.18000000000006,in-sample descriptive only
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,recording_median_in_sample,2,117.02800000000002,117.02800000000002,in-sample descriptive only
+1. Ablauf 100626,Order created: Mill the workpiece -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Mill the workpiece -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Mill the workpiece -> Quality inspection started,recording_median_in_sample,4,41.05800000000001,26.079,in-sample descriptive only
+1. Ablauf 100626,Order created: Receive the workpiece at the drilling station -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the drilling station -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the drilling station -> Drilling started,recording_median_in_sample,5,0.31699999999999984,0.37099999999999866,in-sample descriptive only
+1. Ablauf 100626,Order created: Receive the workpiece at the milling station -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the milling station -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the milling station -> Milling started,recording_median_in_sample,5,0.24379999999999952,0.1850000000000005,in-sample descriptive only
+1. Ablauf 100626,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,recording_median_in_sample,6,0.19400000000000026,0.0965000000000007,in-sample descriptive only
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Drilling started,recording_median_in_sample,5,32.498000000000005,37.48400000000001,in-sample descriptive only
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW -> Milling started,recording_median_in_sample,2,80.2045,80.2045,in-sample descriptive only
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Milling started,recording_median_in_sample,2,18.689500000000002,18.689500000000002,in-sample descriptive only
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,recording_median_in_sample,2,8.229,8.229,in-sample descriptive only
+1. Ablauf 100626,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Return the workpiece from the milling station to the FTS -> Quality inspection started,recording_median_in_sample,4,21.961250000000003,20.8395,in-sample descriptive only
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Drilling started,recording_median_in_sample,5,153.92059999999998,217.75900000000001,in-sample descriptive only
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order created: Store the workpiece in the HBW -> Milling started,recording_median_in_sample,2,135.02900000000002,135.02900000000002,in-sample descriptive only
+1. Ablauf 100626,Order requested -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order requested -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order requested -> Drilling started,recording_median_in_sample,5,206.59859999999998,216.32599999999996,in-sample descriptive only
+1. Ablauf 100626,Order requested -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order requested -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Order requested -> Milling started,recording_median_in_sample,2,116.11500000000001,116.11500000000001,in-sample descriptive only
+1. Ablauf 100626,Production step state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Drilling started,recording_median_in_sample,154,193.87800380519482,223.84789000000006,in-sample descriptive only
+1. Ablauf 100626,Production step state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Milling started,recording_median_in_sample,87,194.01072616091952,198.94505400000003,in-sample descriptive only
+1. Ablauf 100626,Production step state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Production step state changed -> Quality inspection started,recording_median_in_sample,59,50.706834813559325,49.826,in-sample descriptive only
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Drilling started,recording_median_in_sample,5,160.4879494,222.18728100000004,in-sample descriptive only
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS -> Milling started,recording_median_in_sample,2,116.99070700000001,116.99070700000001,in-sample descriptive only
+1. Ablauf 100626,Storage slot state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Storage slot state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Storage slot state changed -> Drilling started,recording_median_in_sample,10,153.73340000000002,218.485,in-sample descriptive only
+1. Ablauf 100626,Storage slot state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Storage slot state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Storage slot state changed -> Milling started,recording_median_in_sample,4,140.13475000000003,133.05,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from DPS -> Quality inspection started,recording_median_in_sample,3,24.086999000000002,0.19299700000000009,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Milling started,recording_median_in_sample,2,172.6462075,172.6462075,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from HBW -> Quality inspection started,recording_median_in_sample,3,3.5679926666666666,0.9243930000000002,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at AIQS from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at AIQS from Mill -> Quality inspection started,recording_median_in_sample,2,41.499,41.499,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Milling started,recording_median_in_sample,3,143.32833933333333,62.00399999999999,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Drill -> Quality inspection started,recording_median_in_sample,3,24.022666666666666,15.766536000000002,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from HBW -> Drilling started,recording_median_in_sample,6,171.5148333333333,37.270402499999996,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at DPS from Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from DPS -> Drilling started,recording_median_in_sample,6,171.5148333333333,37.5199485,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from HBW -> Milling started,recording_median_in_sample,3,20.668000000000003,27.068574999999996,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Drill from Mill -> Quality inspection started,recording_median_in_sample,2,36.03399999999999,36.03399999999999,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Milling started,recording_median_in_sample,2,135.68723,135.68723,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from AIQS -> Quality inspection started,recording_median_in_sample,2,5.833348499999996,5.833348499999996,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Drilling started,recording_median_in_sample,3,14.917030666666667,7.2907710000000066,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Milling started,recording_median_in_sample,2,117.27816050000001,117.27816050000001,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from DPS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Drilling started,recording_median_in_sample,4,190.32332075,90.6048055,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Drilling started,recording_median_in_sample,2,6.311101500000007,6.311101500000007,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at HBW from Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from AIQS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from DPS -> Milling started,recording_median_in_sample,2,31.001999999999995,31.001999999999995,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Milling started,recording_median_in_sample,2,5.657594,5.657594,in-sample descriptive only
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport arrived at Mill from HBW -> Quality inspection started,recording_median_in_sample,3,27.666,36.741591,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Milling started,recording_median_in_sample,2,136.23605500000002,136.23605500000002,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to HBW -> Quality inspection started,recording_median_in_sample,2,5.246699499999998,5.246699499999998,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from AIQS to Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to AIQS -> Quality inspection started,recording_median_in_sample,3,24.425256666666666,1.20777,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Drill -> Drilling started,recording_median_in_sample,6,171.5148333333333,37.159653999999996,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Drilling started,recording_median_in_sample,3,14.587706333333339,6.752226000000007,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Milling started,recording_median_in_sample,2,117.05344649999998,117.05344649999998,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from DPS to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from DPS to Mill -> Milling started,recording_median_in_sample,2,31.002000000000002,31.002000000000002,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Milling started,recording_median_in_sample,3,143.30949133333334,62.004000000000005,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to DPS -> Quality inspection started,recording_median_in_sample,3,24.02266666666667,16.223506,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to HBW -> Drilling started,recording_median_in_sample,4,190.48364575000002,89.9528325,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to HBW -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to Mill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Drill to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Drill to Mill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Milling started,recording_median_in_sample,2,173.8965685,173.8965685,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to AIQS -> Quality inspection started,recording_median_in_sample,3,3.1120020000000004,2.057143,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to DPS -> Drilling started,recording_median_in_sample,6,171.5148333333333,37.6116535,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Drill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Drill -> Milling started,recording_median_in_sample,3,44.335105666666664,62.00400000000002,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Milling started,recording_median_in_sample,2,5.834273,5.834273,in-sample descriptive only
+1. Ablauf 100626,Transport departed from HBW to Mill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from HBW to Mill -> Quality inspection started,recording_median_in_sample,3,27.665999999999997,36.520123999999996,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to AIQS -> Quality inspection started,recording_median_in_sample,2,41.498999999999995,41.498999999999995,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to DPS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to DPS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to DPS -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to DPS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Drilling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to Drill -> Quality inspection started,recording_median_in_sample,2,36.034000000000006,36.034000000000006,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Drilling started,recording_median_in_sample,2,7.451250500000015,7.451250500000015,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Transport departed from Mill to HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Transport departed from Mill to HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Milling started,recording_median_in_sample,3,21.304666666666666,27.081000000000003,in-sample descriptive only
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling -> Quality inspection started,recording_median_in_sample,2,8.001000000000005,8.001000000000005,in-sample descriptive only
+1. Ablauf 100626,Workpiece picked up by the FTS after milling -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after milling -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece picked up by the FTS after milling -> Quality inspection started,recording_median_in_sample,4,21.982500000000005,20.462000000000007,in-sample descriptive only
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Drilling started,recording_median_in_sample,7,105.4767142857143,66.196,in-sample descriptive only
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece retrieved from the HBW -> Milling started,recording_median_in_sample,3,163.35866666666666,133.07999999999998,in-sample descriptive only
+1. Ablauf 100626,Workpiece stored in the HBW -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece stored in the HBW -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece stored in the HBW -> Drilling started,recording_median_in_sample,5,154.0232,216.88399999999996,in-sample descriptive only
+1. Ablauf 100626,Workpiece stored in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece stored in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+1. Ablauf 100626,Workpiece stored in the HBW -> Milling started,recording_median_in_sample,2,133.055,133.055,in-sample descriptive only

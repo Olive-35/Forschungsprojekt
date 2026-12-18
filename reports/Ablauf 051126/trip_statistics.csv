@@ -1,0 +1,32 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,12.478247
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A3,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,39.495696
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A5,Transport departed from HBW to Drill,loaded,1,False,HBW,Drill,3,19.367
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A6,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,12.635106
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A7,Empty transport departed from HBW to DPS,empty,1,False,HBW,DPS,2,12.412749
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A8,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.562407
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A9,Transport departed from Drill to Mill,loaded,1,False,Drill,Mill,3,18.249289
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A11,Empty transport departed from Mill to DPS,empty,1,False,Mill,DPS,2,12.958555
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A12,Transport departed from DPS to Mill,loaded,2,True,DPS,Mill,2,12.858623
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A14,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,12.426211
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A15,Transport departed from AIQS to DPS,loaded,2,True,AIQS,DPS,1,9.789719999999999
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A16,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,23.87821
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A17,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,11.336733
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A18,Transport departed from Mill to Drill,loaded,1,False,Mill,Drill,3,17.65064
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A20,Empty transport departed from Drill to Mill,empty,1,False,Drill,Mill,3,21.436297
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A21,Empty transport departed from HBW to DPS,empty,1,False,HBW,DPS,2,12.117229
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A22,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,13.966839
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A23,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,11.465295
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A24,Transport departed from Drill to AIQS,loaded,2,True,Drill,AIQS,2,12.590915
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A27,Empty transport departed from AIQS to DPS,empty,1,False,AIQS,DPS,1,9.275135
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A29,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,20.473588
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A31,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,10.456441
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A34,Transport departed from Drill to AIQS,loaded,1,False,Drill,AIQS,2,12.146681
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A35,Empty transport departed from AIQS to Drill,empty,1,False,AIQS,Drill,2,14.90285
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A37,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,13.542157
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A38,Transport departed from DPS to Mill,loaded,2,True,DPS,Mill,2,13.891524
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A40,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,15.347638
+Ablauf 051126,transporttrip:Ablauf%20051126:8zCC%3A41,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,16.183047
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A42,Transport departed from AIQS to HBW,loaded,1,False,AIQS,HBW,2,12.428309
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A45,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,9.29919
+Ablauf 051126,transporttrip:Ablauf%20051126:ylK4%3A46,Transport departed from Mill to Unknown,loaded,1,False,Mill,,2,

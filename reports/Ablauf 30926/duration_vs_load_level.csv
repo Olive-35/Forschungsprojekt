@@ -1,0 +1,4 @@
+﻿step,load_level,n,median_seconds,p25_seconds,p75_seconds
+Drilling,"(1.999, 3.0]",1,8.953,8.953,8.953
+Milling,"(1.999, 3.0]",2,9.9765,9.964749999999999,9.98825
+Quality inspection,"(1.999, 3.0]",2,8.412373,8.391766,8.43298

@@ -1,0 +1,54 @@
+﻿recording,event_type,count
+Ablauf 2 & 3 270826,FTS action state changed,161
+Ablauf 2 & 3 270826,Production step state changed,138
+Ablauf 2 & 3 270826,Resource availability changed,100
+Ablauf 2 & 3 270826,FTS control state changed,98
+Ablauf 2 & 3 270826,Module action state changed,70
+Ablauf 2 & 3 270826,Control queue snapshot,53
+Ablauf 2 & 3 270826,Module control state changed,42
+Ablauf 2 & 3 270826,Inventory snapshot observed,34
+Ablauf 2 & 3 270826,Order control state changed,15
+Ablauf 2 & 3 270826,Storage slot state changed,12
+Ablauf 2 & 3 270826,Order requested,11
+Ablauf 2 & 3 270826,Storage slot state observed,9
+Ablauf 2 & 3 270826,Resource availability observed,8
+Ablauf 2 & 3 270826,Resource connection state observed,7
+Ablauf 2 & 3 270826,Order created: Read or write the workpiece NFC data,7
+Ablauf 2 & 3 270826,Module control state observed,5
+Ablauf 2 & 3 270826,Order created: Introduce a raw workpiece into the factory at the DPS,5
+Ablauf 2 & 3 270826,Raw workpiece delivered to the FTS at the DPS,5
+Ablauf 2 & 3 270826,Order created: Read the workpiece color,5
+Ablauf 2 & 3 270826,Order created: Store the workpiece in the HBW,4
+Ablauf 2 & 3 270826,Workpiece stored in the HBW,4
+Ablauf 2 & 3 270826,Transport departed from DPS to HBW,3
+Ablauf 2 & 3 270826,Transport arrived at HBW from DPS,3
+Ablauf 2 & 3 270826,Order created: Retrieve the workpiece from the HBW,3
+Ablauf 2 & 3 270826,Workpiece retrieved from the HBW,3
+Ablauf 2 & 3 270826,FTS control state observed,2
+Ablauf 2 & 3 270826,Transport departed from DPS to Drill,2
+Ablauf 2 & 3 270826,Transport arrived at Drill from DPS,2
+Ablauf 2 & 3 270826,Order created: Receive the workpiece at the drilling station,2
+Ablauf 2 & 3 270826,Transport departed from HBW to Mill,2
+Ablauf 2 & 3 270826,Transport arrived at Mill from HBW,2
+Ablauf 2 & 3 270826,Transport departed from HBW to DPS,1
+Ablauf 2 & 3 270826,Transport arrived at DPS from HBW,1
+Ablauf 2 & 3 270826,Drilling started,1
+Ablauf 2 & 3 270826,Order created: Drill the workpiece,1
+Ablauf 2 & 3 270826,Transport departed from Drill to HBW,1
+Ablauf 2 & 3 270826,Drilling completed,1
+Ablauf 2 & 3 270826,Transport arrived at HBW from Drill,1
+Ablauf 2 & 3 270826,Empty transport departed from HBW to Drill,1
+Ablauf 2 & 3 270826,Order created: Return the workpiece from the drilling station to the FTS,1
+Ablauf 2 & 3 270826,Empty transport arrived at Drill from HBW,1
+Ablauf 2 & 3 270826,Empty transport departed from HBW to DPS,1
+Ablauf 2 & 3 270826,Empty transport arrived at DPS from HBW,1
+Ablauf 2 & 3 270826,Order created: Receive the workpiece at the milling station,1
+Ablauf 2 & 3 270826,Milling started,1
+Ablauf 2 & 3 270826,Order created: Mill the workpiece,1
+Ablauf 2 & 3 270826,Empty transport departed from Mill to HBW,1
+Ablauf 2 & 3 270826,Milling completed,1
+Ablauf 2 & 3 270826,Empty transport arrived at HBW from Mill,1
+Ablauf 2 & 3 270826,Order created: Return the workpiece from the milling station to the FTS,1
+Ablauf 2 & 3 270826,Workpiece picked up by the FTS after milling,1
+Ablauf 2 & 3 270826,Transport departed from Mill to DPS,1
+Ablauf 2 & 3 270826,Transport arrived at DPS from Mill,1

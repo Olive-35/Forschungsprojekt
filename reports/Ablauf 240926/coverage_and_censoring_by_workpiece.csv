@@ -1,0 +1,3 @@
+﻿workpiece_id,first_process_time,last_process_time,first_event_at_window_boundary,last_event_at_window_boundary,left_censored,right_censored,starts_without_end,ends_without_start,trace_status
+workpiece:Ablauf%20240926:045c26aad87280,2026-09-24 07:47:30.020000+00:00,2026-09-24 07:50:48.909000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20240926:045227aad87280,2026-09-24 07:48:36.708401+00:00,2026-09-24 07:52:27.690523+00:00,False,False,False,False,0,0,interior

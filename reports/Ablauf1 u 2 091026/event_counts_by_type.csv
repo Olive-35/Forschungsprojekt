@@ -1,0 +1,76 @@
+﻿recording,event_type,count
+Ablauf1 u 2 091026,FTS action state changed,839
+Ablauf1 u 2 091026,Production step state changed,608
+Ablauf1 u 2 091026,Resource availability changed,471
+Ablauf1 u 2 091026,FTS control state changed,469
+Ablauf1 u 2 091026,Module action state changed,257
+Ablauf1 u 2 091026,Control queue snapshot,233
+Ablauf1 u 2 091026,Module control state changed,120
+Ablauf1 u 2 091026,Inventory snapshot observed,116
+Ablauf1 u 2 091026,Order control state changed,54
+Ablauf1 u 2 091026,Storage slot state changed,43
+Ablauf1 u 2 091026,Order requested,32
+Ablauf1 u 2 091026,Order created: Read or write the workpiece NFC data,18
+Ablauf1 u 2 091026,Order created: Introduce a raw workpiece into the factory at the DPS,16
+Ablauf1 u 2 091026,Raw workpiece delivered to the FTS at the DPS,16
+Ablauf1 u 2 091026,Order created: Read the workpiece color,16
+Ablauf1 u 2 091026,Order created: Store the workpiece in the HBW,15
+Ablauf1 u 2 091026,Workpiece stored in the HBW,15
+Ablauf1 u 2 091026,Order created: Inspect the workpiece quality,14
+Ablauf1 u 2 091026,Quality inspection completed,14
+Ablauf1 u 2 091026,Order created: Retrieve the workpiece from the HBW,13
+Ablauf1 u 2 091026,Workpiece retrieved from the HBW,12
+Ablauf1 u 2 091026,Storage slot state observed,9
+Ablauf1 u 2 091026,Resource availability observed,8
+Ablauf1 u 2 091026,Order created: Receive the workpiece at the milling station,8
+Ablauf1 u 2 091026,Transport departed from DPS to Drill,8
+Ablauf1 u 2 091026,Transport arrived at Drill from DPS,8
+Ablauf1 u 2 091026,Order created: Receive the workpiece at the drilling station,8
+Ablauf1 u 2 091026,Drilling started,8
+Ablauf1 u 2 091026,Order created: Drill the workpiece,8
+Ablauf1 u 2 091026,Drilling completed,8
+Ablauf1 u 2 091026,Resource connection state observed,7
+Ablauf1 u 2 091026,Milling started,7
+Ablauf1 u 2 091026,Order created: Mill the workpiece,7
+Ablauf1 u 2 091026,Milling completed,7
+Ablauf1 u 2 091026,Order created: Receive the workpiece at the quality inspection station,7
+Ablauf1 u 2 091026,Quality inspection started,7
+Ablauf1 u 2 091026,Transport departed from HBW to Drill,7
+Ablauf1 u 2 091026,Transport arrived at Drill from HBW,7
+Ablauf1 u 2 091026,Order created: Return the workpiece from the drilling station to the FTS,7
+Ablauf1 u 2 091026,Workpiece picked up by the FTS after drilling,7
+Ablauf1 u 2 091026,Transport departed from Mill to HBW,6
+Ablauf1 u 2 091026,Transport arrived at HBW from Mill,6
+Ablauf1 u 2 091026,Order created: Return the workpiece from the milling station to the FTS,6
+Ablauf1 u 2 091026,Workpiece picked up by the FTS after milling,6
+Ablauf1 u 2 091026,Module control state observed,5
+Ablauf1 u 2 091026,Transport departed from AIQS to HBW,5
+Ablauf1 u 2 091026,Transport arrived at HBW from AIQS,5
+Ablauf1 u 2 091026,Transport departed from Drill to DPS,5
+Ablauf1 u 2 091026,Transport arrived at DPS from Drill,5
+Ablauf1 u 2 091026,Transport departed from Drill to Mill,5
+Ablauf1 u 2 091026,Transport arrived at Mill from Drill,5
+Ablauf1 u 2 091026,Transport departed from DPS to HBW,4
+Ablauf1 u 2 091026,Transport arrived at HBW from DPS,4
+Ablauf1 u 2 091026,Transport departed from DPS to Mill,4
+Ablauf1 u 2 091026,Transport arrived at Mill from DPS,4
+Ablauf1 u 2 091026,Transport departed from Drill to AIQS,4
+Ablauf1 u 2 091026,Transport arrived at AIQS from Drill,4
+Ablauf1 u 2 091026,Transport departed from HBW to Mill,3
+Ablauf1 u 2 091026,Transport arrived at Mill from HBW,3
+Ablauf1 u 2 091026,Transport departed from Mill to DPS,3
+Ablauf1 u 2 091026,Transport arrived at DPS from Mill,3
+Ablauf1 u 2 091026,FTS control state observed,2
+Ablauf1 u 2 091026,Empty transport departed from HBW to DPS,2
+Ablauf1 u 2 091026,Empty transport arrived at DPS from HBW,2
+Ablauf1 u 2 091026,Transport departed from HBW to DPS,2
+Ablauf1 u 2 091026,Transport arrived at DPS from HBW,2
+Ablauf1 u 2 091026,Transport departed from AIQS to DPS,2
+Ablauf1 u 2 091026,Transport arrived at DPS from AIQS,2
+Ablauf1 u 2 091026,Transport departed from Mill to AIQS,2
+Ablauf1 u 2 091026,Transport arrived at AIQS from Mill,2
+Ablauf1 u 2 091026,Resource connection state changed,2
+Ablauf1 u 2 091026,Transport departed from Drill to HBW,1
+Ablauf1 u 2 091026,Transport arrived at HBW from Drill,1
+Ablauf1 u 2 091026,Transport departed from HBW to AIQS,1
+Ablauf1 u 2 091026,Transport arrived at AIQS from HBW,1

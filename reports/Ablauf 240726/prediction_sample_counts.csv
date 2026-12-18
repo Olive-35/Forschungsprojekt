@@ -1,0 +1,7 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Drilling started,WHITE,clean,124,0
+Quality inspection started,WHITE,clean,101,0
+,BLUE,degraded,306,306
+,RED,degraded,6,6
+,WHITE,clean,17,17
+,WHITE,degraded,4,4

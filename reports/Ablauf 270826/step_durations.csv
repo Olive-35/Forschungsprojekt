@@ -1,0 +1,2 @@
+﻿recording,workpiece_id,order_id,resource,step,start_event_id,end_event_id,start_time,end_time,duration_seconds
+Ablauf 270826,workpiece:Ablauf%20270826:04fe8eca341290,fa8e9f9a-ae66-4407-affd-c4daad5a6ad8,SVR3QL1089,Drilling,event:Ablauf%20270826:00000256,event:Ablauf%20270826:00000289,2026-08-27 08:26:38.557+00:00,2026-08-27 08:26:47.502+00:00,8.945

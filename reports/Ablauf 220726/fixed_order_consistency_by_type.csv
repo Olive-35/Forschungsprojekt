@@ -1,0 +1,4 @@
+﻿workpiece_type,workpieces,distinct_variants,dominant_variant_frequency,dominant_variant_share,fixed_order_candidate
+BLUE,2,2,1,0.5,False
+RED,1,1,1,1.0,True
+WHITE,1,1,1,1.0,True

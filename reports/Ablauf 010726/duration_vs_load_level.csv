@@ -1,0 +1,4 @@
+﻿step,load_level,n,median_seconds,p25_seconds,p75_seconds
+Drilling,"(0.999, 3.0]",2,9.461,9.2045,9.717500000000001
+Milling,"(0.999, 3.0]",1,8.953,8.953,8.953
+Milling,"(3.0, 4.0]",1,9.164,9.164,9.164

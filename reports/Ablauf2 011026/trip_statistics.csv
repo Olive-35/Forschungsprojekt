@@ -1,0 +1,13 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A1,Empty transport departed from AIQS to DPS,empty,1,False,AIQS,DPS,1,8.733081
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A2,Empty transport departed from HBW to HBW,empty,0,False,HBW,HBW,3,77.751539
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A3,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.441043
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A4,Empty transport departed from HBW to DPS,empty,1,False,HBW,DPS,2,10.650624
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A5,Transport departed from HBW to Drill,loaded,1,False,HBW,Drill,3,17.375841
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A7,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,9.689774
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A8,Transport departed from Drill to Mill,loaded,1,False,Drill,Mill,3,20.107883
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A10,Transport departed from Mill to AIQS,loaded,1,False,Mill,AIQS,2,14.693431
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A13,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,8.315558
+Ablauf2 011026,transporttrip:Ablauf2%20011026:8zCC%3A14,Transport departed from Mill to Drill,loaded,1,False,Mill,Drill,3,15.253892
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A15,Empty transport departed from AIQS to Mill,empty,1,False,AIQS,Mill,2,13.633879
+Ablauf2 011026,transporttrip:Ablauf2%20011026:ylK4%3A16,Transport departed from Mill to AIQS,loaded,1,False,Mill,AIQS,2,14.894983

@@ -1,0 +1,45 @@
+﻿recording,event_type,count
+Ablauf 180926,FTS action state changed,132
+Ablauf 180926,Production step state changed,103
+Ablauf 180926,Resource availability changed,90
+Ablauf 180926,FTS control state changed,84
+Ablauf 180926,Module action state changed,40
+Ablauf 180926,Control queue snapshot,38
+Ablauf 180926,Inventory snapshot observed,25
+Ablauf 180926,Module control state changed,23
+Ablauf 180926,Storage slot state observed,9
+Ablauf 180926,Order control state changed,9
+Ablauf 180926,Storage slot state changed,9
+Ablauf 180926,Resource availability observed,8
+Ablauf 180926,Resource connection state observed,7
+Ablauf 180926,Order requested,6
+Ablauf 180926,Module control state observed,5
+Ablauf 180926,Resource connection state changed,4
+Ablauf 180926,Order created: Read or write the workpiece NFC data,3
+Ablauf 180926,Order created: Introduce a raw workpiece into the factory at the DPS,3
+Ablauf 180926,Raw workpiece delivered to the FTS at the DPS,3
+Ablauf 180926,Transport departed from DPS to HBW,3
+Ablauf 180926,Transport arrived at HBW from DPS,3
+Ablauf 180926,Order created: Store the workpiece in the HBW,3
+Ablauf 180926,Workpiece stored in the HBW,3
+Ablauf 180926,Order created: Retrieve the workpiece from the HBW,3
+Ablauf 180926,Workpiece retrieved from the HBW,3
+Ablauf 180926,FTS control state observed,2
+Ablauf 180926,Order created: Read the workpiece color,2
+Ablauf 180926,Transport departed from HBW to Drill,2
+Ablauf 180926,Transport arrived at Drill from HBW,2
+Ablauf 180926,Order created: Receive the workpiece at the drilling station,2
+Ablauf 180926,Drilling started,2
+Ablauf 180926,Order created: Drill the workpiece,2
+Ablauf 180926,Drilling completed,2
+Ablauf 180926,Order created: Return the workpiece from the drilling station to the FTS,2
+Ablauf 180926,Workpiece picked up by the FTS after drilling,2
+Ablauf 180926,Empty transport departed from UNKNOWN to DPS,1
+Ablauf 180926,Empty transport arrived at DPS from UNKNOWN,1
+Ablauf 180926,Empty transport departed from Drill to DPS,1
+Ablauf 180926,Empty transport arrived at DPS from Drill,1
+Ablauf 180926,Empty transport departed from HBW to Drill,1
+Ablauf 180926,Empty transport arrived at Drill from HBW,1
+Ablauf 180926,Transport departed from Drill to Mill,1
+Ablauf 180926,Transport arrived at Mill from Drill,1
+Ablauf 180926,Order created: Receive the workpiece at the milling station,1

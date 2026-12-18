@@ -35,6 +35,7 @@ OBJECT_TYPE_NAMES = (
     "Location",
     "Recording",
     "ControlQueue",
+    "Inventory",
 )
 
 TEMPORAL_ATTRIBUTE_NAMES = {
@@ -50,6 +51,24 @@ TEMPORAL_ATTRIBUTE_NAMES = {
     "operation_stopped_at",
     "observation_start",
     "observation_end",
+}
+
+
+EVENT_POLICY = {
+    "process_events": True,
+    "order_requests": True,
+    "order_state_changes": True,
+    "production_step_changes": True,
+    "resource_state_changes": True,
+    "resource_action_changes": True,
+    "fts_state_changes": True,
+    "queue_snapshots": False,
+    "inventory_snapshots": False,
+    "storage_slot_changes": True,
+    "battery_value_changes": False,
+    "repeated_state_observations": False,
+    "emit_initial_state_events": False,
+    "emit_state_change_events": True,
 }
 
 
@@ -507,14 +526,14 @@ def _control_events(
     order_workpieces: dict[str, list[str]],
     trip_by_source_line: dict[int, str],
     filtered_module_finishes: set[tuple[int, str, str]],
+    policy: dict[str, bool] | None = None,
 ) -> list[dict[str, Any]]:
     """Derive control-plane events from order, resource, FTS, and stock topics.
 
-    The function emits state observations only at first observation or when
-    relevant state changes. Raw periodic snapshots remain represented by
-    aggregate queue and inventory observations where their counts are useful
-    as predictive features.
+    The function applies a centralized event policy. Initial observations are
+    object state history, while subsequent relevant changes become events.
     """
+    policy = policy or EVENT_POLICY
     requests, order_requests = _request_correlations(records)
     events: list[dict[str, Any]] = []
     order_states: dict[str, str] = {}
@@ -639,7 +658,8 @@ def _control_events(
                     queue_event["_object_updates"] = {
                         "ControlQueue": {recording_id: step_counts}
                     }
-                    events.append(queue_event)
+                    if policy["queue_snapshots"]:
+                        events.append(queue_event)
 
             for item in items:
                 order_id = _find_scalar(item, "orderId")
@@ -826,7 +846,6 @@ def _control_events(
                         item.get("available"),
                         item.get("assigned"),
                         item.get("charging"),
-                        item.get("batteryPercentage"),
                     )
                     if resource_states.get(resource_id) == state_values:
                         continue
@@ -844,9 +863,7 @@ def _control_events(
                         "paired_since": item.get("pairedSince"),
                     }
                     event = _make_control_event(
-                        "Resource availability observed"
-                        if previous is None
-                        else "Resource availability changed",
+                        "Resource state changed",
                         record,
                         item,
                         [
@@ -857,6 +874,7 @@ def _control_events(
                         resource_kind=resource_kind,
                         resource_subtype=subtype,
                         event_attributes={
+                            "state_category": "availability",
                             "connected": item.get("connected"),
                             "available_state": item.get("available"),
                             "assigned": item.get("assigned"),
@@ -874,7 +892,10 @@ def _control_events(
                         },
                         object_updates={"Resource": {resource_id: attr}},
                     )
-                    if event is not None:
+                    if event is not None and (
+                        previous is not None
+                        or policy["emit_initial_state_events"]
+                    ):
                         events.append(event)
 
         elif topic.endswith("/connection"):
@@ -887,9 +908,7 @@ def _control_events(
             if state is not None and (previous is None or previous[0] != state):
                 resource_states[key] = (state,)
                 event = _make_control_event(
-                    "Resource connection state observed"
-                    if previous is None
-                    else "Resource connection state changed",
+                    "Resource state changed",
                     record,
                     payload,
                     [
@@ -900,6 +919,7 @@ def _control_events(
                     resource_kind=kind,
                     resource_subtype=subtype,
                     event_attributes={
+                        "state_category": "connection",
                         "connection_state": state,
                         "previous_connection_state": (
                             previous[0] if previous is not None else None
@@ -909,7 +929,10 @@ def _control_events(
                         "Resource": {resource_id: {"connection_state": state}}
                     },
                 )
-                if event is not None:
+                if event is not None and (
+                    previous is not None
+                    or policy["emit_initial_state_events"]
+                ):
                     events.append(event)
 
         elif topic.endswith("/state") and topic.startswith("fts/v1/ff/"):
@@ -938,7 +961,6 @@ def _control_events(
                 "error_signature": json.dumps(
                     errors, ensure_ascii=False, sort_keys=True, default=str
                 ),
-                "battery_percentage": battery.get("percentage"),
             }
             previous = fts_states.get(resource_id)
             changed_fields = [
@@ -972,9 +994,7 @@ def _control_events(
                     "battery_voltage": battery.get("currentVoltage"),
                 }
                 event = _make_control_event(
-                    "FTS control state observed"
-                    if previous is None
-                    else "FTS control state changed",
+                    "FTS state changed",
                     record,
                     payload,
                     [
@@ -989,6 +1009,7 @@ def _control_events(
                     trip_id=row_trip_id,
                     event_attributes={
                         **update,
+                        "state_category": "fts_control",
                         "changed_fields": changed_fields,
                         "controller_action": primary_action.get("command"),
                         "controller_action_state": _normalized_state(
@@ -998,7 +1019,10 @@ def _control_events(
                     },
                     object_updates={"Resource": {resource_id: update}},
                 )
-                if event is not None:
+                if event is not None and (
+                    previous is not None
+                    or policy["emit_initial_state_events"]
+                ):
                     events.append(event)
 
             actions = payload.get("actionStates", payload.get("actionState", []))
@@ -1018,7 +1042,7 @@ def _control_events(
                         continue
                     action_states[key] = action_state
                     event = _make_control_event(
-                        "FTS action state changed",
+                        "Resource action changed",
                         record,
                         action,
                         [
@@ -1034,6 +1058,7 @@ def _control_events(
                             int(record.get("_source_line", 0))
                         ),
                         event_attributes={
+                            "action_category": "fts",
                             "controller_action": command,
                             "controller_action_id": action_id,
                             "controller_action_state": action_state,
@@ -1078,9 +1103,7 @@ def _control_events(
                     "error_details": module_errors,
                 }
                 module_event = _make_control_event(
-                    "Module control state observed"
-                    if previous_module_state is None
-                    else "Module control state changed",
+                    "Resource state changed",
                     record,
                     payload,
                     [
@@ -1093,12 +1116,16 @@ def _control_events(
                     order_id=_find_scalar(payload, "orderId"),
                     event_attributes={
                         **module_update,
+                        "state_category": "module_control",
                         "changed_fields": changed_module_fields,
                         "order_update_id": payload.get("orderUpdateId"),
                     },
                     object_updates={"Resource": {resource_id: module_update}},
                 )
-                if module_event is not None:
+                if module_event is not None and (
+                    previous_module_state is not None
+                    or policy["emit_initial_state_events"]
+                ):
                     events.append(module_event)
 
             actions = payload.get("actionStates", payload.get("actionState", []))
@@ -1130,7 +1157,7 @@ def _control_events(
                 ) in filtered_module_finishes:
                     continue
                 event = _make_control_event(
-                    "Module action state changed",
+                    "Resource action changed",
                     record,
                     action,
                     [
@@ -1144,6 +1171,7 @@ def _control_events(
                     order_id=_find_scalar(payload, "orderId"),
                     workpiece_ids=[piece_id] if piece_id else [],
                     event_attributes={
+                        "action_category": "module",
                         "controller_action": command,
                         "controller_action_id": action_id,
                         "controller_action_state": action_state,
@@ -1223,7 +1251,9 @@ def _control_events(
                 event["_related_workpiece_ids"] = unique_piece_ids
                 event["_related_location_ids"] = location_ids
                 event["_related_resources"] = warehouse_resources
-                events.append(event)
+                event["_inventory_id"] = recording_id
+                if policy["inventory_snapshots"]:
+                    events.append(event)
 
             for slot_id, item, piece_id, warehouse in slot_rows:
                 workpiece = item.get("workpiece")
@@ -1239,9 +1269,7 @@ def _control_events(
                 inventory_slots[slot_id] = signature
                 slot_state = "OCCUPIED" if piece_id else "EMPTY"
                 event = _make_control_event(
-                    "Storage slot state observed"
-                    if previous is None
-                    else "Storage slot state changed",
+                    "Storage slot state changed",
                     record,
                     item,
                     [
@@ -1309,7 +1337,10 @@ def _control_events(
                         },
                     },
                 )
-                if event is not None:
+                if event is not None and (
+                    previous is not None
+                    or policy["emit_initial_state_events"]
+                ):
                     events.append(event)
 
     return events
@@ -1819,6 +1850,7 @@ def build_ocel(
         row["_related_resources"] = []
         row["_request_id"] = None
         row["_location_id"] = None
+        row["_inventory_id"] = None
         row["_trip_id"] = row.get("FTS_Trip_ID")
         row["_object_updates"] = {}
     rows = _coalesce_trip_events(rows) + control_events
@@ -2136,6 +2168,14 @@ def build_ocel(
             add_object_attribute(queue, "queue_id", str(queue_id), event_time)
             link(relationships, relation_keys, queue, "queue")
 
+        inventory_id = row.get("_inventory_id")
+        if not _is_missing(inventory_id):
+            inventory = get_object("Inventory", inventory_id, event_time)
+            add_object_attribute(
+                inventory, "inventory_scope", "recording", event_time
+            )
+            link(relationships, relation_keys, inventory, "inventory")
+
         if not relationships:
             raise ValueError(f"Event {event_id} has no semantic object relationship.")
 
@@ -2297,6 +2337,7 @@ def convert_file(
     input_path: Path,
     output_path: Path,
     recording_id: str | None = None,
+    policy: dict[str, bool] | None = None,
 ) -> tuple[int, int]:
     """Build filtered and control events, then write a validated OCEL JSON log."""
     records = read_mqtt_jsonl(input_path)
@@ -2333,6 +2374,7 @@ def convert_file(
         order_workpieces,
         trip_by_source_line,
         filtered_module_finishes,
+        policy=policy,
     )
     ocel = build_ocel(
         filtered_log,
@@ -2365,6 +2407,21 @@ def parse_args() -> argparse.Namespace:
             "(default: input filename without extension)"
         ),
     )
+    parser.add_argument(
+        "--include-queue-snapshots",
+        action="store_true",
+        help="Include queue snapshot events instead of excluding them.",
+    )
+    parser.add_argument(
+        "--include-inventory-snapshots",
+        action="store_true",
+        help="Include inventory snapshot events instead of excluding them.",
+    )
+    parser.add_argument(
+        "--emit-initial-state-events",
+        action="store_true",
+        help="Emit events for the first observed state.",
+    )
     return parser.parse_args()
 
 
@@ -2378,12 +2435,50 @@ def main() -> None:
     )
     if output_path.resolve() == input_path.resolve():
         raise ValueError("The output file must differ from the input file.")
+    policy = dict(EVENT_POLICY)
+    policy["queue_snapshots"] = args.include_queue_snapshots
+    policy["inventory_snapshots"] = args.include_inventory_snapshots
+    policy["emit_initial_state_events"] = args.emit_initial_state_events
     event_count, object_count = convert_file(
-        input_path, output_path, recording_id=args.recording_id
+        input_path,
+        output_path,
+        recording_id=args.recording_id,
+        policy=policy,
     )
     print(
         f"OCEL 2.0 JSON exported: {output_path} "
         f"({event_count} events, {object_count} objects)"
+    )
+    with output_path.open("r", encoding="utf-8") as source:
+        ocel = json.load(source)
+    event_counts: dict[str, int] = {}
+    missing_associations = {"order": 0, "workpiece": 0, "resource": 0}
+    for event in ocel["events"]:
+        event_counts[event["type"]] = event_counts.get(event["type"], 0) + 1
+        qualifiers = {
+            relation["qualifier"]: relation["objectId"]
+            for relation in event["relationships"]
+        }
+        if "order" not in qualifiers:
+            missing_associations["order"] += 1
+        if "workpiece" not in qualifiers:
+            missing_associations["workpiece"] += 1
+        if "performer" not in qualifiers:
+            missing_associations["resource"] += 1
+    print("Events per type:")
+    for activity, count in sorted(event_counts.items()):
+        print(f"  {activity}: {count}")
+    object_counts: dict[str, int] = {}
+    for obj in ocel["objects"]:
+        object_counts[obj["type"]] = object_counts.get(obj["type"], 0) + 1
+    print("Objects per type:")
+    for object_type, count in sorted(object_counts.items()):
+        print(f"  {object_type}: {count}")
+    print(
+        "Events missing order/workpiece/resource associations: "
+        f"{missing_associations['order']}/"
+        f"{missing_associations['workpiece']}/"
+        f"{missing_associations['resource']}"
     )
 
 

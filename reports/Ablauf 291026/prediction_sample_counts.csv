@@ -1,0 +1,5 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Milling started,RED,clean,235,0
+Quality inspection started,RED,clean,109,0
+,RED,clean,34,34
+,WHITE,degraded,6,6

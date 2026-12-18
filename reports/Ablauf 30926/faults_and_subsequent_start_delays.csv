@@ -1,0 +1,9 @@
+﻿recording,event_id,time,activity,resource,fault_kind,workpiece_id,next_start_event_id,seconds_until_next_start
+Ablauf 30926,event:Ablauf%2030926:00000084,2026-09-30 08:05:30.530+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000135,2026-09-30 08:06:00.950+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000145,2026-09-30 08:06:19.128+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000210,2026-09-30 08:06:37.536+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000222,2026-09-30 08:07:07.699+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000256,2026-09-30 08:07:26.808+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 30926,event:Ablauf%2030926:00000522,2026-09-30 08:08:52.705+00:00,Production step state changed,SVR4H77011,step error,workpiece:Ablauf%2030926:048eb37adb7281,,
+Ablauf 30926,event:Ablauf%2030926:00000760,2026-09-30 08:12:04.896+00:00,Production step state changed,SVR4H77011,step error,workpiece:Ablauf%2030926:045227aad87280,,

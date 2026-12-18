@@ -1,0 +1,68 @@
+﻿ocel:oid,ocel:type,events_per_object,recommendation
+recording:130426%202FTS%20Test:130426%202FTS%20Test,Recording,926,drop from predictive graph; metadata hub
+resource:FTS:ylK4,Resource,257,"namespace by recording or use as event context, not a global message-passing hub"
+workpiece:130426%202FTS%20Test:045c26aad87280,Workpiece,247,keep if causally available at prediction time
+order:130426%202FTS%20Test:64af569d-2695-452c-9f13-86e3070fe547,Order,214,keep if causally available at prediction time
+workpiece:130426%202FTS%20Test:041b68ca341291,Workpiece,182,keep if causally available at prediction time
+workpiece:130426%202FTS%20Test:045b27aad87280,Workpiece,169,keep if causally available at prediction time
+order:130426%202FTS%20Test:3d8088bc-5685-44b2-880a-d4b6d0b110c0,Order,158,keep if causally available at prediction time
+resource:FTS:1mO4,Resource,154,"namespace by recording or use as event context, not a global message-passing hub"
+resource:Module:SVR4H92774,Resource,110,"namespace by recording or use as event context, not a global message-passing hub"
+resource:Module:SVR4H73901,Resource,99,"namespace by recording or use as event context, not a global message-passing hub"
+order:130426%202FTS%20Test:7179e952-362b-4e62-8a22-73d2d187e065,Order,88,keep if causally available at prediction time
+order:130426%202FTS%20Test:c8d5cf4d-b7da-4966-8488-9df552fbc856,Order,84,keep if causally available at prediction time
+resource:Module:SVR4H88474,Resource,63,"namespace by recording or use as event context, not a global message-passing hub"
+order:130426%202FTS%20Test:0ef94e7e-47cb-4abb-a9aa-791ae3cf694b,Order,59,keep if causally available at prediction time
+order:130426%202FTS%20Test:95e87b59-a292-4f9c-b95d-79e88a94dfb9,Order,56,keep if causally available at prediction time
+workpiece:130426%202FTS%20Test:04e826aad87280,Workpiece,54,keep if causally available at prediction time
+controlqueue:130426%202FTS%20Test:130426%202FTS%20Test,ControlQueue,54,restrict to time-windowed queue features
+orderrequest:130426%202FTS%20Test:368%3A1,OrderRequest,49,keep if causally available at prediction time
+order:130426%202FTS%20Test:7724078b-6168-4a1a-b268-0e4b0d5ca947,Order,43,keep if causally available at prediction time
+resource:Module:SVR3QL1089,Resource,41,"namespace by recording or use as event context, not a global message-passing hub"
+order:130426%202FTS%20Test:6562af0e-1f82-49dd-8d71-14746bc39828,Order,38,keep if causally available at prediction time
+location:SVR4H73901%3AA1,Location,37,namespace by recording or use only as local endpoint context
+orderrequest:130426%202FTS%20Test:899%3A1,OrderRequest,37,keep if causally available at prediction time
+workpiece:130426%202FTS%20Test:048926aad87280,Workpiece,34,keep if causally available at prediction time
+order:130426%202FTS%20Test:0,Order,33,keep if causally available at prediction time
+orderrequest:130426%202FTS%20Test:1838%3A1,OrderRequest,29,keep if causally available at prediction time
+location:SVR4H73901%3AB1,Location,28,namespace by recording or use only as local endpoint context
+inventory:130426%202FTS%20Test:130426%202FTS%20Test,Inventory,28,restrict to time-windowed inventory features
+location:SVR4H73901%3AC3,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC2,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC1,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB3,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB2,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA3,Location,28,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA2,Location,28,namespace by recording or use only as local endpoint context
+resource:Module:SVR4H77011,Resource,24,"namespace by recording or use as event context, not a global message-passing hub"
+location:HBW,Location,16,namespace by recording or use only as local endpoint context
+orderrequest:130426%202FTS%20Test:1024%3A1,OrderRequest,15,keep if causally available at prediction time
+location:DPS,Location,15,namespace by recording or use only as local endpoint context
+orderrequest:130426%202FTS%20Test:435%3A1,OrderRequest,14,keep if causally available at prediction time
+location:Mill,Location,12,namespace by recording or use only as local endpoint context
+location:Drill,Location,12,namespace by recording or use only as local endpoint context
+orderrequest:130426%202FTS%20Test:1716%3A1,OrderRequest,10,keep if causally available at prediction time
+orderrequest:130426%202FTS%20Test:2446%3A1,OrderRequest,9,keep if causally available at prediction time
+order:130426%202FTS%20Test:fca89b7a-dd15-4c30-96d1-ae7d5f1a895b,Order,5,keep if causally available at prediction time
+order:130426%202FTS%20Test:5e891e16-666f-420d-a814-54f4e251027e,Order,5,keep if causally available at prediction time
+order:130426%202FTS%20Test:3f23a80b-6252-498f-b294-694c82b4678d,Order,5,keep if causally available at prediction time
+order:130426%202FTS%20Test:0b9cfde4-b092-440e-b8d6-6fd5d0dbbf16,Order,5,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:1mO4%3A2,TransportTrip,5,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A1,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A4,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:1mO4%3A12,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:1mO4%3A14,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:1mO4%3A10,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A11,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A8,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:1mO4%3A5,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A6,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A9,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A15,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A17,TransportTrip,4,keep if causally available at prediction time
+transporttrip:130426%202FTS%20Test:ylK4%3A13,TransportTrip,4,keep if causally available at prediction time
+location:AIQS,Location,4,namespace by recording or use only as local endpoint context
+transporttrip:130426%202FTS%20Test:ylK4%3A18,TransportTrip,4,keep if causally available at prediction time
+location:UNKNOWN,Location,2,namespace by recording or use only as local endpoint context
+transporttrip:130426%202FTS%20Test:1mO4%3A16,TransportTrip,2,keep if causally available at prediction time
+resource:Module:CHRG0,Resource,1,"namespace by recording or use as event context, not a global message-passing hub"

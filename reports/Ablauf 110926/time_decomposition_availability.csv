@@ -1,0 +1,7 @@
+﻿component,measurable,interpretation
+ENQUEUED to IN_PROGRESS,True,queue-wait proxy; not necessarily complete from true enqueue
+process START to COMPLETE,True,observed activity duration; pair by workpiece/order/resource
+FTS waiting / handover,False,no reliable dedicated start/end pair across all recordings
+FTS driving contribution to a step transition,False,"can be correlated by time, but not decomposed causally from these events alone"
+waiting for a free module,False,"queue delay is observable, but free-capacity waiting cannot be separated"
+fault duration,False,fault observations are point events; a complete fault-clear interval is not guaranteed

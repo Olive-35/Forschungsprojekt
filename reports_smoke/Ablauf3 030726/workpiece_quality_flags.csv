@@ -1,0 +1,4 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf3 030726,workpiece:Ablauf3%20030726:045b27aad87280,3,3,False,False,False,False,0,0,False,degraded
+Ablauf3 030726,workpiece:Ablauf3%20030726:048a26aad87280,3,3,False,False,False,False,0,0,False,degraded
+Ablauf3 030726,workpiece:Ablauf3%20030726:048eb37adb7281,0,0,False,False,False,False,0,0,False,degraded

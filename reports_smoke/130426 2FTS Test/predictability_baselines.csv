@@ -1,0 +1,34 @@
+﻿recording,target_step,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+130426 2FTS Test,Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling started,recording_median_in_sample,6,6.487996166666666,0.3078650000000005,in-sample descriptive only
+130426 2FTS Test,Empty transport departed from AIQS to HBW,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from AIQS to HBW,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from AIQS to HBW,recording_median_in_sample,4,8.550573000000002,8.472501000000008,in-sample descriptive only
+130426 2FTS Test,Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling started,recording_median_in_sample,9,4.063096555555556,0.5950000000000006,in-sample descriptive only
+130426 2FTS Test,Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Quality inspection started,recording_median_in_sample,3,4.892318666666667,0.14398599999999995,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to Drill,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill,recording_median_in_sample,7,7.8263931428571425,8.735167,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to HBW,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to HBW,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to HBW,recording_median_in_sample,4,14.31397325,7.073051999999999,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to Unknown,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Unknown,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Unknown,recording_median_in_sample,7,9.265649285714286,8.676524,in-sample descriptive only
+130426 2FTS Test,Transport departed from Drill to HBW,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW,recording_median_in_sample,6,7.7961550000000015,4.863767000000001,in-sample descriptive only
+130426 2FTS Test,Transport departed from HBW to AIQS,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to AIQS,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to AIQS,recording_median_in_sample,2,8.394856,8.394856,in-sample descriptive only
+130426 2FTS Test,Transport departed from HBW to Mill,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to Mill,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to Mill,recording_median_in_sample,16,29.837489562499997,26.258141499999997,in-sample descriptive only
+130426 2FTS Test,Transport departed from Mill to Drill,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Mill to Drill,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Mill to Drill,recording_median_in_sample,10,5.5717475,8.882000000000001,in-sample descriptive only

@@ -1,0 +1,2 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf3 030726,transporttrip:Ablauf3%20030726:ylK4%3A3,Transport departed from DPS to Unknown,loaded,2,True,DPS,,3,

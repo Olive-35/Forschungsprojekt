@@ -1,0 +1,5 @@
+﻿recording,order_id,workpiece_id,workpiece_type,variant,variant_length
+Ablauf3 030726,2f387df1-5707-448c-bbaf-74cc6bb11b54,workpiece:Ablauf3%20030726:048a26aad87280,WHITE,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS,2
+Ablauf3 030726,832916ce-5a07-4a91-a8ce-353a90427e04,workpiece:Ablauf3%20030726:045b27aad87280,RED,Transport departed from DPS to Unknown,1
+Ablauf3 030726,832916ce-5a07-4a91-a8ce-353a90427e04,workpiece:Ablauf3%20030726:048a26aad87280,WHITE,Transport departed from DPS to Unknown,1
+Ablauf3 030726,dbc0ccd2-680c-4e3c-8930-69b091d06b62,workpiece:Ablauf3%20030726:045b27aad87280,RED,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS,2

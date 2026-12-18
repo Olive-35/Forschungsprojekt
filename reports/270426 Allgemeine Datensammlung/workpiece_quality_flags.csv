@@ -1,0 +1,9 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:048a26aad87280,45,42,True,True,False,True,1,0,False,degraded
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:04a08eca341290,57,43,True,True,False,False,0,0,True,clean
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:04c726aad87280,38,34,True,True,False,False,0,0,True,clean
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:0450b67adb7281,33,26,True,True,False,False,0,0,True,clean
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:048926aad87280,21,19,False,False,False,False,0,0,False,degraded
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:045b27aad87280,12,11,False,False,False,False,0,0,False,degraded
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:047f26aad87280,9,9,False,False,False,False,0,0,False,degraded
+270426 Allgemeine Datensammlung,workpiece:270426%20Allgemeine%20Datensammlung:048eb37adb7281,0,0,False,False,False,False,0,0,False,degraded

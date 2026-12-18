@@ -1,0 +1,178 @@
+﻿recording,target_transition,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+130426 2FTS Test,Drilling completed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling completed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling completed -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Drilling started -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling started -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Drilling started -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Empty transport arrived at DPS from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at DPS from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at DPS from Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Empty transport arrived at DPS from UNKNOWN -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at DPS from UNKNOWN -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at DPS from UNKNOWN -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Empty transport arrived at HBW from AIQS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at HBW from AIQS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport arrived at HBW from AIQS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Empty transport departed from AIQS to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from AIQS to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from AIQS to HBW -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Empty transport departed from Drill to DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from Drill to DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Empty transport departed from Drill to DPS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,FTS action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Drilling started,recording_median_in_sample,36,6.223574083333332,4.960603499999998,in-sample descriptive only
+130426 2FTS Test,FTS action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Milling started,recording_median_in_sample,111,52.90853788288289,46.454115,in-sample descriptive only
+130426 2FTS Test,FTS action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS action state changed -> Quality inspection started,recording_median_in_sample,40,21.741949424999998,21.5992175,in-sample descriptive only
+130426 2FTS Test,FTS control state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Drilling started,recording_median_in_sample,17,8.927661588235296,6.441277000000003,in-sample descriptive only
+130426 2FTS Test,FTS control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Milling started,recording_median_in_sample,67,51.058157820895524,47.63403099999999,in-sample descriptive only
+130426 2FTS Test,FTS control state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state changed -> Quality inspection started,recording_median_in_sample,22,24.86629109090909,24.209464000000004,in-sample descriptive only
+130426 2FTS Test,FTS control state observed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state observed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,FTS control state observed -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Inventory snapshot observed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Inventory snapshot observed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Inventory snapshot observed -> Milling started,recording_median_in_sample,14,15.016357142857144,15.384500000000003,in-sample descriptive only
+130426 2FTS Test,Milling completed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling completed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling completed -> Drilling started,recording_median_in_sample,2,0.48499999999999943,0.48499999999999943,in-sample descriptive only
+130426 2FTS Test,Milling started -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling started -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Milling started -> Drilling started,recording_median_in_sample,2,0.49350000000000094,0.49350000000000094,in-sample descriptive only
+130426 2FTS Test,Module action state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Drilling started,recording_median_in_sample,6,12.950999999999999,8.940999999999999,in-sample descriptive only
+130426 2FTS Test,Module action state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Milling started,recording_median_in_sample,14,53.0770645,51.475500000000004,in-sample descriptive only
+130426 2FTS Test,Module action state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module action state changed -> Quality inspection started,recording_median_in_sample,3,35.382666666666665,47.40700000000001,in-sample descriptive only
+130426 2FTS Test,Module control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module control state changed -> Milling started,recording_median_in_sample,8,15.937843999999995,22.380485500000006,in-sample descriptive only
+130426 2FTS Test,Module control state observed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module control state observed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Module control state observed -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Order control state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order control state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order control state changed -> Milling started,recording_median_in_sample,9,32.14555655555555,17.647769999999994,in-sample descriptive only
+130426 2FTS Test,Order created: Drill the workpiece -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Drill the workpiece -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Drill the workpiece -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Introduce a raw workpiece into the factory at the DPS -> Milling started,recording_median_in_sample,2,11.217500000000001,11.217500000000001,in-sample descriptive only
+130426 2FTS Test,Order created: Mill the workpiece -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Mill the workpiece -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Mill the workpiece -> Drilling started,recording_median_in_sample,2,0.4980000000000011,0.4980000000000011,in-sample descriptive only
+130426 2FTS Test,Order created: Receive the workpiece at the drilling station -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the drilling station -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the drilling station -> Drilling started,recording_median_in_sample,2,0.10400000000000009,0.10400000000000009,in-sample descriptive only
+130426 2FTS Test,Order created: Receive the workpiece at the milling station -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the milling station -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the milling station -> Milling started,recording_median_in_sample,3,0.22100000000000009,0.06799999999999962,in-sample descriptive only
+130426 2FTS Test,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Receive the workpiece at the quality inspection station -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Order created: Retrieve the workpiece from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Retrieve the workpiece from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Retrieve the workpiece from the HBW -> Milling started,recording_median_in_sample,3,7.775000000000001,0.07100000000000506,in-sample descriptive only
+130426 2FTS Test,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Return the workpiece from the drilling station to the FTS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Order created: Return the workpiece from the milling station to the FTS -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Return the workpiece from the milling station to the FTS -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Return the workpiece from the milling station to the FTS -> Drilling started,recording_median_in_sample,2,0.4974999999999987,0.4974999999999987,in-sample descriptive only
+130426 2FTS Test,Order created: Store the workpiece in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Store the workpiece in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order created: Store the workpiece in the HBW -> Milling started,recording_median_in_sample,3,6.282666666666671,6.094999999999999,in-sample descriptive only
+130426 2FTS Test,Order requested -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order requested -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Order requested -> Milling started,recording_median_in_sample,2,24.579000000000008,24.579000000000008,in-sample descriptive only
+130426 2FTS Test,Production step state changed -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Drilling started,recording_median_in_sample,16,12.1035625,9.532000000000002,in-sample descriptive only
+130426 2FTS Test,Production step state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Milling started,recording_median_in_sample,97,37.095392185567,26.062349000000005,in-sample descriptive only
+130426 2FTS Test,Production step state changed -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Production step state changed -> Quality inspection started,recording_median_in_sample,11,32.39618581818181,38.47,in-sample descriptive only
+130426 2FTS Test,Raw workpiece delivered to the FTS at the DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Raw workpiece delivered to the FTS at the DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Raw workpiece delivered to the FTS at the DPS -> Milling started,recording_median_in_sample,3,15.164549000000003,22.707360000000023,in-sample descriptive only
+130426 2FTS Test,Storage slot state changed -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Storage slot state changed -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Storage slot state changed -> Milling started,recording_median_in_sample,6,11.535166666666667,8.835500000000003,in-sample descriptive only
+130426 2FTS Test,Transport arrived at AIQS from HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at AIQS from HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at AIQS from HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport arrived at Drill from DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from DPS -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport arrived at Drill from DPS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from DPS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from DPS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport arrived at Drill from Mill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from Mill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Drill from Mill -> Drilling started,recording_median_in_sample,2,0.20386499999999952,0.20386499999999952,in-sample descriptive only
+130426 2FTS Test,Transport arrived at HBW from DPS -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from DPS -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from DPS -> Milling started,recording_median_in_sample,2,3.1249214999999992,3.1249214999999992,in-sample descriptive only
+130426 2FTS Test,Transport arrived at HBW from Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport arrived at HBW from Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at HBW from Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport arrived at Mill from HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Mill from HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport arrived at Mill from HBW -> Milling started,recording_median_in_sample,3,0.32134766666666675,0.018852000000000757,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to Drill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to Drill -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to Drill -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport departed from DPS to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from DPS to HBW -> Milling started,recording_median_in_sample,2,3.1294844999999967,3.1294844999999967,in-sample descriptive only
+130426 2FTS Test,Transport departed from Drill to HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW -> Milling started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport departed from Drill to HBW -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Drill to HBW -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport departed from HBW to AIQS -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to AIQS -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to AIQS -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Transport departed from HBW to Mill -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to Mill -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from HBW to Mill -> Milling started,recording_median_in_sample,3,0.6004020000000002,0.8409019999999998,in-sample descriptive only
+130426 2FTS Test,Transport departed from Mill to Drill -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Mill to Drill -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Transport departed from Mill to Drill -> Drilling started,recording_median_in_sample,2,0.4907374999999998,0.4907374999999998,in-sample descriptive only
+130426 2FTS Test,Workpiece picked up by the FTS after drilling -> Quality inspection started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece picked up by the FTS after drilling -> Quality inspection started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece picked up by the FTS after drilling -> Quality inspection started,recording_median_in_sample,1,0.0,0.0,in-sample descriptive only
+130426 2FTS Test,Workpiece picked up by the FTS after milling -> Drilling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece picked up by the FTS after milling -> Drilling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece picked up by the FTS after milling -> Drilling started,recording_median_in_sample,2,0.484,0.484,in-sample descriptive only
+130426 2FTS Test,Workpiece retrieved from the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece retrieved from the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece retrieved from the HBW -> Milling started,recording_median_in_sample,3,0.6366666666666667,0.9540000000000006,in-sample descriptive only
+130426 2FTS Test,Workpiece stored in the HBW -> Milling started,global_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece stored in the HBW -> Milling started,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+130426 2FTS Test,Workpiece stored in the HBW -> Milling started,recording_median_in_sample,3,6.2956666666666665,6.01100000000001,in-sample descriptive only

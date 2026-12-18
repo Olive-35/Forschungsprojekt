@@ -1,0 +1,13 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Drilling started,BLUE,clean,620,0
+Drilling started,RED,clean,9,0
+Drilling started,WHITE,clean,564,0
+Milling started,BLUE,clean,319,0
+Milling started,RED,clean,660,0
+Milling started,WHITE,clean,5,0
+Quality inspection started,BLUE,clean,225,0
+Quality inspection started,RED,clean,286,0
+Quality inspection started,WHITE,clean,277,0
+,BLUE,clean,161,161
+,RED,clean,51,51
+,WHITE,clean,347,347

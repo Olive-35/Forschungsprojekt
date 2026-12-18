@@ -1,0 +1,29 @@
+﻿workpiece_id,order_id,module_event,ccu_event,module_minus_ccu_seconds
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Drilling started,Production step state changed,-0.051000000000000045
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Drilling completed,Production step state changed,-0.05700000000000005
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Milling started,Production step state changed,-0.06000000000000005
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Milling completed,Production step state changed,-0.05500000000000005
+048eb37adb7281,d59736ab-1585-4e7f-9229-548b0bab1725,Drilling started,Production step state changed,-0.049000000000000044
+048eb37adb7281,d59736ab-1585-4e7f-9229-548b0bab1725,Drilling completed,Production step state changed,-0.05700000000000005
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Quality inspection started,Production step state changed,-0.06299999999999994
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Quality inspection completed,Production step state changed,-1.4286020000000001
+04fe8eca341290,64078dc6-d836-448d-afbb-62393df49941,Quality inspection completed,Production step state changed,-0.049000000000000044
+048eb37adb7281,d59736ab-1585-4e7f-9229-548b0bab1725,Quality inspection started,Production step state changed,-0.061000000000000054
+048eb37adb7281,d59736ab-1585-4e7f-9229-548b0bab1725,Quality inspection completed,Production step state changed,-2.176832
+048eb37adb7281,d59736ab-1585-4e7f-9229-548b0bab1725,Quality inspection completed,Production step state changed,-0.050000000000000044
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Drilling started,Production step state changed,-0.06000000000000005
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Drilling completed,Production step state changed,-0.050000000000000044
+048127aad87280,901cb37c-d10f-4bfc-9210-4d3f402ff463,Milling started,Production step state changed,-0.06000000000000005
+048127aad87280,901cb37c-d10f-4bfc-9210-4d3f402ff463,Milling completed,Production step state changed,-0.05700000000000005
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Milling started,Production step state changed,-0.050000000000000044
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Milling completed,Production step state changed,-0.05700000000000005
+048127aad87280,901cb37c-d10f-4bfc-9210-4d3f402ff463,Quality inspection started,Production step state changed,-0.06499999999999995
+048127aad87280,901cb37c-d10f-4bfc-9210-4d3f402ff463,Quality inspection completed,Production step state changed,-1.3228499999999999
+048127aad87280,901cb37c-d10f-4bfc-9210-4d3f402ff463,Quality inspection completed,Production step state changed,-0.051000000000000045
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Quality inspection started,Production step state changed,-0.052000000000000046
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Quality inspection completed,Production step state changed,-5.024381
+04c726aad87280,d6852f78-6a43-4c6b-8a29-db4c6a698bef,Quality inspection completed,Production step state changed,-0.05800000000000005
+047f26aad87280,6046398a-856f-481f-8441-cb90fdcf7369,Drilling started,Production step state changed,-0.062000000000000055
+047f26aad87280,6046398a-856f-481f-8441-cb90fdcf7369,Drilling completed,Production step state changed,-0.04800000000000004
+045227aad87280,5aeb3861-27cd-4b9a-b43e-eebd7daae9de,Milling started,Production step state changed,-0.052000000000000046
+045227aad87280,5aeb3861-27cd-4b9a-b43e-eebd7daae9de,Milling completed,Production step state changed,-0.05700000000000005

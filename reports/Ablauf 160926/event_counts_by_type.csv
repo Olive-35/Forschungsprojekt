@@ -1,0 +1,54 @@
+﻿recording,event_type,count
+Ablauf 160926,FTS action state changed,170
+Ablauf 160926,Production step state changed,137
+Ablauf 160926,Resource availability changed,107
+Ablauf 160926,FTS control state changed,106
+Ablauf 160926,Module action state changed,62
+Ablauf 160926,Control queue snapshot,53
+Ablauf 160926,Module control state changed,40
+Ablauf 160926,Inventory snapshot observed,38
+Ablauf 160926,Order control state changed,15
+Ablauf 160926,Storage slot state changed,15
+Ablauf 160926,Order requested,10
+Ablauf 160926,Storage slot state observed,9
+Ablauf 160926,Resource availability observed,7
+Ablauf 160926,Resource connection state observed,6
+Ablauf 160926,Module control state observed,5
+Ablauf 160926,Order created: Introduce a raw workpiece into the factory at the DPS,5
+Ablauf 160926,Raw workpiece delivered to the FTS at the DPS,5
+Ablauf 160926,Order created: Read the workpiece color,5
+Ablauf 160926,Order created: Store the workpiece in the HBW,5
+Ablauf 160926,Workpiece stored in the HBW,5
+Ablauf 160926,Order created: Read or write the workpiece NFC data,5
+Ablauf 160926,Order created: Retrieve the workpiece from the HBW,4
+Ablauf 160926,Workpiece retrieved from the HBW,4
+Ablauf 160926,Transport departed from DPS to HBW,3
+Ablauf 160926,Transport arrived at HBW from DPS,3
+Ablauf 160926,Resource connection state changed,2
+Ablauf 160926,Transport departed from HBW to DPS,2
+Ablauf 160926,Transport arrived at DPS from HBW,2
+Ablauf 160926,Order created: Receive the workpiece at the drilling station,2
+Ablauf 160926,Transport departed from HBW to Drill,2
+Ablauf 160926,Transport arrived at Drill from HBW,2
+Ablauf 160926,FTS control state observed,1
+Ablauf 160926,Empty transport departed from HBW to DPS,1
+Ablauf 160926,Empty transport arrived at DPS from HBW,1
+Ablauf 160926,Transport departed from DPS to Drill,1
+Ablauf 160926,Transport arrived at Drill from DPS,1
+Ablauf 160926,Drilling started,1
+Ablauf 160926,Order created: Drill the workpiece,1
+Ablauf 160926,Transport departed from Drill to HBW,1
+Ablauf 160926,Drilling completed,1
+Ablauf 160926,Transport arrived at HBW from Drill,1
+Ablauf 160926,Order created: Return the workpiece from the drilling station to the FTS,1
+Ablauf 160926,Workpiece picked up by the FTS after drilling,1
+Ablauf 160926,Transport departed from Drill to DPS,1
+Ablauf 160926,Transport arrived at DPS from Drill,1
+Ablauf 160926,Transport departed from DPS to Mill,1
+Ablauf 160926,Transport arrived at Mill from DPS,1
+Ablauf 160926,Order created: Receive the workpiece at the milling station,1
+Ablauf 160926,Milling started,1
+Ablauf 160926,Order created: Mill the workpiece,1
+Ablauf 160926,Transport departed from Mill to HBW,1
+Ablauf 160926,Transport arrived at HBW from Mill,1
+Ablauf 160926,Milling completed,1

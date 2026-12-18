@@ -1,0 +1,10 @@
+﻿object_type,count,mean,median,max
+ControlQueue,1,98.0,98.0,98
+Inventory,1,55.0,55.0,55
+Location,15,42.733333333333334,56.0,70
+Order,32,53.96875,21.5,269
+OrderRequest,15,20.866666666666667,15.0,44
+Recording,1,1757.0,1757.0,1757
+Resource,7,203.85714285714286,84.0,881
+TransportTrip,30,3.966666666666667,4.0,5
+Workpiece,8,289.375,312.0,656

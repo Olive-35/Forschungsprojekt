@@ -1,0 +1,2 @@
+﻿workpiece_id,first_process_time,last_process_time,first_event_at_window_boundary,last_event_at_window_boundary,left_censored,right_censored,starts_without_end,ends_without_start,trace_status
+workpiece:test2%20allgemein%20230326:045c26aad87280,2026-03-23 10:44:14.054+00:00,2026-03-23 10:44:56.560+00:00,False,False,False,False,0,0,interior

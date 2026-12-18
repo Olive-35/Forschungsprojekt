@@ -1,0 +1,61 @@
+﻿recording,event_type,count
+Ablauf2 011026,Production step state changed,292
+Ablauf2 011026,FTS action state changed,188
+Ablauf2 011026,Resource availability changed,123
+Ablauf2 011026,FTS control state changed,101
+Ablauf2 011026,Module action state changed,81
+Ablauf2 011026,Control queue snapshot,51
+Ablauf2 011026,Module control state changed,40
+Ablauf2 011026,Order control state changed,29
+Ablauf2 011026,Inventory snapshot observed,25
+Ablauf2 011026,Storage slot state observed,9
+Ablauf2 011026,Storage slot state changed,9
+Ablauf2 011026,Resource availability observed,8
+Ablauf2 011026,Order created: Read the workpiece color,8
+Ablauf2 011026,Resource connection state observed,7
+Ablauf2 011026,Order created: Read or write the workpiece NFC data,7
+Ablauf2 011026,Quality inspection completed,6
+Ablauf2 011026,Order requested,6
+Ablauf2 011026,Module control state observed,5
+Ablauf2 011026,Workpiece retrieved from the HBW,4
+Ablauf2 011026,Order created: Inspect the workpiece quality,4
+Ablauf2 011026,Workpiece picked up by the FTS after milling,3
+Ablauf2 011026,Workpiece picked up by the FTS after drilling,3
+Ablauf2 011026,Order created: Introduce a raw workpiece into the factory at the DPS,3
+Ablauf2 011026,Raw workpiece delivered to the FTS at the DPS,3
+Ablauf2 011026,Order created: Store the workpiece in the HBW,3
+Ablauf2 011026,Workpiece stored in the HBW,3
+Ablauf2 011026,Order created: Retrieve the workpiece from the HBW,3
+Ablauf2 011026,FTS control state observed,2
+Ablauf2 011026,Transport departed from DPS to HBW,2
+Ablauf2 011026,Transport arrived at HBW from DPS,2
+Ablauf2 011026,Order created: Receive the workpiece at the drilling station,2
+Ablauf2 011026,Drilling started,2
+Ablauf2 011026,Order created: Drill the workpiece,2
+Ablauf2 011026,Drilling completed,2
+Ablauf2 011026,Order created: Return the workpiece from the drilling station to the FTS,2
+Ablauf2 011026,Order created: Receive the workpiece at the milling station,2
+Ablauf2 011026,Milling started,2
+Ablauf2 011026,Order created: Mill the workpiece,2
+Ablauf2 011026,Milling completed,2
+Ablauf2 011026,Order created: Return the workpiece from the milling station to the FTS,2
+Ablauf2 011026,Transport departed from Mill to AIQS,2
+Ablauf2 011026,Transport arrived at AIQS from Mill,2
+Ablauf2 011026,Order created: Receive the workpiece at the quality inspection station,2
+Ablauf2 011026,Quality inspection started,2
+Ablauf2 011026,Empty transport departed from AIQS to DPS,1
+Ablauf2 011026,Empty transport arrived at DPS from AIQS,1
+Ablauf2 011026,Empty transport departed from HBW to HBW,1
+Ablauf2 011026,Empty transport departed from HBW to DPS,1
+Ablauf2 011026,Empty transport arrived at DPS from HBW,1
+Ablauf2 011026,Empty transport arrived at HBW from HBW,1
+Ablauf2 011026,Transport departed from HBW to Drill,1
+Ablauf2 011026,Transport arrived at Drill from HBW,1
+Ablauf2 011026,Transport departed from Drill to Mill,1
+Ablauf2 011026,Transport arrived at Mill from Drill,1
+Ablauf2 011026,Transport departed from HBW to Mill,1
+Ablauf2 011026,Transport arrived at Mill from HBW,1
+Ablauf2 011026,Transport departed from Mill to Drill,1
+Ablauf2 011026,Transport arrived at Drill from Mill,1
+Ablauf2 011026,Empty transport departed from AIQS to Mill,1
+Ablauf2 011026,Empty transport arrived at Mill from AIQS,1

@@ -1,0 +1,6 @@
+﻿workpiece_type,variant,frequency
+RED,Transport departed from DPS to Drill -> Transport arrived at Drill from DPS,1
+RED,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW -> Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from Drill to Unknown,1
+WHITE,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,1
+WHITE,Order created: Retrieve the workpiece from the HBW -> Workpiece retrieved from the HBW -> Transport departed from DPS to Drill -> Transport arrived at Drill from DPS -> Order created: Receive the workpiece at the drilling station -> Drilling started -> Order created: Drill the workpiece -> Drilling completed,1
+WHITE,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW,1

@@ -1,0 +1,56 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,14.208705
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,10.814686
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A5,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,13.560618
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A6,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,17.430664
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A7,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,17.008703
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A8,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,13.512288999999999
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A9,Transport departed from DPS to AIQS,loaded,2,True,DPS,AIQS,1,9.372892
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A10,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,13.812057
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A12,Transport departed from HBW to AIQS,loaded,2,True,HBW,AIQS,2,11.830435
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A13,Transport departed from AIQS to DPS,loaded,3,True,AIQS,DPS,1,11.500498
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A14,Transport departed from DPS to Drill,loaded,3,True,DPS,Drill,2,14.169626
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A15,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,17.04949
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A16,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,16.983792
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A17,Transport departed from Drill to DPS,loaded,3,True,Drill,DPS,2,15.551428
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A18,Transport departed from DPS to Mill,loaded,3,True,DPS,Mill,2,12.998088
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A19,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,9.369227
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A20,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,10.539081
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A21,Transport departed from Mill to HBW,loaded,3,True,Mill,HBW,1,10.883189
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A22,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,14.270503
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A23,Transport departed from AIQS to DPS,loaded,3,True,AIQS,DPS,1,12.484252
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A25,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,12.974155
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A26,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,16.825149
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A28,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,18.238904
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A29,Transport departed from Drill to HBW,loaded,3,True,Drill,HBW,3,16.462142
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A30,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,9.895319
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A31,Transport departed from Mill to DPS,loaded,3,True,Mill,DPS,2,15.840717
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A32,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.758784
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A33,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,10.513182
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A35,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,14.197693
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A36,Transport departed from AIQS to DPS,loaded,2,True,AIQS,DPS,1,9.841668
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A37,Transport departed from DPS to Mill,loaded,3,True,DPS,Mill,2,13.253702
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A39,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,10.706833
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A40,Transport departed from HBW to AIQS,loaded,1,False,HBW,AIQS,2,13.530951
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A41,Empty transport departed from AIQS to Mill,empty,1,False,AIQS,Mill,2,16.309074
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A42,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,9.739371
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A43,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,10.647231
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A44,Transport departed from DPS to Drill,loaded,3,True,DPS,Drill,2,15.725755
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A45,Transport departed from Drill to AIQS,loaded,3,True,Drill,AIQS,2,13.650745
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A47,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,13.399524
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A48,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,18.838177
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A49,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,14.870273
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A50,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,12.453828
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A51,Transport departed from HBW to AIQS,loaded,2,True,HBW,AIQS,2,14.148694
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A52,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,12.602135
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A53,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,9.619079
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A54,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,9.478158
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A55,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,16.098911
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A56,Transport departed from Drill to Mill,loaded,2,True,Drill,Mill,3,20.977021
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A57,Transport departed from Mill to Drill,loaded,3,True,Mill,Drill,3,17.694574
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A59,Transport departed from Drill to AIQS,loaded,2,True,Drill,AIQS,2,11.950513
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A60,Transport departed from AIQS to Mill,loaded,1,False,AIQS,Mill,2,14.614711
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A61,Empty transport departed from Mill to Drill,empty,1,False,Mill,Drill,3,17.394093
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A62,Transport departed from Drill to Mill,loaded,2,True,Drill,Mill,3,17.357281
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A63,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,13.085133
+Ablauf 240626,transporttrip:Ablauf%20240626:ylK4%3A65,Transport departed from AIQS to DPS,loaded,1,False,AIQS,DPS,1,8.846613

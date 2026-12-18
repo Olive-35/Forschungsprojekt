@@ -1,0 +1,45 @@
+﻿ocel:oid,ocel:type,events_per_object,recommendation
+recording:Ablauf%20010926:Ablauf%20010926,Recording,312,drop from predictive graph; metadata hub
+workpiece:Ablauf%20010926:045c26aad87280,Workpiece,135,keep if causally available at prediction time
+resource:FTS:1mO4,Resource,115,"namespace by recording or use as event context, not a global message-passing hub"
+workpiece:Ablauf%20010926:049627aad87280,Workpiece,77,keep if causally available at prediction time
+order:Ablauf%20010926:f02d4f1e-6ca3-40cd-ab5d-a39531b4e25a,Order,72,keep if causally available at prediction time
+order:Ablauf%20010926:7a0305fc-b284-4bb9-9098-801a65dc65d6,Order,64,keep if causally available at prediction time
+resource:Module:SVR4H92774,Resource,62,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20010926:671ed641-eb45-4da7-ae72-2f65b2d01dba,Order,52,keep if causally available at prediction time
+resource:Module:SVR4H73901,Resource,43,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20010926:0,Order,25,keep if causally available at prediction time
+orderrequest:Ablauf%20010926:435%3A1,OrderRequest,23,keep if causally available at prediction time
+resource:Module:SVR3QL1089,Resource,18,"namespace by recording or use as event context, not a global message-passing hub"
+controlqueue:Ablauf%20010926:Ablauf%20010926,ControlQueue,18,restrict to time-windowed queue features
+location:SVR4H73901%3AA1,Location,15,namespace by recording or use only as local endpoint context
+orderrequest:Ablauf%20010926:132%3A1,OrderRequest,13,keep if causally available at prediction time
+location:SVR4H73901%3AC3,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA2,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC2,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC1,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB3,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB1,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA3,Location,12,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB2,Location,12,namespace by recording or use only as local endpoint context
+orderrequest:Ablauf%20010926:484%3A1,OrderRequest,11,keep if causally available at prediction time
+inventory:Ablauf%20010926:Ablauf%20010926,Inventory,11,restrict to time-windowed inventory features
+resource:FTS:ylK4,Resource,7,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20010926:f2840fc3-75ac-48ed-a238-e756271ae880,Order,7,keep if causally available at prediction time
+workpiece:Ablauf%20010926:04fe8eca341290,Workpiece,6,keep if causally available at prediction time
+orderrequest:Ablauf%20010926:1095%3A1,OrderRequest,6,keep if causally available at prediction time
+location:DPS,Location,6,namespace by recording or use only as local endpoint context
+order:Ablauf%20010926:e30c602d-0e27-48c0-9746-932360ce3402,Order,5,keep if causally available at prediction time
+order:Ablauf%20010926:4ea6e294-fa11-48cb-8692-41e466c44f0d,Order,5,keep if causally available at prediction time
+order:Ablauf%20010926:af73b963-b1fd-4fed-954c-ef1d155f1329,Order,5,keep if causally available at prediction time
+transporttrip:Ablauf%20010926:1mO4%3A5,TransportTrip,4,keep if causally available at prediction time
+resource:Module:SVR4H77011,Resource,4,"namespace by recording or use as event context, not a global message-passing hub"
+transporttrip:Ablauf%20010926:1mO4%3A6,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20010926:1mO4%3A3,TransportTrip,4,keep if causally available at prediction time
+location:HBW,Location,4,namespace by recording or use only as local endpoint context
+location:Drill,Location,3,namespace by recording or use only as local endpoint context
+resource:Module:SVR4H88474,Resource,3,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20010926:20e0354b-12c4-496e-82e6-764ef85d6672,Order,3,keep if causally available at prediction time
+transporttrip:Ablauf%20010926:1mO4%3A7,TransportTrip,2,keep if causally available at prediction time
+order:Ablauf%20010926:77fc7767-d8bb-472a-83ec-83a78579dc6e,Order,1,keep if causally available at prediction time
+resource:Module:CHRG0,Resource,1,"namespace by recording or use as event context, not a global message-passing hub"

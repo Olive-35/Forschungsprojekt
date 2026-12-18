@@ -1,0 +1,6 @@
+﻿workpiece_id,first_process_time,last_process_time,first_event_at_window_boundary,last_event_at_window_boundary,left_censored,right_censored,starts_without_end,ends_without_start,trace_status
+workpiece:130426%202FTS%20Test:045c26aad87280,2026-04-13 09:32:20.922820+00:00,2026-04-13 09:37:24.723000+00:00,False,False,False,False,0,0,interior
+workpiece:130426%202FTS%20Test:041b68ca341291,2026-04-13 09:33:34.980429+00:00,2026-04-13 09:37:43.053704+00:00,False,False,False,False,0,0,interior
+workpiece:130426%202FTS%20Test:045b27aad87280,2026-04-13 09:35:20.956833+00:00,2026-04-13 09:38:52.672000+00:00,False,False,False,False,0,0,interior
+workpiece:130426%202FTS%20Test:04e826aad87280,2026-04-13 09:37:11.007476+00:00,2026-04-13 09:37:43.053704+00:00,False,False,False,False,0,0,interior
+workpiece:130426%202FTS%20Test:048926aad87280,2026-04-13 09:38:43.714069+00:00,2026-04-13 09:39:11.913991+00:00,False,False,False,False,0,0,interior

@@ -1,0 +1,5 @@
+﻿gate,status,evidence
+timestamp consistency,review offsets/latency,consistent within 1 second for matched sample
+fixed order,exceptions observed; define them before fixed-order modelling,No canonical route is hard-coded; deviations list identifies repeated/error/charging events only.
+sample and load sufficiency,not a modelling go-ahead,548 samples with target; 3 active-order load bins.
+cross-recording graph links,FAIL,Repeated resource/location IDs must be namespaced or excluded when building a combined graph.

@@ -1,0 +1,8 @@
+﻿recording,workpiece_id,workpiece_type,deviation,activity,count
+Ablauf 250926,workpiece:Ablauf%20250926:04e826aad87280,BLUE,repeated activity,Workpiece retrieved from the HBW,2
+Ablauf 250926,workpiece:Ablauf%20250926:04e826aad87280,BLUE,repeated activity,Order created: Inspect the workpiece quality,2
+Ablauf 250926,workpiece:Ablauf%20250926:04e826aad87280,BLUE,repeated activity,Quality inspection completed,2
+Ablauf 250926,workpiece:Ablauf%20250926:045227aad87280,RED,repeated activity,Order created: Inspect the workpiece quality,2
+Ablauf 250926,workpiece:Ablauf%20250926:045227aad87280,RED,repeated activity,Quality inspection completed,2
+Ablauf 250926,workpiece:Ablauf%20250926:041b68ca341291,WHITE,repeated activity,Order created: Inspect the workpiece quality,2
+Ablauf 250926,workpiece:Ablauf%20250926:041b68ca341291,WHITE,repeated activity,Quality inspection completed,2

@@ -1,0 +1,83 @@
+﻿recording,event_type,count
+Ablauf 151026,FTS action state changed,573
+Ablauf 151026,Production step state changed,439
+Ablauf 151026,Resource availability changed,372
+Ablauf 151026,FTS control state changed,340
+Ablauf 151026,Module action state changed,173
+Ablauf 151026,Control queue snapshot,166
+Ablauf 151026,Inventory snapshot observed,72
+Ablauf 151026,Module control state changed,62
+Ablauf 151026,Order control state changed,36
+Ablauf 151026,Storage slot state changed,27
+Ablauf 151026,Order created: Inspect the workpiece quality,18
+Ablauf 151026,Quality inspection completed,18
+Ablauf 151026,Order requested,17
+Ablauf 151026,Storage slot state observed,9
+Ablauf 151026,Order created: Read the workpiece color,9
+Ablauf 151026,Order created: Read or write the workpiece NFC data,9
+Ablauf 151026,Order created: Introduce a raw workpiece into the factory at the DPS,9
+Ablauf 151026,Raw workpiece delivered to the FTS at the DPS,9
+Ablauf 151026,Order created: Store the workpiece in the HBW,9
+Ablauf 151026,Workpiece stored in the HBW,9
+Ablauf 151026,Order created: Retrieve the workpiece from the HBW,9
+Ablauf 151026,Workpiece retrieved from the HBW,9
+Ablauf 151026,Order created: Receive the workpiece at the quality inspection station,9
+Ablauf 151026,Quality inspection started,9
+Ablauf 151026,Resource availability observed,8
+Ablauf 151026,Resource connection state observed,7
+Ablauf 151026,Transport departed from DPS to HBW,6
+Ablauf 151026,Transport arrived at HBW from DPS,6
+Ablauf 151026,Order created: Receive the workpiece at the drilling station,6
+Ablauf 151026,Drilling started,6
+Ablauf 151026,Order created: Drill the workpiece,6
+Ablauf 151026,Drilling completed,6
+Ablauf 151026,Order created: Return the workpiece from the drilling station to the FTS,6
+Ablauf 151026,Workpiece picked up by the FTS after drilling,6
+Ablauf 151026,Order created: Receive the workpiece at the milling station,6
+Ablauf 151026,Milling started,6
+Ablauf 151026,Order created: Mill the workpiece,6
+Ablauf 151026,Milling completed,6
+Ablauf 151026,Order created: Return the workpiece from the milling station to the FTS,6
+Ablauf 151026,Workpiece picked up by the FTS after milling,6
+Ablauf 151026,Module control state observed,5
+Ablauf 151026,Transport departed from Drill to AIQS,5
+Ablauf 151026,Transport arrived at AIQS from Drill,5
+Ablauf 151026,Transport departed from Mill to Drill,3
+Ablauf 151026,Transport arrived at Drill from Mill,3
+Ablauf 151026,Transport departed from Drill to Mill,3
+Ablauf 151026,Transport arrived at Mill from Drill,3
+Ablauf 151026,Transport departed from Mill to AIQS,3
+Ablauf 151026,Transport arrived at AIQS from Mill,3
+Ablauf 151026,FTS control state observed,2
+Ablauf 151026,Transport departed from HBW to Drill,2
+Ablauf 151026,Transport arrived at Drill from HBW,2
+Ablauf 151026,Empty transport departed from Drill to DPS,2
+Ablauf 151026,Empty transport arrived at DPS from Drill,2
+Ablauf 151026,Empty transport departed from AIQS to DPS,2
+Ablauf 151026,Empty transport arrived at DPS from AIQS,2
+Ablauf 151026,Transport departed from HBW to Mill,2
+Ablauf 151026,Transport arrived at Mill from HBW,2
+Ablauf 151026,Empty transport departed from AIQS to Drill,2
+Ablauf 151026,Empty transport arrived at Drill from AIQS,2
+Ablauf 151026,Empty transport departed from UNKNOWN to DPS,1
+Ablauf 151026,Empty transport arrived at DPS from UNKNOWN,1
+Ablauf 151026,Empty transport departed from HBW to Drill,1
+Ablauf 151026,Empty transport arrived at Drill from HBW,1
+Ablauf 151026,Transport departed from DPS to Mill,1
+Ablauf 151026,Transport arrived at Mill from DPS,1
+Ablauf 151026,Transport departed from AIQS to Mill,1
+Ablauf 151026,Transport arrived at Mill from AIQS,1
+Ablauf 151026,Transport departed from Mill to DPS,1
+Ablauf 151026,Transport arrived at DPS from Mill,1
+Ablauf 151026,Empty transport departed from HBW to Mill,1
+Ablauf 151026,Empty transport arrived at Mill from HBW,1
+Ablauf 151026,Transport departed from Mill to HBW,1
+Ablauf 151026,Transport departed from DPS to Drill,1
+Ablauf 151026,Transport arrived at HBW from Mill,1
+Ablauf 151026,Transport arrived at Drill from DPS,1
+Ablauf 151026,Transport departed from AIQS to DPS,1
+Ablauf 151026,Transport arrived at DPS from AIQS,1
+Ablauf 151026,Transport departed from HBW to AIQS,1
+Ablauf 151026,Transport arrived at AIQS from HBW,1
+Ablauf 151026,Transport departed from AIQS to Drill,1
+Ablauf 151026,Transport arrived at Drill from AIQS,1

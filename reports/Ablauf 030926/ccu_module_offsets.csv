@@ -1,0 +1,17 @@
+﻿workpiece_id,order_id,module_event,ccu_event,module_minus_ccu_seconds
+048127aad87280,1c052799-5e1a-432e-af7b-31d0b5141581,Milling started,Production step state changed,-0.061000000000000054
+048127aad87280,1c052799-5e1a-432e-af7b-31d0b5141581,Milling completed,Production step state changed,-0.06299999999999994
+045c26aad87280,fd7e730d-71be-44c5-bc2e-cb203bc7c387,Drilling started,Production step state changed,-0.05700000000000005
+045c26aad87280,fd7e730d-71be-44c5-bc2e-cb203bc7c387,Drilling completed,Production step state changed,-0.09299999999999997
+048127aad87280,1c052799-5e1a-432e-af7b-31d0b5141581,Quality inspection started,Production step state changed,-0.06299999999999994
+048127aad87280,1c052799-5e1a-432e-af7b-31d0b5141581,Quality inspection completed,Production step state changed,-2.5093199999999998
+048127aad87280,1c052799-5e1a-432e-af7b-31d0b5141581,Quality inspection completed,Production step state changed,-0.06299999999999994
+04e826aad87280,77e7215f-05ab-44cc-97bb-718139130043,Drilling started,Production step state changed,-0.05900000000000005
+04e826aad87280,77e7215f-05ab-44cc-97bb-718139130043,Drilling completed,Production step state changed,-0.05500000000000005
+045c26aad87280,fd7e730d-71be-44c5-bc2e-cb203bc7c387,Quality inspection started,Production step state changed,-0.09099999999999997
+045c26aad87280,fd7e730d-71be-44c5-bc2e-cb203bc7c387,Quality inspection completed,Production step state changed,-2.3394209999999998
+045c26aad87280,fd7e730d-71be-44c5-bc2e-cb203bc7c387,Quality inspection completed,Production step state changed,-0.052000000000000046
+04c726aad87280,1b038079-1892-4207-84d3-6474fce130ab,Drilling started,Production step state changed,-0.051000000000000045
+04c726aad87280,1b038079-1892-4207-84d3-6474fce130ab,Drilling completed,Production step state changed,-0.050000000000000044
+04e826aad87280,77e7215f-05ab-44cc-97bb-718139130043,Milling started,Production step state changed,-0.051000000000000045
+04e826aad87280,77e7215f-05ab-44cc-97bb-718139130043,Milling completed,Production step state changed,-0.061000000000000054

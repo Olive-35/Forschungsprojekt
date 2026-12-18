@@ -1,0 +1,75 @@
+﻿recording,event_type,count
+270426 Allgemeine Datensammlung,FTS action state changed,447
+270426 Allgemeine Datensammlung,Production step state changed,276
+270426 Allgemeine Datensammlung,FTS control state changed,250
+270426 Allgemeine Datensammlung,Resource availability changed,231
+270426 Allgemeine Datensammlung,Control queue snapshot,98
+270426 Allgemeine Datensammlung,Module action state changed,97
+270426 Allgemeine Datensammlung,Module control state changed,61
+270426 Allgemeine Datensammlung,Inventory snapshot observed,55
+270426 Allgemeine Datensammlung,Order control state changed,22
+270426 Allgemeine Datensammlung,Storage slot state changed,20
+270426 Allgemeine Datensammlung,Order requested,15
+270426 Allgemeine Datensammlung,Storage slot state observed,9
+270426 Allgemeine Datensammlung,Order created: Read the workpiece color,8
+270426 Allgemeine Datensammlung,Order created: Read or write the workpiece NFC data,8
+270426 Allgemeine Datensammlung,Resource availability observed,7
+270426 Allgemeine Datensammlung,Order created: Introduce a raw workpiece into the factory at the DPS,7
+270426 Allgemeine Datensammlung,Raw workpiece delivered to the FTS at the DPS,7
+270426 Allgemeine Datensammlung,Order created: Store the workpiece in the HBW,7
+270426 Allgemeine Datensammlung,Workpiece stored in the HBW,7
+270426 Allgemeine Datensammlung,Resource connection state observed,6
+270426 Allgemeine Datensammlung,Order created: Retrieve the workpiece from the HBW,6
+270426 Allgemeine Datensammlung,Workpiece retrieved from the HBW,6
+270426 Allgemeine Datensammlung,Module control state observed,5
+270426 Allgemeine Datensammlung,Transport departed from DPS to HBW,5
+270426 Allgemeine Datensammlung,Transport arrived at HBW from DPS,5
+270426 Allgemeine Datensammlung,Order created: Receive the workpiece at the milling station,4
+270426 Allgemeine Datensammlung,Milling started,4
+270426 Allgemeine Datensammlung,Order created: Mill the workpiece,4
+270426 Allgemeine Datensammlung,Milling completed,4
+270426 Allgemeine Datensammlung,Transport departed from Mill to HBW,3
+270426 Allgemeine Datensammlung,Transport arrived at HBW from Mill,3
+270426 Allgemeine Datensammlung,Order created: Return the workpiece from the milling station to the FTS,3
+270426 Allgemeine Datensammlung,Workpiece picked up by the FTS after milling,3
+270426 Allgemeine Datensammlung,Order created: Receive the workpiece at the drilling station,3
+270426 Allgemeine Datensammlung,Drilling started,3
+270426 Allgemeine Datensammlung,Order created: Drill the workpiece,3
+270426 Allgemeine Datensammlung,Drilling completed,3
+270426 Allgemeine Datensammlung,Transport departed from HBW to Mill,3
+270426 Allgemeine Datensammlung,Transport arrived at Mill from HBW,3
+270426 Allgemeine Datensammlung,Transport departed from HBW to DPS,2
+270426 Allgemeine Datensammlung,Transport arrived at DPS from HBW,2
+270426 Allgemeine Datensammlung,Transport departed from HBW to Drill,2
+270426 Allgemeine Datensammlung,Transport arrived at Drill from HBW,2
+270426 Allgemeine Datensammlung,Transport departed from Drill to HBW,2
+270426 Allgemeine Datensammlung,Transport arrived at HBW from Drill,2
+270426 Allgemeine Datensammlung,Order created: Return the workpiece from the drilling station to the FTS,2
+270426 Allgemeine Datensammlung,Workpiece picked up by the FTS after drilling,2
+270426 Allgemeine Datensammlung,Order created: Inspect the workpiece quality,2
+270426 Allgemeine Datensammlung,Transport departed from Drill to DPS,2
+270426 Allgemeine Datensammlung,Transport arrived at DPS from Drill,2
+270426 Allgemeine Datensammlung,FTS control state observed,1
+270426 Allgemeine Datensammlung,Empty transport departed from UNKNOWN to DPS,1
+270426 Allgemeine Datensammlung,Empty transport arrived at DPS from UNKNOWN,1
+270426 Allgemeine Datensammlung,Transport departed from DPS to Mill,1
+270426 Allgemeine Datensammlung,Transport arrived at Mill from DPS,1
+270426 Allgemeine Datensammlung,Empty transport departed from HBW to Mill,1
+270426 Allgemeine Datensammlung,Empty transport arrived at Mill from HBW,1
+270426 Allgemeine Datensammlung,Transport departed from Mill to DPS,1
+270426 Allgemeine Datensammlung,Transport arrived at DPS from Mill,1
+270426 Allgemeine Datensammlung,Empty transport departed from Mill to DPS,1
+270426 Allgemeine Datensammlung,Empty transport arrived at DPS from Mill,1
+270426 Allgemeine Datensammlung,Transport departed from DPS to Drill,1
+270426 Allgemeine Datensammlung,Transport arrived at Drill from DPS,1
+270426 Allgemeine Datensammlung,Transport departed from Drill to Mill,1
+270426 Allgemeine Datensammlung,Transport arrived at Mill from Drill,1
+270426 Allgemeine Datensammlung,Transport departed from HBW to AIQS,1
+270426 Allgemeine Datensammlung,Transport arrived at AIQS from HBW,1
+270426 Allgemeine Datensammlung,Order created: Receive the workpiece at the quality inspection station,1
+270426 Allgemeine Datensammlung,Quality inspection started,1
+270426 Allgemeine Datensammlung,Transport departed from AIQS to Drill,1
+270426 Allgemeine Datensammlung,Transport arrived at Drill from AIQS,1
+270426 Allgemeine Datensammlung,Transport departed from Mill to Drill,1
+270426 Allgemeine Datensammlung,Transport arrived at Drill from Mill,1
+270426 Allgemeine Datensammlung,Transport departed from HBW to Unknown,1

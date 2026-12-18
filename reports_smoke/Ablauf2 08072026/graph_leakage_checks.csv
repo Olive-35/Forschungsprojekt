@@ -1,0 +1,6 @@
+﻿metric,value
+cross_recording_object_ids,0
+cross_recording_links,no
+object_changes_after_latest_linked_capture,5
+object_changes_after_observation_window,5
+object_changes_have_known_at_capture_column,False

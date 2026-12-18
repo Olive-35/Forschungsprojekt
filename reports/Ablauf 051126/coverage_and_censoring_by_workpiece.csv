@@ -1,0 +1,9 @@
+﻿workpiece_id,first_process_time,last_process_time,first_event_at_window_boundary,last_event_at_window_boundary,left_censored,right_censored,starts_without_end,ends_without_start,trace_status
+workpiece:Ablauf%20051126:04e826aad87280,2026-11-05 08:41:20.880000+00:00,2026-11-05 08:46:47.167000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:045b27aad87280,2026-11-05 08:42:28.952906+00:00,2026-11-05 08:50:02.979000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:0475b142835680,2026-11-05 08:44:05.189300+00:00,2026-11-05 08:53:06.025000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:04c726aad87280,2026-11-05 08:46:45.335440+00:00,2026-11-05 08:55:09.082000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:041b68ca341291,2026-11-05 08:48:58.581764+00:00,2026-11-05 08:55:28.064000+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:04fe8eca341290,2026-11-05 08:50:26.318167+00:00,2026-11-05 08:58:15.868401+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:048eb37adb7281,2026-11-05 08:51:42.683000+00:00,2026-11-05 08:55:27.881537+00:00,False,False,False,False,0,0,interior
+workpiece:Ablauf%20051126:045227aad87280,2026-11-05 08:53:22.163691+00:00,2026-11-05 08:58:24.494000+00:00,False,False,False,False,0,0,interior

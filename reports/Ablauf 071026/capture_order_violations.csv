@@ -1,0 +1,4 @@
+﻿topic,previous_line,current_line,previous_event_time,current_event_time,backwards_seconds
+ccu/order/active,3995,3997,2026-10-07 07:41:37.191+00:00,2026-10-07 07:39:28.281+00:00,128.91
+ccu/order/request,4449,4462,2026-10-07 07:45:26.387+00:00,2026-10-07 07:45:20.773+00:00,5.614
+ccu/order/response,4453,4469,2026-10-07 07:45:26.387+00:00,2026-10-07 07:45:20.773+00:00,5.614

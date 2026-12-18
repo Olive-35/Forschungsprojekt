@@ -1,0 +1,3 @@
+﻿step,n,mean,median,std,p25,p75,p95,max,iqr,iqr_outlier_count
+Drilling,1,9.952,9.952,,9.952,9.952,9.952,9.952,0.0,0
+Quality inspection,1,7.097037,7.097037,,7.097037,7.097037,7.097037,7.097037,0.0,0

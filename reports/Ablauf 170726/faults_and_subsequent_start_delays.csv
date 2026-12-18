@@ -1,0 +1,13 @@
+﻿recording,event_id,time,activity,resource,fault_kind,workpiece_id,next_start_event_id,seconds_until_next_start
+Ablauf 170726,event:Ablauf%20170726:00000001,2026-07-17 07:30:50.469797+00:00,Resource connection state observed,ylK4,connection loss,,,
+Ablauf 170726,event:Ablauf%20170726:00000022,2026-07-17 08:14:48.395240+00:00,Module control state observed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000092,2026-07-17 08:22:30.273000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000137,2026-07-17 08:23:01.034000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000177,2026-07-17 08:23:19.696000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000231,2026-07-17 08:24:34.449000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000283,2026-07-17 08:25:05.125000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000316,2026-07-17 08:25:23.328000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000433,2026-07-17 08:26:26.447000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000465,2026-07-17 08:26:57.005000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000477,2026-07-17 08:27:16.080000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 170726,event:Ablauf%20170726:00000513,2026-07-17 08:27:36.556000+00:00,Module control state changed,SVR4H88474,module fault,workpiece:Ablauf%20170726:04a226aad87280,,

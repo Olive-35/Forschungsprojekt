@@ -1,0 +1,54 @@
+﻿recording,event_type,count
+Ablauf 220726,FTS action state changed,121
+Ablauf 220726,Production step state changed,105
+Ablauf 220726,FTS control state changed,78
+Ablauf 220726,Resource availability changed,76
+Ablauf 220726,Module action state changed,53
+Ablauf 220726,Control queue snapshot,39
+Ablauf 220726,Module control state changed,31
+Ablauf 220726,Inventory snapshot observed,23
+Ablauf 220726,Order control state changed,11
+Ablauf 220726,Storage slot state observed,9
+Ablauf 220726,Resource availability observed,8
+Ablauf 220726,Storage slot state changed,8
+Ablauf 220726,Resource connection state observed,7
+Ablauf 220726,Order requested,7
+Ablauf 220726,Module control state observed,5
+Ablauf 220726,Order created: Read or write the workpiece NFC data,5
+Ablauf 220726,Order created: Introduce a raw workpiece into the factory at the DPS,4
+Ablauf 220726,Raw workpiece delivered to the FTS at the DPS,4
+Ablauf 220726,Order created: Read the workpiece color,4
+Ablauf 220726,Order created: Store the workpiece in the HBW,3
+Ablauf 220726,Workpiece stored in the HBW,3
+Ablauf 220726,FTS control state observed,2
+Ablauf 220726,Transport departed from DPS to HBW,2
+Ablauf 220726,Transport arrived at HBW from DPS,2
+Ablauf 220726,Order created: Retrieve the workpiece from the HBW,2
+Ablauf 220726,Workpiece retrieved from the HBW,2
+Ablauf 220726,Transport departed from HBW to DPS,2
+Ablauf 220726,Transport arrived at DPS from HBW,2
+Ablauf 220726,Order created: Inspect the workpiece quality,2
+Ablauf 220726,Quality inspection completed,2
+Ablauf 220726,Transport departed from DPS to Mill,1
+Ablauf 220726,Transport arrived at Mill from DPS,1
+Ablauf 220726,Order created: Receive the workpiece at the milling station,1
+Ablauf 220726,Milling started,1
+Ablauf 220726,Order created: Mill the workpiece,1
+Ablauf 220726,Transport departed from Mill to HBW,1
+Ablauf 220726,Transport arrived at HBW from Mill,1
+Ablauf 220726,Milling completed,1
+Ablauf 220726,Empty transport departed from HBW to Mill,1
+Ablauf 220726,Empty transport arrived at Mill from HBW,1
+Ablauf 220726,Order created: Return the workpiece from the milling station to the FTS,1
+Ablauf 220726,Workpiece picked up by the FTS after milling,1
+Ablauf 220726,Transport departed from Mill to DPS,1
+Ablauf 220726,Transport arrived at DPS from Mill,1
+Ablauf 220726,Transport departed from HBW to AIQS,1
+Ablauf 220726,Transport arrived at AIQS from HBW,1
+Ablauf 220726,Order created: Receive the workpiece at the quality inspection station,1
+Ablauf 220726,Quality inspection started,1
+Ablauf 220726,Transport departed from AIQS to HBW,1
+Ablauf 220726,Transport arrived at HBW from AIQS,1
+Ablauf 220726,Transport departed from DPS to Drill,1
+Ablauf 220726,Transport arrived at Drill from DPS,1
+Ablauf 220726,Order created: Receive the workpiece at the drilling station,1

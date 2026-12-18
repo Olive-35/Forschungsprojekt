@@ -1,0 +1,4 @@
+﻿recording,workpiece_id,order_id,resource,step,start_event_id,end_event_id,start_time,end_time,duration_seconds
+Ablauf 240926,workpiece:Ablauf%20240926:045c26aad87280,27552842-a0db-48e6-aeec-cab3ecc0c51b,SVR3QL1089,Drilling,event:Ablauf%20240926:00000301,event:Ablauf%20240926:00000314,2026-09-24 07:49:58.169+00:00,2026-09-24 07:50:08.323000+00:00,10.154
+Ablauf 240926,workpiece:Ablauf%20240926:045c26aad87280,27552842-a0db-48e6-aeec-cab3ecc0c51b,SVR4H77011,Quality inspection,event:Ablauf%20240926:00000367,event:Ablauf%20240926:00000381,2026-09-24 07:50:39.716+00:00,2026-09-24 07:50:46.880092+00:00,7.164092
+Ablauf 240926,workpiece:Ablauf%20240926:045227aad87280,b9178685-e0f8-48ba-9946-acd7071bddc6,SVR4H88474,Milling,event:Ablauf%20240926:00000457,event:Ablauf%20240926:00000468,2026-09-24 07:51:53.664+00:00,2026-09-24 07:52:02.603000+00:00,8.939

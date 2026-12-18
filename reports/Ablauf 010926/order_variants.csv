@@ -1,0 +1,7 @@
+﻿recording,object_type,order_id,variant,variant_length
+Ablauf 010926,Order,order:Ablauf%20010926:0,Order created: Read or write the workpiece NFC data -> Order created: Read or write the workpiece NFC data -> Order created: Read or write the workpiece NFC data,3
+Ablauf 010926,Order,order:Ablauf%20010926:671ed641-eb45-4da7-ae72-2f65b2d01dba,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,6
+Ablauf 010926,Order,order:Ablauf%20010926:7a0305fc-b284-4bb9-9098-801a65dc65d6,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW -> Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from Drill to Unknown,5
+Ablauf 010926,Order,order:Ablauf%20010926:af73b963-b1fd-4fed-954c-ef1d155f1329,Order created: Read the workpiece color,1
+Ablauf 010926,Order,order:Ablauf%20010926:e30c602d-0e27-48c0-9746-932360ce3402,Order created: Read the workpiece color,1
+Ablauf 010926,Order,order:Ablauf%20010926:f02d4f1e-6ca3-40cd-ab5d-a39531b4e25a,Order created: Retrieve the workpiece from the HBW -> Workpiece retrieved from the HBW -> Transport departed from DPS to Drill -> Transport arrived at Drill from DPS -> Order created: Receive the workpiece at the drilling station -> Drilling started -> Order created: Drill the workpiece -> Drilling completed,8

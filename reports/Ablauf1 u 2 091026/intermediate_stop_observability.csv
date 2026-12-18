@@ -1,0 +1,3 @@
+﻿metric,value,interpretation
+trips_with_route_node_count_gt_2,13.0,route complexity proxy only; MQTT/OCEL does not identify a confirmed physical intermediate stop
+confirmed_intermediate_stops,,not derivable consistently without stop-level trip events

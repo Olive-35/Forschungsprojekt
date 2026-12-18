@@ -1,0 +1,3 @@
+﻿workpiece_id,order_id,module_event,ccu_event,module_minus_ccu_seconds
+04fe8eca341290,fa8e9f9a-ae66-4407-affd-c4daad5a6ad8,Drilling started,Production step state changed,-0.052000000000000046
+04fe8eca341290,fa8e9f9a-ae66-4407-affd-c4daad5a6ad8,Drilling completed,Production step state changed,-0.050000000000000044

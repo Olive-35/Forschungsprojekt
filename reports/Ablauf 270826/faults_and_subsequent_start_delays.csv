@@ -1,0 +1,9 @@
+﻿recording,event_id,time,activity,resource,fault_kind,workpiece_id,next_start_event_id,seconds_until_next_start
+Ablauf 270826,event:Ablauf%20270826:00000002,2026-08-27 07:51:20.266059+00:00,Resource connection state observed,ylK4,connection loss,,,
+Ablauf 270826,event:Ablauf%20270826:00000080,2026-08-27 08:24:06.152000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 270826,event:Ablauf%20270826:00000119,2026-08-27 08:24:37.054000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 270826,event:Ablauf%20270826:00000168,2026-08-27 08:24:55.251000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 270826,event:Ablauf%20270826:00000219,2026-08-27 08:26:13.210000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 270826,event:Ablauf%20270826:00000275,2026-08-27 08:26:44.197000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 270826,event:Ablauf%20270826:00000296,2026-08-27 08:26:51.992000+00:00,Production step state changed,,step error,workpiece:Ablauf%20270826:045c26aad87280,,
+Ablauf 270826,event:Ablauf%20270826:00000303,2026-08-27 08:27:02.314000+00:00,Module control state changed,SVR4H92774,module fault,,,

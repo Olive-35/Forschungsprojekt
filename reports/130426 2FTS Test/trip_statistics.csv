@@ -1,0 +1,17 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A1,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,12.093647
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A2,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,58.198098
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A4,Transport departed from HBW to Mill,loaded,1,False,HBW,Mill,1,10.779893
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A5,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,12.084521
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A6,Transport departed from Mill to Drill,loaded,1,False,Mill,Drill,3,19.75674
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A8,Empty transport departed from Drill to DPS,empty,1,False,Drill,DPS,2,13.450579
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A9,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,18.524698
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A10,Transport departed from HBW to Mill,loaded,1,False,HBW,Mill,1,10.903034
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A11,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,16.789712
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A12,Transport departed from Mill to Drill,loaded,1,False,Mill,Drill,3,18.367535
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A13,Transport departed from HBW to AIQS,loaded,1,False,HBW,AIQS,2,14.53297
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A14,Empty transport departed from Drill to DPS,empty,1,False,Drill,DPS,2,16.747053
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A15,Empty transport departed from AIQS to HBW,empty,1,False,AIQS,HBW,2,11.839457
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:1mO4%3A16,Transport departed from DPS to Unknown,loaded,2,True,DPS,,3,
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A17,Transport departed from HBW to Mill,loaded,1,False,HBW,Mill,1,12.685388
+130426 2FTS Test,transporttrip:130426%202FTS%20Test:ylK4%3A18,Empty transport departed from Mill to DPS,empty,1,False,Mill,DPS,2,13.928418

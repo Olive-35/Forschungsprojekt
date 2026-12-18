@@ -1,0 +1,5 @@
+﻿recording,object_type,order_id,variant,variant_length
+test2 allgemein 230326,Order,order:test2%20allgemein%20230326:0,Order created: Read or write the workpiece NFC data -> Order created: Read or write the workpiece NFC data,2
+test2 allgemein 230326,Order,order:test2%20allgemein%20230326:292b5687-6c01-4488-a325-be2de25475a8,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,6
+test2 allgemein 230326,Order,order:test2%20allgemein%20230326:9e7f6f65-0c9f-4ece-a906-b80d17a302cc,Order created: Read the workpiece color,1
+test2 allgemein 230326,Order,order:test2%20allgemein%20230326:dfb8b947-2387-45a4-944b-2cb3d37f1514,Order created: Read the workpiece color,1

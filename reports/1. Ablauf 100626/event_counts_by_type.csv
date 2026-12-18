@@ -1,0 +1,88 @@
+﻿recording,event_type,count
+1. Ablauf 100626,FTS action state changed,574
+1. Ablauf 100626,Production step state changed,394
+1. Ablauf 100626,Resource availability changed,329
+1. Ablauf 100626,FTS control state changed,326
+1. Ablauf 100626,Control queue snapshot,189
+1. Ablauf 100626,Module action state changed,156
+1. Ablauf 100626,Module control state changed,75
+1. Ablauf 100626,Inventory snapshot observed,68
+1. Ablauf 100626,Order control state changed,38
+1. Ablauf 100626,Storage slot state changed,25
+1. Ablauf 100626,Order requested,18
+1. Ablauf 100626,Order created: Inspect the workpiece quality,12
+1. Ablauf 100626,Quality inspection completed,12
+1. Ablauf 100626,Storage slot state observed,9
+1. Ablauf 100626,Order created: Read the workpiece color,9
+1. Ablauf 100626,Order created: Read or write the workpiece NFC data,9
+1. Ablauf 100626,Order created: Introduce a raw workpiece into the factory at the DPS,9
+1. Ablauf 100626,Raw workpiece delivered to the FTS at the DPS,9
+1. Ablauf 100626,Order created: Store the workpiece in the HBW,9
+1. Ablauf 100626,Workpiece stored in the HBW,9
+1. Ablauf 100626,Resource availability observed,8
+1. Ablauf 100626,Resource connection state observed,7
+1. Ablauf 100626,Order created: Retrieve the workpiece from the HBW,7
+1. Ablauf 100626,Workpiece retrieved from the HBW,7
+1. Ablauf 100626,Order created: Receive the workpiece at the quality inspection station,6
+1. Ablauf 100626,Quality inspection started,6
+1. Ablauf 100626,Module control state observed,5
+1. Ablauf 100626,Order created: Receive the workpiece at the drilling station,5
+1. Ablauf 100626,Drilling started,5
+1. Ablauf 100626,Order created: Drill the workpiece,5
+1. Ablauf 100626,Drilling completed,5
+1. Ablauf 100626,Workpiece picked up by the FTS after drilling,5
+1. Ablauf 100626,Order created: Receive the workpiece at the milling station,5
+1. Ablauf 100626,Milling started,5
+1. Ablauf 100626,Order created: Mill the workpiece,5
+1. Ablauf 100626,Milling completed,5
+1. Ablauf 100626,Order created: Return the workpiece from the milling station to the FTS,5
+1. Ablauf 100626,Workpiece picked up by the FTS after milling,5
+1. Ablauf 100626,Transport departed from Drill to HBW,4
+1. Ablauf 100626,Transport arrived at HBW from Drill,4
+1. Ablauf 100626,Order created: Return the workpiece from the drilling station to the FTS,4
+1. Ablauf 100626,Transport departed from DPS to HBW,3
+1. Ablauf 100626,Transport arrived at HBW from DPS,3
+1. Ablauf 100626,Transport departed from HBW to DPS,3
+1. Ablauf 100626,Transport arrived at DPS from HBW,3
+1. Ablauf 100626,Transport departed from DPS to Drill,3
+1. Ablauf 100626,Transport arrived at Drill from DPS,3
+1. Ablauf 100626,Transport departed from Drill to DPS,3
+1. Ablauf 100626,Transport arrived at DPS from Drill,3
+1. Ablauf 100626,Transport departed from HBW to AIQS,3
+1. Ablauf 100626,Transport arrived at AIQS from HBW,3
+1. Ablauf 100626,Transport departed from AIQS to HBW,3
+1. Ablauf 100626,Transport arrived at HBW from AIQS,3
+1. Ablauf 100626,Transport departed from HBW to Mill,3
+1. Ablauf 100626,Transport arrived at Mill from HBW,3
+1. Ablauf 100626,FTS control state observed,2
+1. Ablauf 100626,Transport departed from HBW to Drill,2
+1. Ablauf 100626,Transport arrived at Drill from HBW,2
+1. Ablauf 100626,Transport departed from Mill to HBW,2
+1. Ablauf 100626,Transport arrived at HBW from Mill,2
+1. Ablauf 100626,Transport departed from Mill to DPS,2
+1. Ablauf 100626,Transport arrived at DPS from Mill,2
+1. Ablauf 100626,Transport departed from DPS to AIQS,2
+1. Ablauf 100626,Transport arrived at AIQS from DPS,2
+1. Ablauf 100626,Transport departed from AIQS to Mill,2
+1. Ablauf 100626,Transport arrived at Mill from AIQS,2
+1. Ablauf 100626,Transport departed from Mill to Drill,2
+1. Ablauf 100626,Transport arrived at Drill from Mill,2
+1. Ablauf 100626,Empty transport departed from UNKNOWN to DPS,1
+1. Ablauf 100626,Empty transport arrived at DPS from UNKNOWN,1
+1. Ablauf 100626,Empty transport departed from HBW to Drill,1
+1. Ablauf 100626,Empty transport arrived at Drill from HBW,1
+1. Ablauf 100626,Transport departed from DPS to Mill,1
+1. Ablauf 100626,Transport arrived at Mill from DPS,1
+1. Ablauf 100626,Empty transport departed from AIQS to DPS,1
+1. Ablauf 100626,Empty transport arrived at DPS from AIQS,1
+1. Ablauf 100626,Transport departed from Drill to Mill,1
+1. Ablauf 100626,Transport arrived at Mill from Drill,1
+1. Ablauf 100626,Transport departed from Mill to AIQS,1
+1. Ablauf 100626,Transport arrived at AIQS from Mill,1
+1. Ablauf 100626,Order created: Return the workpiece from the quality inspection station to the FTS,1
+1. Ablauf 100626,Workpiece picked up by the FTS after quality inspection,1
+1. Ablauf 100626,Order created: Ship the finished workpiece from the DPS,1
+1. Ablauf 100626,Finished workpiece shipped from the DPS,1
+1. Ablauf 100626,Empty transport departed from DPS to Mill,1
+1. Ablauf 100626,Empty transport arrived at Mill from DPS,1
+1. Ablauf 100626,Transport departed from Mill to Unknown,1

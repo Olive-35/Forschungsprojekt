@@ -1,0 +1,10 @@
+﻿recording,event_id,time,activity,resource,fault_kind,workpiece_id,next_start_event_id,seconds_until_next_start
+Ablauf 2 010726,event:Ablauf%202%20010726:00000004,2026-07-01 07:54:04.982006+00:00,Resource connection state observed,ylK4,connection loss,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000065,2026-07-01 09:07:19.359000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000103,2026-07-01 09:07:49.352000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000118,2026-07-01 09:08:09.414000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000166,2026-07-01 09:08:38.480000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000198,2026-07-01 09:09:08.398000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000246,2026-07-01 09:09:38.904000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000272,2026-07-01 09:09:56.494000+00:00,Module control state changed,SVR4H92774,module fault,,,
+Ablauf 2 010726,event:Ablauf%202%20010726:00000295,2026-07-01 09:10:14.533000+00:00,Module control state changed,SVR4H92774,module fault,,,

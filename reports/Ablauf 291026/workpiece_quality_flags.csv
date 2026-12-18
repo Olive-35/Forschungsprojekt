@@ -1,0 +1,4 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf 291026,workpiece:Ablauf%20291026:04e826aad87280,24,22,True,True,False,False,0,0,True,clean
+Ablauf 291026,workpiece:Ablauf%20291026:045b27aad87280,26,23,True,True,False,False,0,0,True,clean
+Ablauf 291026,workpiece:Ablauf%20291026:041b68ca341291,0,0,False,False,False,False,0,0,False,degraded

@@ -1,0 +1,42 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.964894
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A3,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,37.759246
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A5,Transport departed from HBW to Drill,loaded,1,False,HBW,Drill,3,17.942959
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A6,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,13.898489
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A7,Empty transport departed from Drill to DPS,empty,1,False,Drill,DPS,2,14.648849
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A8,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,20.915455
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A9,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.598737
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A10,Transport departed from Drill to AIQS,loaded,1,False,Drill,AIQS,2,13.690831
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A12,Empty transport departed from AIQS to DPS,empty,1,False,AIQS,DPS,1,11.906414999999999
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A15,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,24.193361
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A16,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,11.931818
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A17,Transport departed from Mill to Drill,loaded,1,False,Mill,Drill,3,19.266943
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A19,Empty transport departed from Drill to DPS,empty,1,False,Drill,DPS,2,15.01143
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A20,Transport departed from DPS to Mill,loaded,2,True,DPS,Mill,2,14.015644
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A22,Transport departed from Mill to Drill,loaded,3,True,Mill,Drill,3,21.336915
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A23,Transport departed from Drill to AIQS,loaded,3,True,Drill,AIQS,2,11.685421
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A25,Transport departed from AIQS to Mill,loaded,2,True,AIQS,Mill,2,16.62727
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A26,Transport departed from Mill to DPS,loaded,2,True,Mill,DPS,2,13.002848
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A27,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,9.550635
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A28,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,11.157383
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A30,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,17.166902
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A32,Transport departed from Drill to AIQS,loaded,1,False,Drill,AIQS,2,13.518045
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A33,Empty transport departed from HBW to Mill,empty,1,False,HBW,Mill,1,8.771584
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A34,Empty transport departed from AIQS to DPS,empty,1,False,AIQS,DPS,1,10.205335
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A35,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,9.436122
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A36,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,13.582
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A37,Transport departed from Drill to AIQS,loaded,2,True,Drill,AIQS,2,14.948585
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A39,Transport departed from AIQS to DPS,loaded,2,True,AIQS,DPS,1,10.612848
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A40,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,16.567484
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A41,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,11.867542
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A42,Transport departed from AIQS to Drill,loaded,2,True,AIQS,Drill,2,11.219428
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A45,Transport departed from Drill to AIQS,loaded,1,False,Drill,AIQS,2,12.691636
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A47,Empty transport departed from AIQS to Drill,empty,1,False,AIQS,Drill,2,13.156286
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A48,Transport departed from Drill to Mill,loaded,1,False,Drill,Mill,3,20.117412
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A50,Transport departed from Mill to AIQS,loaded,1,False,Mill,AIQS,2,14.735703
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A51,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,18.035421
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A52,Transport departed from Drill to Mill,loaded,1,False,Drill,Mill,3,26.572346
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A53,Empty transport departed from AIQS to Drill,empty,1,False,AIQS,Drill,2,13.793136
+Ablauf 151026,transporttrip:Ablauf%20151026:ylK4%3A54,Transport departed from Mill to AIQS,loaded,1,False,Mill,AIQS,2,12.535897
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A55,Transport departed from Drill to Mill,loaded,1,False,Drill,Mill,3,17.013969
+Ablauf 151026,transporttrip:Ablauf%20151026:8zCC%3A57,Transport departed from Mill to AIQS,loaded,1,False,Mill,AIQS,2,12.78358

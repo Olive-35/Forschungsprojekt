@@ -1,0 +1,39 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,11.234491
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A3,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,32.504193
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A4,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.048564
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A7,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,9.601576
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A8,Transport departed from DPS to AIQS,loaded,3,True,DPS,AIQS,1,9.246346
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A9,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,36.222298
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A10,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.272661
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A11,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,41.178596
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A12,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.634472
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A15,Transport departed from HBW to AIQS,loaded,2,True,HBW,AIQS,2,12.677207
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A16,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,43.326791
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A17,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.651315
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A18,Empty transport departed from HBW to DPS,empty,1,False,HBW,DPS,2,10.636579
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A19,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,9.912678
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A21,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,12.295429
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A22,Transport departed from DPS to AIQS,loaded,2,True,DPS,AIQS,1,9.204791
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A23,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,44.40559
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A24,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.838221
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A25,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,44.947961
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A26,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.879029
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A28,Transport departed from HBW to AIQS,loaded,1,False,HBW,AIQS,2,14.217884
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A29,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,39.526749
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A30,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,12.346713
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A32,Transport departed from HBW to AIQS,loaded,1,False,HBW,AIQS,2,13.451939
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A33,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,44.025203
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A34,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.862119
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A36,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,11.321964
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A37,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,10.0255
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A39,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,10.151699
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A40,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,11.365611
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A41,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,11.051863
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A42,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,11.191691
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A43,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,10.897165
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A44,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.91061
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A46,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,42.981783
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A47,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.823923
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A49,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,10.299475
+Szenario 03.06.26,transporttrip:Szenario%2003.06.26:ylK4%3A50,Transport departed from DPS to AIQS,loaded,2,True,DPS,AIQS,1,9.268206

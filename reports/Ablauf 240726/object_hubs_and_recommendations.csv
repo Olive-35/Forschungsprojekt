@@ -1,0 +1,58 @@
+﻿ocel:oid,ocel:type,events_per_object,recommendation
+recording:Ablauf%20240726:Ablauf%20240726,Recording,680,drop from predictive graph; metadata hub
+resource:FTS:ylK4,Resource,264,"namespace by recording or use as event context, not a global message-passing hub"
+workpiece:Ablauf%20240726:045c26aad87280,Workpiece,242,keep if causally available at prediction time
+workpiece:Ablauf%20240726:04e826aad87280,Workpiece,203,keep if causally available at prediction time
+order:Ablauf%20240726:9cb8bfc1-2ffc-4259-8567-0d40e01c644f,Order,155,keep if causally available at prediction time
+resource:Module:SVR4H73901,Resource,115,"namespace by recording or use as event context, not a global message-passing hub"
+workpiece:Ablauf%20240726:04a326aad87280,Workpiece,107,keep if causally available at prediction time
+resource:Module:SVR4H92774,Resource,94,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20240726:0b395494-cae1-4369-bcbc-5759b9aa4f94,Order,86,keep if causally available at prediction time
+order:Ablauf%20240726:f24e8bd4-7d0d-4ba3-881f-c887b7718a1e,Order,79,keep if causally available at prediction time
+order:Ablauf%20240726:ea80886b-aa49-43a2-a05a-636713403613,Order,74,keep if causally available at prediction time
+order:Ablauf%20240726:864b22c4-2372-46ad-b949-e2f621c21ab5,Order,52,keep if causally available at prediction time
+location:SVR4H73901%3AA1,Location,49,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC2,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC1,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB1,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB2,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA3,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB3,Location,40,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC3,Location,40,namespace by recording or use only as local endpoint context
+inventory:Ablauf%20240726:Ablauf%20240726,Inventory,40,restrict to time-windowed inventory features
+location:SVR4H73901%3AA2,Location,40,namespace by recording or use only as local endpoint context
+order:Ablauf%20240726:0,Order,39,keep if causally available at prediction time
+controlqueue:Ablauf%20240726:Ablauf%20240726,ControlQueue,38,restrict to time-windowed queue features
+orderrequest:Ablauf%20240726:423%3A1,OrderRequest,36,keep if causally available at prediction time
+resource:Module:SVR3QL1089,Resource,35,"namespace by recording or use as event context, not a global message-passing hub"
+resource:Module:SVR4H77011,Resource,25,"namespace by recording or use as event context, not a global message-passing hub"
+orderrequest:Ablauf%20240726:1300%3A1,OrderRequest,24,keep if causally available at prediction time
+order:Ablauf%20240726:5e5bf42b-2704-4bfb-95c6-fadc97582f88,Order,19,keep if causally available at prediction time
+orderrequest:Ablauf%20240726:2063%3A1,OrderRequest,18,keep if causally available at prediction time
+location:HBW,Location,16,namespace by recording or use only as local endpoint context
+orderrequest:Ablauf%20240726:510%3A1,OrderRequest,14,keep if causally available at prediction time
+order:Ablauf%20240726:d8f5ff41-1629-4559-9b63-9f3c0b92c84f,Order,14,keep if causally available at prediction time
+orderrequest:Ablauf%20240726:1121%3A1,OrderRequest,14,keep if causally available at prediction time
+orderrequest:Ablauf%20240726:161%3A1,OrderRequest,13,keep if causally available at prediction time
+location:DPS,Location,10,namespace by recording or use only as local endpoint context
+location:Drill,Location,10,namespace by recording or use only as local endpoint context
+orderrequest:Ablauf%20240726:1726%3A1,OrderRequest,6,keep if causally available at prediction time
+workpiece:Ablauf%20240726:049627aad87280,Workpiece,6,keep if causally available at prediction time
+order:Ablauf%20240726:3a3b24b6-33e8-40c4-a801-383a94b7ab02,Order,5,keep if causally available at prediction time
+resource:Module:SVR4H88474,Resource,5,"namespace by recording or use as event context, not a global message-passing hub"
+order:Ablauf%20240726:8f519a04-ac08-4cab-868e-272c95f41f44,Order,5,keep if causally available at prediction time
+order:Ablauf%20240726:16d66fd5-b40d-4343-bb17-e5b82f098de1,Order,5,keep if causally available at prediction time
+resource:FTS:1mO4,Resource,4,"namespace by recording or use as event context, not a global message-passing hub"
+transporttrip:Ablauf%20240726:ylK4%3A8,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A6,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A5,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A4,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A2,TransportTrip,4,keep if causally available at prediction time
+location:AIQS,Location,4,namespace by recording or use only as local endpoint context
+transporttrip:Ablauf%20240726:ylK4%3A10,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A7,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A9,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A12,TransportTrip,4,keep if causally available at prediction time
+transporttrip:Ablauf%20240726:ylK4%3A11,TransportTrip,4,keep if causally available at prediction time
+order:Ablauf%20240726:bd055fca-f064-442e-b748-190f77e38d88,Order,3,keep if causally available at prediction time
+resource:Module:CHRG0,Resource,1,"namespace by recording or use as event context, not a global message-passing hub"

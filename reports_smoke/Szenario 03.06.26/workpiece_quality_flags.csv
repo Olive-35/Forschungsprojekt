@@ -1,0 +1,12 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:045227aad87280,23,15,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:04c726aad87280,6,6,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:045b27aad87280,36,13,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:049627aad87280,0,0,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:048926aad87280,12,11,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:048eb37adb7281,34,16,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:04e826aad87280,31,16,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:04a226aad87280,43,16,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:04fe8eca341290,10,10,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:047f26aad87280,8,8,False,False,False,False,0,0,False,degraded
+Szenario 03.06.26,workpiece:Szenario%2003.06.26:048127aad87280,6,6,False,False,False,False,0,0,False,degraded

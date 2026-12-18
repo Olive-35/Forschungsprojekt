@@ -1,0 +1,2 @@
+﻿step,n,mean,median,std,p25,p75,p95,max,iqr,iqr_outlier_count
+Drilling,1,9.954,9.954,,9.954,9.954,9.954,9.954,0.0,0

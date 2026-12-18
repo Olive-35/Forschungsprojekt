@@ -1,0 +1,9 @@
+﻿source_topic,event_time,event_count
+ccu/order/active,2026-03-23 10:44:39.887768+00:00,5
+ccu/order/active,2026-03-23 10:45:51.725308+00:00,6
+ccu/pairing/state,2026-03-23 10:44:01.319036+00:00,7
+ccu/state/stock,2026-03-23 10:41:18.943000+00:00,10
+ccu/state/stock,2026-03-23 10:44:56.623000+00:00,2
+fts/v1/ff/ylK4/state,2026-03-23 10:44:29.498522+00:00,2
+fts/v1/ff/ylK4/state,2026-03-23 10:44:39.853169+00:00,2
+module/v1/ff/NodeRed/SVR4H92774/state,2026-03-23 10:41:18.838877+00:00,2

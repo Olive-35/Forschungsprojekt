@@ -1,0 +1,13 @@
+﻿recording,target_step,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+Szenario 03.06.26,Transport departed from DPS to AIQS,global_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from DPS to AIQS,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from DPS to AIQS,recording_median_in_sample,20,5.86035345,4.954691499999999,in-sample descriptive only
+Szenario 03.06.26,Transport departed from DPS to HBW,global_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from DPS to HBW,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from DPS to HBW,recording_median_in_sample,86,105.62219236046509,10.948927,in-sample descriptive only
+Szenario 03.06.26,Transport departed from HBW to AIQS,global_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from HBW to AIQS,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from HBW to AIQS,recording_median_in_sample,24,60.66920829166667,40.00742149999999,in-sample descriptive only
+Szenario 03.06.26,Transport departed from HBW to DPS,global_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from HBW to DPS,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Szenario 03.06.26,Transport departed from HBW to DPS,recording_median_in_sample,50,235.47145778,33.385,in-sample descriptive only

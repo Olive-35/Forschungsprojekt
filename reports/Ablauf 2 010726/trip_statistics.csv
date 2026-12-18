@@ -1,0 +1,5 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 2 010726,transporttrip:Ablauf%202%20010726:1mO4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,11.56927
+Ablauf 2 010726,transporttrip:Ablauf%202%20010726:1mO4%3A3,Empty transport departed from HBW to DPS,empty,1,False,HBW,DPS,2,13.341922
+Ablauf 2 010726,transporttrip:Ablauf%202%20010726:1mO4%3A4,Transport departed from DPS to HBW,loaded,2,True,DPS,HBW,2,10.997232
+Ablauf 2 010726,transporttrip:Ablauf%202%20010726:1mO4%3A6,Transport departed from HBW to Drill,loaded,1,False,HBW,Drill,3,18.64338

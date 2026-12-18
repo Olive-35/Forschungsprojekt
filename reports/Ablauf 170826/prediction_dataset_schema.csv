@@ -1,0 +1,18 @@
+﻿column,definition
+recording,Source recording identifier; split grouping key.
+workpiece_id,OCEL Workpiece object linked to the prediction event.
+workpiece_type,Observed Workpiece type from timestamped object attributes.
+prediction_event_id,Unique OCEL event at which the prediction is made.
+prediction_event,OCEL activity observed at prediction time.
+prediction_event_time,OCEL event time; used to calculate the target duration.
+prediction_known_at,Source capture timestamp; determines whether a feature was available.
+prediction_cutoff_rule,"For real-time-safe features, retain only observations captured by prediction_known_at; event-time fallback is explicitly marked."
+target_event_id,"Next workpiece-linked START event, excluding FTS transport departures."
+target_step,Activity of the next work-step start.
+target_transition,"Current activity to target work-step activity, for transition-specific baselines."
+target_start_time,OCEL event time of the next eligible work-step start.
+target_seconds,target_start_time minus prediction_event_time; missing if no future start is observed.
+target_missing,True when no eligible future work-step start exists in the recording.
+quality_flag,Workpiece-trace quality metadata; clean/degraded.
+object_changes_available_at_cutoff,Number of timestamped Workpiece attribute changes at/before the prediction cutoff.
+future_object_changes_excluded,Number of Workpiece attribute changes after the cutoff; explicitly unavailable as features.

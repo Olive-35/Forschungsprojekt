@@ -1,0 +1,66 @@
+﻿recording,event_type,count
+Ablauf 100926,FTS action state changed,206
+Ablauf 100926,Production step state changed,137
+Ablauf 100926,Resource availability changed,119
+Ablauf 100926,FTS control state changed,113
+Ablauf 100926,Control queue snapshot,56
+Ablauf 100926,Module action state changed,55
+Ablauf 100926,Inventory snapshot observed,26
+Ablauf 100926,Module control state changed,24
+Ablauf 100926,Order control state changed,10
+Ablauf 100926,Storage slot state observed,9
+Ablauf 100926,Order requested,9
+Ablauf 100926,Storage slot state changed,9
+Ablauf 100926,Resource availability observed,7
+Ablauf 100926,Resource connection state observed,6
+Ablauf 100926,Module control state observed,5
+Ablauf 100926,Order created: Read or write the workpiece NFC data,4
+Ablauf 100926,Order created: Introduce a raw workpiece into the factory at the DPS,3
+Ablauf 100926,Raw workpiece delivered to the FTS at the DPS,3
+Ablauf 100926,Order created: Read the workpiece color,3
+Ablauf 100926,Order created: Store the workpiece in the HBW,3
+Ablauf 100926,Workpiece stored in the HBW,3
+Ablauf 100926,Order created: Retrieve the workpiece from the HBW,3
+Ablauf 100926,Workpiece retrieved from the HBW,3
+Ablauf 100926,Order created: Receive the workpiece at the milling station,3
+Ablauf 100926,Milling started,3
+Ablauf 100926,Order created: Mill the workpiece,3
+Ablauf 100926,Milling completed,3
+Ablauf 100926,Order created: Return the workpiece from the milling station to the FTS,3
+Ablauf 100926,Workpiece picked up by the FTS after milling,3
+Ablauf 100926,Transport departed from DPS to HBW,2
+Ablauf 100926,Transport arrived at HBW from DPS,2
+Ablauf 100926,Order created: Receive the workpiece at the drilling station,2
+Ablauf 100926,Drilling started,2
+Ablauf 100926,Order created: Drill the workpiece,2
+Ablauf 100926,Drilling completed,2
+Ablauf 100926,Order created: Return the workpiece from the drilling station to the FTS,2
+Ablauf 100926,Workpiece picked up by the FTS after drilling,2
+Ablauf 100926,Transport departed from HBW to Mill,2
+Ablauf 100926,Transport arrived at Mill from HBW,2
+Ablauf 100926,Transport departed from Mill to HBW,2
+Ablauf 100926,Transport arrived at HBW from Mill,2
+Ablauf 100926,Order created: Inspect the workpiece quality,2
+Ablauf 100926,FTS control state observed,1
+Ablauf 100926,Transport departed from HBW to DPS,1
+Ablauf 100926,Transport arrived at DPS from HBW,1
+Ablauf 100926,Transport departed from DPS to Drill,1
+Ablauf 100926,Transport arrived at Drill from DPS,1
+Ablauf 100926,Transport departed from Drill to HBW,1
+Ablauf 100926,Transport arrived at HBW from Drill,1
+Ablauf 100926,Empty transport departed from HBW to Drill,1
+Ablauf 100926,Empty transport arrived at Drill from HBW,1
+Ablauf 100926,Transport departed from Drill to DPS,1
+Ablauf 100926,Transport arrived at DPS from Drill,1
+Ablauf 100926,Transport departed from HBW to Drill,1
+Ablauf 100926,Transport arrived at Drill from HBW,1
+Ablauf 100926,Empty transport departed from Drill to Mill,1
+Ablauf 100926,Empty transport arrived at Mill from Drill,1
+Ablauf 100926,Transport departed from Mill to Drill,1
+Ablauf 100926,Transport arrived at Drill from Mill,1
+Ablauf 100926,Transport departed from Drill to AIQS,1
+Ablauf 100926,Transport arrived at AIQS from Drill,1
+Ablauf 100926,Order created: Receive the workpiece at the quality inspection station,1
+Ablauf 100926,Quality inspection started,1
+Ablauf 100926,Transport departed from AIQS to Mill,1
+Ablauf 100926,Transport arrived at Mill from AIQS,1

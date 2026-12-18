@@ -1,0 +1,4 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf 30926,workpiece:Ablauf%2030926:048eb37adb7281,26,24,True,True,False,False,0,0,True,clean
+Ablauf 30926,workpiece:Ablauf%2030926:045227aad87280,25,23,True,True,False,False,0,0,True,clean
+Ablauf 30926,workpiece:Ablauf%2030926:049627aad87280,19,18,True,True,False,False,0,0,True,clean

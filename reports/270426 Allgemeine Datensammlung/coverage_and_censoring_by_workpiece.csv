@@ -1,0 +1,8 @@
+﻿workpiece_id,first_process_time,last_process_time,first_event_at_window_boundary,last_event_at_window_boundary,left_censored,right_censored,starts_without_end,ends_without_start,trace_status
+workpiece:270426%20Allgemeine%20Datensammlung:048a26aad87280,2026-04-27 09:09:42.186334+00:00,2026-04-27 09:19:21.576000+00:00,False,False,False,True,1,0,right_censored
+workpiece:270426%20Allgemeine%20Datensammlung:04a08eca341290,2026-04-27 09:11:37.109239+00:00,2026-04-27 09:27:13.252034+00:00,False,False,False,False,0,0,interior
+workpiece:270426%20Allgemeine%20Datensammlung:04c726aad87280,2026-04-27 09:13:16.053329+00:00,2026-04-27 09:24:21.239000+00:00,False,False,False,False,0,0,interior
+workpiece:270426%20Allgemeine%20Datensammlung:0450b67adb7281,2026-04-27 09:15:57.166706+00:00,2026-04-27 09:23:51.700000+00:00,False,False,False,False,0,0,interior
+workpiece:270426%20Allgemeine%20Datensammlung:048926aad87280,2026-04-27 09:19:42.530946+00:00,2026-04-27 09:27:13.252034+00:00,False,False,False,False,0,0,interior
+workpiece:270426%20Allgemeine%20Datensammlung:045b27aad87280,2026-04-27 09:22:16.563820+00:00,2026-04-27 09:27:13.252034+00:00,False,False,False,False,0,0,interior
+workpiece:270426%20Allgemeine%20Datensammlung:047f26aad87280,2026-04-27 09:25:09.403088+00:00,2026-04-27 09:27:12.922000+00:00,False,False,False,False,0,0,interior

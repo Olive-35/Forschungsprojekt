@@ -1,0 +1,111 @@
+﻿ocel:oid,ocel:type,events_per_object,recommendation
+recording:270426%20Allgemeine%20Datensammlung:270426%20Allgemeine%20Datensammlung,Recording,1757,drop from predictive graph; metadata hub
+resource:FTS:ylK4,Resource,881,"namespace by recording or use as event context, not a global message-passing hub"
+workpiece:270426%20Allgemeine%20Datensammlung:04a08eca341290,Workpiece,656,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:048926aad87280,Workpiece,355,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:048a26aad87280,Workpiece,341,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:04c726aad87280,Workpiece,331,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:0450b67adb7281,Workpiece,293,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:81e3fb71-48da-41d4-bc19-712f11bd0b65,Order,269,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:045b27aad87280,Workpiece,265,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:8367bc22-cc62-4fe4-8717-0c70875524a2,Order,243,keep if causally available at prediction time
+resource:Module:SVR4H92774,Resource,192,"namespace by recording or use as event context, not a global message-passing hub"
+resource:Module:SVR4H73901,Resource,191,"namespace by recording or use as event context, not a global message-passing hub"
+order:270426%20Allgemeine%20Datensammlung:27dadd4a-f718-4d2a-aa50-7d457647aa2b,Order,189,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:e62ea9b6-1902-4adb-943d-e9c7f6f999c9,Order,110,keep if causally available at prediction time
+controlqueue:270426%20Allgemeine%20Datensammlung:270426%20Allgemeine%20Datensammlung,ControlQueue,98,restrict to time-windowed queue features
+resource:Module:SVR4H88474,Resource,84,"namespace by recording or use as event context, not a global message-passing hub"
+order:270426%20Allgemeine%20Datensammlung:2255224d-fe5a-4f9a-8c66-10ff8bc8ebd9,Order,82,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:1a079226-94cc-4ede-a8fb-d0e39e06ce56,Order,81,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:27096288-d68a-4d28-b0ed-6c58d4802d22,Order,78,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:f9ff2e5e-c9e8-44d7-b52c-9a13d198c9bf,Order,77,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:84f45539-6adf-4636-bfeb-135e07f76ee4,Order,75,keep if causally available at prediction time
+location:SVR4H73901%3AA1,Location,70,namespace by recording or use only as local endpoint context
+order:270426%20Allgemeine%20Datensammlung:b7c23b89-f6b2-4512-89cf-ff84903efbad,Order,69,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:047f26aad87280,Workpiece,68,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:c6a5b116-936e-4fe6-9272-4c3d6ebad598,Order,65,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:0,Order,64,keep if causally available at prediction time
+resource:Module:SVR3QL1089,Resource,62,"namespace by recording or use as event context, not a global message-passing hub"
+location:SVR4H73901%3AB1,Location,62,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC3,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB2,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC2,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AB3,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA3,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AC1,Location,56,namespace by recording or use only as local endpoint context
+location:SVR4H73901%3AA2,Location,56,namespace by recording or use only as local endpoint context
+inventory:270426%20Allgemeine%20Datensammlung:270426%20Allgemeine%20Datensammlung,Inventory,55,restrict to time-windowed inventory features
+order:270426%20Allgemeine%20Datensammlung:bcfec858-66de-4869-bcd2-12a8e7d3aabb,Order,54,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:65a3089f-f0b4-460c-b8e3-9a13f6790e0a,Order,49,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:532%3A1,OrderRequest,44,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:1265%3A1,OrderRequest,42,keep if causally available at prediction time
+location:HBW,Location,39,namespace by recording or use only as local endpoint context
+orderrequest:270426%20Allgemeine%20Datensammlung:2101%3A1,OrderRequest,37,keep if causally available at prediction time
+location:DPS,Location,28,namespace by recording or use only as local endpoint context
+orderrequest:270426%20Allgemeine%20Datensammlung:2925%3A1,OrderRequest,27,keep if causally available at prediction time
+location:Mill,Location,24,namespace by recording or use only as local endpoint context
+orderrequest:270426%20Allgemeine%20Datensammlung:4102%3A1,OrderRequest,22,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:44752f66-d9d7-46ce-bdca-9dc13e1fc509,Order,22,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:74b42c87-7bbe-4977-8819-7793f0f6ba77,Order,22,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:4645%3A1,OrderRequest,21,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:71f71753-cd8c-445b-a8e2-6d04bb357625,Order,21,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:0f149b01-4c6d-4c01-a019-2a79832ea411,Order,21,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:fc5c1b49-45fd-4896-9718-32bf7598d30b,Order,20,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:e37bf32c-69ba-486e-9cbb-f3b9972d29f9,Order,20,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:0bb7f1b1-9af0-4bb8-8d11-26758f45b25a,Order,20,keep if causally available at prediction time
+location:Drill,Location,20,namespace by recording or use only as local endpoint context
+order:270426%20Allgemeine%20Datensammlung:752d2879-7c09-4b8c-987a-3ab44c143887,Order,19,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:5588%3A1,OrderRequest,18,keep if causally available at prediction time
+resource:Module:SVR4H77011,Resource,16,"namespace by recording or use as event context, not a global message-passing hub"
+orderrequest:270426%20Allgemeine%20Datensammlung:2782%3A1,OrderRequest,15,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:1688%3A1,OrderRequest,14,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:576%3A1,OrderRequest,14,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:1150%3A1,OrderRequest,14,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:205%3A1,OrderRequest,13,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:4629%3A1,OrderRequest,13,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:3716%3A1,OrderRequest,13,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:16090e31-74cb-4637-b732-b12642adc74f,Order,9,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:c03f2dcf-cf67-4ed9-a304-fb5e4633e2c7,Order,8,keep if causally available at prediction time
+orderrequest:270426%20Allgemeine%20Datensammlung:5505%3A1,OrderRequest,6,keep if causally available at prediction time
+workpiece:270426%20Allgemeine%20Datensammlung:048eb37adb7281,Workpiece,6,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:b7678050-d739-4404-9dfc-cf8234d3eed1,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:59aaad44-b0e9-4066-9704-5d66558e1442,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:f2ef7c80-d3ab-400e-ba00-6b7241dcdadb,Order,5,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A1,TransportTrip,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:393cbc2f-8950-4d10-ac81-13dbf7503e12,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:4d31352b-ab6e-45b3-bb2b-21181c2c50a9,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:1ff51d5e-94b4-4f21-829e-8e8dd98d87e8,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:112929f8-9d48-4c42-a300-33f7e655eebe,Order,5,keep if causally available at prediction time
+order:270426%20Allgemeine%20Datensammlung:8b062f6b-55fd-4f28-909e-0ab2d63d51ab,Order,5,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A22,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A19,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A8,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A7,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A4,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A2,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A6,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A5,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A11,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A10,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A9,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A12,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A14,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A13,TransportTrip,4,keep if causally available at prediction time
+location:AIQS,Location,4,namespace by recording or use only as local endpoint context
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A15,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A31,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A30,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A20,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A21,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A18,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A16,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A26,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A27,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A25,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A24,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A29,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A23,TransportTrip,4,keep if causally available at prediction time
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A32,TransportTrip,4,keep if causally available at prediction time
+location:UNKNOWN,Location,2,namespace by recording or use only as local endpoint context
+transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A34,TransportTrip,2,keep if causally available at prediction time
+resource:Module:CHRG0,Resource,1,"namespace by recording or use as event context, not a global message-passing hub"

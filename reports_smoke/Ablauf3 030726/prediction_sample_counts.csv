@@ -1,0 +1,4 @@
+﻿target_step,workpiece_type,quality_flag,samples,missing_targets
+Transport departed from DPS to Unknown,RED,degraded,2,0
+Transport departed from DPS to Unknown,WHITE,degraded,2,0
+,,degraded,2,2

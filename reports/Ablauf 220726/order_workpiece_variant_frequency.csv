@@ -1,0 +1,16 @@
+﻿workpiece_type,variant,frequency
+BLUE,Transport departed from AIQS to HBW -> Transport arrived at HBW from AIQS,1
+BLUE,Transport departed from DPS to Drill -> Transport arrived at Drill from DPS,1
+BLUE,Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Retrieve the workpiece from the HBW -> Workpiece retrieved from the HBW -> Transport departed from DPS to Drill -> Transport arrived at Drill from DPS -> Order created: Receive the workpiece at the drilling station,1
+BLUE,Transport departed from DPS to Mill -> Transport arrived at Mill from DPS -> Transport departed from HBW to AIQS -> Transport arrived at AIQS from HBW,1
+BLUE,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW,1
+BLUE,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW -> Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS,1
+BLUE,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW -> Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from Mill to HBW -> Transport arrived at HBW from Mill -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,1
+RED,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,1
+RED,Order created: Retrieve the workpiece from the HBW -> Workpiece retrieved from the HBW -> Transport departed from DPS to Mill -> Transport arrived at Mill from DPS -> Order created: Receive the workpiece at the milling station -> Milling started -> Order created: Mill the workpiece -> Milling completed -> Empty transport departed from HBW to Mill -> Empty transport arrived at Mill from HBW -> Order created: Return the workpiece from the milling station to the FTS -> Workpiece picked up by the FTS after milling -> Transport departed from HBW to AIQS -> Transport arrived at AIQS from HBW -> Order created: Receive the workpiece at the quality inspection station -> Quality inspection started -> Order created: Inspect the workpiece quality -> Order created: Inspect the workpiece quality -> Quality inspection completed -> Quality inspection completed,1
+RED,Transport departed from DPS to HBW -> Transport arrived at HBW from DPS,1
+RED,Transport departed from HBW to DPS -> Transport arrived at DPS from HBW,1
+RED,Transport departed from Mill to DPS -> Transport arrived at DPS from Mill,1
+WHITE,Transport departed from DPS to HBW -> Transport arrived at HBW from DPS,1
+WHITE,Transport departed from HBW to AIQS -> Transport arrived at AIQS from HBW,1
+WHITE,Transport departed from Mill to DPS -> Transport arrived at DPS from Mill -> Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from AIQS to HBW -> Transport arrived at HBW from AIQS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,1

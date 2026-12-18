@@ -1,0 +1,3 @@
+﻿step,load_level,n,median_seconds,p25_seconds,p75_seconds
+Milling,"(1.999, 3.0]",2,9.0515,9.00175,9.10125
+Quality inspection,"(1.999, 3.0]",2,7.248233000000001,7.119597000000001,7.376869

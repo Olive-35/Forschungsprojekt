@@ -1,0 +1,6 @@
+﻿from_activity,Order created: Store the workpiece in the HBW,Raw workpiece delivered to the FTS at the DPS,Transport arrived at HBW from DPS,Transport departed from DPS to HBW,Workpiece stored in the HBW
+Order created: Introduce a raw workpiece into the factory at the DPS,0,1,0,0,0
+Order created: Store the workpiece in the HBW,0,0,0,0,1
+Raw workpiece delivered to the FTS at the DPS,0,0,0,1,0
+Transport arrived at HBW from DPS,1,0,0,0,0
+Transport departed from DPS to HBW,0,0,1,0,0

@@ -1,0 +1,10 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:04fe8eca341290,44,40,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:045b27aad87280,44,36,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:04a08eca341290,42,36,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:048a26aad87280,45,38,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:048eb37adb7281,44,36,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:04a226aad87280,50,44,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:04a326aad87280,59,52,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:048926aad87280,50,46,True,True,False,False,0,0,True,clean
+Ablauf2 08072026,workpiece:Ablauf2%2008072026:049627aad87280,35,30,True,True,False,False,0,0,True,clean

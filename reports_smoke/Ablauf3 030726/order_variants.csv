@@ -1,0 +1,7 @@
+﻿recording,object_type,order_id,variant,variant_length
+Ablauf3 030726,Order,order:Ablauf3%20030726:0,Order created: Read or write the workpiece NFC data -> Order created: Read or write the workpiece NFC data -> Order created: Read or write the workpiece NFC data,3
+Ablauf3 030726,Order,order:Ablauf3%20030726:0df06875-ba56-4915-86c8-b0076e05125d,Order created: Read the workpiece color,1
+Ablauf3 030726,Order,order:Ablauf3%20030726:2bf6d5d8-13af-42b8-9ab5-541041e7f927,Order created: Read the workpiece color,1
+Ablauf3 030726,Order,order:Ablauf3%20030726:2f387df1-5707-448c-bbaf-74cc6bb11b54,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS,2
+Ablauf3 030726,Order,order:Ablauf3%20030726:832916ce-5a07-4a91-a8ce-353a90427e04,Transport departed from DPS to Unknown,1
+Ablauf3 030726,Order,order:Ablauf3%20030726:dbc0ccd2-680c-4e3c-8930-69b091d06b62,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS,2

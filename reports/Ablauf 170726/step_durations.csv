@@ -1,0 +1,2 @@
+﻿recording,workpiece_id,order_id,resource,step,start_event_id,end_event_id,start_time,end_time,duration_seconds
+Ablauf 170726,workpiece:Ablauf%20170726:04a226aad87280,025cff4c-925d-425c-b28c-e2eec7e9587e,SVR3QL1089,Drilling,event:Ablauf%20170726:00000263,event:Ablauf%20170726:00000300,2026-07-17 08:24:59.579+00:00,2026-07-17 08:25:09.729+00:00,10.15

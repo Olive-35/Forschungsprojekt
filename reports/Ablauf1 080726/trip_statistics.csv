@@ -1,0 +1,22 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.848197
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,10.322828
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A5,Transport departed from DPS to Mill,loaded,2,True,DPS,Mill,2,13.038293
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A6,Transport departed from Mill to HBW,loaded,1,False,Mill,HBW,1,9.13305
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A7,Empty transport departed from HBW to Mill,empty,1,False,HBW,Mill,1,9.080072
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A8,Transport departed from Mill to DPS,loaded,2,True,Mill,DPS,2,14.615327
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A9,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.287236
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A10,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,13.892835
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A11,Transport departed from AIQS to HBW,loaded,2,True,AIQS,HBW,2,12.306465
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A12,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,10.135089
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A13,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,15.169526
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A14,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,16.252306
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A16,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,18.155387
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A17,Transport departed from Drill to HBW,loaded,3,True,Drill,HBW,3,15.395633
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A18,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,11.817175
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A19,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,17.943279
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A20,Transport departed from Drill to Mill,loaded,2,True,Drill,Mill,3,17.05655
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A22,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,15.835776
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A23,Transport departed from Drill to AIQS,loaded,2,True,Drill,AIQS,2,14.722715
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A24,Transport departed from AIQS to Mill,loaded,2,True,AIQS,Mill,2,14.059015
+Ablauf1 080726,transporttrip:Ablauf1%20080726:1mO4%3A25,Transport departed from Mill to AIQS,loaded,2,True,Mill,AIQS,2,12.57677

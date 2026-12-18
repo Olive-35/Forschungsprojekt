@@ -1,0 +1,20 @@
+﻿metric,value
+events,2997
+objects,150
+event_types,84
+object_types,9
+events_without_object_links,0
+duplicate_event_id_rows,0
+invalid_event_timestamps,0
+order_requests,24
+orders,39
+unmatched_requests,8
+workpieces,9
+workpieces_with_complete_step_chain,8
+workpieces_with_degraded_trace,1
+source_records,11251
+source_records_without_exported_source_line,9290
+converter_dropped_events_by_reason,not instrumented by converter
+recording_quality_flag,degraded
+unmatched_orders,23.0
+unmatched_request_fraction,0.3333333333333333

@@ -1,0 +1,5 @@
+﻿metric,value
+source_jsonl_rows,1154
+distinct_source_lines_represented_in_ocel,197
+source_records_without_exported_event,957
+converter_dropped_event_counts_by_reason,not available; converter does not persist reason counters

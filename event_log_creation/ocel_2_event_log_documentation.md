@@ -6,8 +6,10 @@
 recording into an OCEL 2.0 JSON log. It retains the filtered log's process
 activities and FTS trip reconstruction, but goes beyond that event population:
 it adds evidence-backed control observations from CCU orders and production
-plans, module action states, FTS state updates, resource availability and
-connection snapshots, and warehouse inventory snapshots. The original
+plans, module action states, FTS state updates, and meaningful resource
+availability and connection transitions. Repeated queue, inventory and battery
+observations are retained only as object state information or excluded as
+events. The original
 filtered XES remains unchanged as a separate process-oriented representation.
 
 The resulting log is object-centric: an event can relate to a workpiece, order,
@@ -46,12 +48,12 @@ before writing.
 The export uses the four top-level collections in the OCEL 2.0 JSON exchange
 format:
 
-| Collection | Contents |
-|---|---|
-| `eventTypes` | Activity names and the typed attributes observed for each activity. |
-| `events` | Stable event ID, activity type, UTC timestamp, attributes, and qualified object relationships. |
-| `objectTypes` | Object type names and their typed attributes. |
-| `objects` | Stable object ID, object type, timestamped attribute observations, and qualified object-to-object relationships. |
+| Collection      | Contents                                                                                                         |
+| --------------- | ---------------------------------------------------------------------------------------------------------------- |
+| `eventTypes`  | Activity names and the typed attributes observed for each activity.                                              |
+| `events`      | Stable event ID, activity type, UTC timestamp, attributes, and qualified object relationships.                   |
+| `objectTypes` | Object type names and their typed attributes.                                                                    |
+| `objects`     | Stable object ID, object type, timestamped attribute observations, and qualified object-to-object relationships. |
 
 Event attributes have a `name` and a JSON scalar `value`. Attribute type
 declarations use OCEL-supported types `string`, `time`, `integer`, `float`,
@@ -79,42 +81,44 @@ shared because station and slot labels refer to the same factory locations.
 Choose a unique `--recording-id` for every independent capture before merging
 logs.
 
-| OCEL object type | Source identity | Attributes |
-|---|---|---|
-| `Workpiece` | `workpiece_id` | Type plus timestamped inventory location/state and observed transport destination, when observed. |
-| `Order` | CCU `orderId` | Type, control state, production-step counts, and start/stop times as snapshots change. |
-| `OrderRequest` | Recording ID plus source line and item index | Requested order/workpiece type and request time; linked to an order only when the request/order match is unique. |
-| `Resource` | Resource kind and serial number | `resource_type`, station subtype, connection/availability/assignment, module state, FTS motion/handling, battery and error observations when present. |
-| `TransportTrip` | Recording-local filtered `FTS_Trip_ID` | Trip ID, origin, destination, route, workpiece set, and operating FTS. |
-| `Location` | Station label or warehouse serial plus storage slot | Label and timestamped occupancy/workpiece state for warehouse slots. |
-| `Recording` | `recording_id` | Source filename, record count, and capture observation-window start/end. This is coverage metadata, not resource availability. |
-| `ControlQueue` | `recording_id` | Timestamped active-order and production-step counts from each `ccu/order/active` snapshot. |
+| OCEL object type  | Source identity                                     | Attributes                                                                                                                                              |
+| ----------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Workpiece`     | `workpiece_id`                                    | Type plus timestamped inventory location/state and observed transport destination, when observed.                                                       |
+| `Order`         | CCU `orderId`                                     | Type, control state, production-step counts, and start/stop times as snapshots change.                                                                  |
+| `OrderRequest`  | Recording ID plus source line and item index        | Requested order/workpiece type and request time; linked to an order only when the request/order match is unique.                                        |
+| `Resource`      | Resource kind and serial number                     | `resource_type`, station subtype, connection/availability/assignment, module state, FTS motion/handling, battery and error observations when present. |
+| `TransportTrip` | Recording-local filtered `FTS_Trip_ID`            | Trip ID, origin, destination, route, workpiece set, and operating FTS.                                                                                  |
+| `Location`      | Station label or warehouse serial plus storage slot | Label and timestamped occupancy/workpiece state for warehouse slots.                                                                                    |
+| `Recording`     | `recording_id`                                    | Source filename, record count, and capture observation-window start/end. This is coverage metadata, not resource availability.                          |
+| `ControlQueue`  | `recording_id`                                    | Timestamped active-order and production-step counts from each `ccu/order/active` snapshot.                                                            |
+| `Inventory` | `recording_id` | Recording-scoped inventory aggregate linked to every stock snapshot, including snapshots reporting zero slots. |
 
 ### Event-to-object links
 
-| Qualifier | Target | Meaning |
-|---|---|---|
-| `workpiece` | `Workpiece` | This event is explicitly associated with the identified workpiece. |
-| `order` | `Order` | The source event carries this order identifier. |
-| `performer` | `Resource` | This module or FTS is the resource recorded for the event. |
-| `transport_trip` | `TransportTrip` | This event is part of the filtered log's reconstructed physical trip. |
-| `origin`, `destination` | `Location` | The event records a known transport endpoint. |
-| `request` | `OrderRequest` | The event was derived from this CCU order request. |
-| `queue` | `ControlQueue` | The event is a system-level active-order snapshot. |
-| `storage_slot` | `Location` | The inventory event refers to this warehouse slot. |
-| `warehouse` | `Resource` | The storage event is a snapshot for this warehouse resource. |
-| `recorded_in` | `Recording` | The event belongs to this input capture. |
+| Qualifier                   | Target            | Meaning                                                               |
+| --------------------------- | ----------------- | --------------------------------------------------------------------- |
+| `workpiece`               | `Workpiece`     | This event is explicitly associated with the identified workpiece.    |
+| `order`                   | `Order`         | The source event carries this order identifier.                       |
+| `performer`               | `Resource`      | This module or FTS is the resource recorded for the event.            |
+| `transport_trip`          | `TransportTrip` | This event is part of the filtered log's reconstructed physical trip. |
+| `origin`, `destination` | `Location`      | The event records a known transport endpoint.                         |
+| `request`                 | `OrderRequest`  | The event was derived from this CCU order request.                    |
+| `queue`                   | `ControlQueue`  | The event is a system-level active-order snapshot.                    |
+| `inventory` | `Inventory` | The event is a system-level warehouse stock snapshot. |
+| `storage_slot`            | `Location`      | The inventory event refers to this warehouse slot.                    |
+| `warehouse`               | `Resource`      | The storage event is a snapshot for this warehouse resource.          |
+| `recorded_in`             | `Recording`     | The event belongs to this input capture.                              |
 
 ### Object-to-object links
 
-| Source to target | Qualifier | Interpretation |
-|---|---|---|
-| `Order` to `Workpiece` | `concerns_workpiece` | The CCU record associates this order with this workpiece. One order can link to multiple workpieces when the source explicitly contains them. |
-| `OrderRequest` to `Order` | `resulted_in` | A request/order relation was matched by a unique workpiece or exact request timestamp plus order/workpiece type. |
-| `OrderRequest` to `Workpiece` | `requests_workpiece` | The request explicitly contains the workpiece ID. |
-| `TransportTrip` to `Workpiece` | `transports` | The filtered trip reconstruction identifies the workpiece as cargo. |
-| `TransportTrip` to `Resource` | `operated_by` | The recorded resource performed the reconstructed trip. |
-| `TransportTrip` to `Location` | `origin`, `destination` | The filtered reconstruction identifies an endpoint for the trip. |
+| Source to target                   | Qualifier                   | Interpretation                                                                                                                                |
+| ---------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Order` to `Workpiece`         | `concerns_workpiece`      | The CCU record associates this order with this workpiece. One order can link to multiple workpieces when the source explicitly contains them. |
+| `OrderRequest` to `Order`      | `resulted_in`             | A request/order relation was matched by a unique workpiece or exact request timestamp plus order/workpiece type.                              |
+| `OrderRequest` to `Workpiece`  | `requests_workpiece`      | The request explicitly contains the workpiece ID.                                                                                             |
+| `TransportTrip` to `Workpiece` | `transports`              | The filtered trip reconstruction identifies the workpiece as cargo.                                                                           |
+| `TransportTrip` to `Resource`  | `operated_by`             | The recorded resource performed the reconstructed trip.                                                                                       |
+| `TransportTrip` to `Location`  | `origin`, `destination` | The filtered reconstruction identifies an endpoint for the trip.                                                                              |
 
 An object-to-object link means that the source data supports the association;
 it is not an assertion that the objects share an independently verified
@@ -151,28 +155,40 @@ own relationship to the shared `TransportTrip` object.
 
 ### 5.2 Control and state events
 
-| Event type | Source and emission rule | Predictive/process-monitoring signal |
-|---|---|---|
-| `Order requested` | `ccu/order/request`; one event per request object. | Intake workload and request-to-acceptance delay. |
-| `Order control state changed` | `ccu/order/response`, `active`, and `completed`; emitted when the observed state for an order changes. | Order queue age, throughput, cancellation/failure outcomes, and control latency. |
-| `Production step state changed` | `productionSteps[]` in order snapshots; emitted on first observation or a state change. | Enqueued work, step waiting time, resource contention, and step progression. Carries command/type, prior/current state, dependency, and reported start/stop times. |
-| `Control queue snapshot` | Each `ccu/order/active` message, including empty snapshots. | Counts of active orders and enqueued, running, finished, and failed steps at that observation time. Links to the active orders and a recording-scoped `ControlQueue` object. |
-| `Resource availability observed/changed` | `ccu/pairing/state`; emitted on first observation or change in connection, availability, assignment, charging, or reported battery percentage. | Readiness, assignment saturation, resource contention, and low-battery risk. |
-| `Resource connection state observed/changed` | Module/FTS `/connection` messages; emitted on first observation or connection-state change. | Connectivity loss/recovery; source coverage is limited to messages actually captured. |
-| `Module control state observed/changed` | Changes in module `paused`, `operatingMode`, or reported errors. | Machine pauses and errors that may precede operation delays. |
-| `Module action state changed` | Changes in module action state, including running, waiting, failure, cancellation, and terminal states not already represented by a filtered process event. | Action start/wait/failure evidence and order-to-execution latency. |
-| `FTS control state observed/changed` | Changes in FTS driving, handling, pause, charging, load, location, error, or battery-percentage state. | Transport contention, travel/load handling transitions, route context, and battery/readiness risk. |
-| `FTS action state changed` | First observation or change of action state in FTS `actionState(s)`. | Navigation/handling action progress, including waiting and initialization states. |
-| `Inventory snapshot observed` | Each `ccu/state/stock` snapshot, with occupied/total slots and occupancy ratio. | Warehouse congestion/occupancy trend and potentially blocked inbound flow. |
-| `Storage slot state observed/changed` | First snapshot or change to a slot's workpiece, type, or inventory state. | Slot occupancy turnover and the time-varying association between workpieces and storage locations. |
+| Event type                                     | Source and emission rule                                                                                                                                    | Predictive/process-monitoring signal                                                                                                                                           |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `Order requested`                            | `ccu/order/request`; one event per request object.                                                                                                        | Intake workload and request-to-acceptance delay.                                                                                                                               |
+| `Order control state changed`                | `ccu/order/response`, `active`, and `completed`; emitted when the observed state for an order changes.                                                | Order queue age, throughput, cancellation/failure outcomes, and control latency.                                                                                               |
+| `Production step state changed`              | `productionSteps[]` in order snapshots; emitted on first observation or a state change.                                                                   | Enqueued work, step waiting time, resource contention, and step progression. Carries command/type, prior/current state, dependency, and reported start/stop times.             |
+| `Resource state changed`                    | `ccu/pairing/state`, Module/FTS `/connection`, and module control payload changes. Carries `state_category` plus previous/current values.                     | Readiness, connectivity, assignment, pauses and errors that can explain resource contention or delay.                                                                          |
+| `Resource action changed`                    | Changes in module or FTS action state. Carries `action_category`, controller action, previous/current state and the action ID.                             | Machine and transport action start, waiting, failure, cancellation and completion evidence.                                                                                       |
+| `FTS state changed`                          | Changes in FTS driving, handling, pause, charging, load, location or error state. Carries `state_category = fts_control` and changed fields.                | Travel, load handling, charging and error transitions that explain transport delays.                                                                                              |
+| `Storage slot state changed`                 | Change to a slot's workpiece, type or inventory state. Initial observations are object history rather than events.                                        | Slot occupancy turnover and the time-varying association between workpieces and storage locations.                                                                             |
 
 These control events are observations of the controller's published state,
 not independent proof of a physical action. Periodic queue/inventory snapshots
-are intentionally represented as observation events; transition events are
-deduplicated so repeated identical snapshots do not create an artificial
-process step. The output retains raw controller states in attributes and
+are excluded as standalone events by the default policy; their values remain
+available only where a corresponding timestamped object or slot representation
+is implemented. Transition events are deduplicated so repeated identical
+states do not create an artificial process step. The output retains raw
+controller states in attributes and
 normalizes the observed `WAITIING` spelling to `WAITING` for state comparison.
 Original MQTT payloads remain in `details` or relevant state attributes.
+
+### Information not represented as events
+
+| Information | Default representation | Reason |
+|---|---|---|
+| Repeated identical resource states | Not exported | No new state transition |
+| Initial resource/slot state | Timestamped object attribute; no event | Establishes state history without an artificial transition |
+| Battery percentage | Timestamped resource attribute when reported | Technical telemetry, not a process transition |
+| Control queue snapshots | Excluded | Polling information rather than a process activity |
+| Inventory snapshots | Excluded | Warehouse state is retained through storage-slot changes |
+| Camera, environmental sensor, configuration and factsheet data | Excluded | Not used for the current event model |
+
+The default policy is centralized in `EVENT_POLICY`. It can be overridden
+for experiments with `--include-queue-snapshots`,
+`--include-inventory-snapshots`, or `--emit-initial-state-events`.
 
 The state-transition history initializes from the first observed value. It
 does not imply that this first value is the true beginning of the physical

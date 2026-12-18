@@ -1,0 +1,10 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+Ablauf2 030926,workpiece:Ablauf2%20030926:04e826aad87280,68,50,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:049627aad87280,32,28,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:045c26aad87280,42,36,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:04c726aad87280,56,42,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:0475b142835680,39,30,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:048127aad87280,50,36,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:04fe8eca341290,56,48,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:041b68ca341291,51,42,True,True,False,False,0,0,True,clean
+Ablauf2 030926,workpiece:Ablauf2%20030926:045227aad87280,44,36,True,True,False,False,0,0,True,clean

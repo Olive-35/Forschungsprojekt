@@ -1,0 +1,31 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A1,Empty transport departed from UNKNOWN to DPS,empty,0,False,UNKNOWN,DPS,0,46.09148
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.736623
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,11.053286
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A5,Transport departed from DPS to Mill,loaded,2,True,DPS,Mill,2,13.207632
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A6,Transport departed from Mill to HBW,loaded,1,False,Mill,HBW,1,10.489387
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A7,Empty transport departed from HBW to Mill,empty,1,False,HBW,Mill,1,10.735027
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A8,Transport departed from Mill to DPS,loaded,2,True,Mill,DPS,2,10.84004
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A9,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.19902
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A10,Transport departed from HBW to Drill,loaded,3,True,HBW,Drill,3,18.765621
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A11,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,14.952835
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A12,Transport departed from HBW to Mill,loaded,1,False,HBW,Mill,1,9.14636
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A13,Empty transport departed from Mill to DPS,empty,1,False,Mill,DPS,2,12.956198
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A14,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,14.02491
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A15,Transport departed from Drill to Mill,loaded,3,True,Drill,Mill,3,19.581981
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A16,Transport departed from Mill to HBW,loaded,3,True,Mill,HBW,1,9.945704
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A18,Transport departed from HBW to AIQS,loaded,3,True,HBW,AIQS,2,13.620942
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A19,Transport departed from AIQS to Drill,loaded,2,True,AIQS,Drill,2,11.741448
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A20,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,13.961521
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A21,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.85796
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A22,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,11.150391
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A23,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,8.78639
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A24,Transport departed from HBW to Drill,loaded,2,True,HBW,Drill,3,15.477572
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A25,Transport departed from Drill to DPS,loaded,3,True,Drill,DPS,2,14.23428
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A26,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,9.392597
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A27,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,8.55954
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A29,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,17.623446
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A30,Transport departed from Drill to HBW,loaded,2,True,Drill,HBW,3,15.605373
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A31,Transport departed from HBW to DPS,loaded,3,True,HBW,DPS,2,11.30917
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A32,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.87133
+270426 Allgemeine Datensammlung,transporttrip:270426%20Allgemeine%20Datensammlung:ylK4%3A34,Transport departed from HBW to Unknown,loaded,3,True,HBW,,29,

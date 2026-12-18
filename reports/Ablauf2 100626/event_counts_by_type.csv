@@ -1,0 +1,75 @@
+﻿recording,event_type,count
+Ablauf2 100626,FTS action state changed,500
+Ablauf2 100626,Production step state changed,357
+Ablauf2 100626,FTS control state changed,275
+Ablauf2 100626,Resource availability changed,275
+Ablauf2 100626,Control queue snapshot,179
+Ablauf2 100626,Module action state changed,139
+Ablauf2 100626,Inventory snapshot observed,67
+Ablauf2 100626,Module control state changed,63
+Ablauf2 100626,Order control state changed,36
+Ablauf2 100626,Storage slot state changed,25
+Ablauf2 100626,Order requested,17
+Ablauf2 100626,Storage slot state observed,9
+Ablauf2 100626,Order created: Read the workpiece color,9
+Ablauf2 100626,Order created: Read or write the workpiece NFC data,9
+Ablauf2 100626,Raw workpiece delivered to the FTS at the DPS,9
+Ablauf2 100626,Order created: Store the workpiece in the HBW,9
+Ablauf2 100626,Workpiece stored in the HBW,9
+Ablauf2 100626,Order created: Introduce a raw workpiece into the factory at the DPS,8
+Ablauf2 100626,Resource availability observed,8
+Ablauf2 100626,Order created: Inspect the workpiece quality,8
+Ablauf2 100626,Quality inspection completed,8
+Ablauf2 100626,Resource connection state observed,7
+Ablauf2 100626,Order created: Retrieve the workpiece from the HBW,7
+Ablauf2 100626,Workpiece retrieved from the HBW,7
+Ablauf2 100626,Transport departed from Mill to HBW,6
+Ablauf2 100626,Transport arrived at HBW from Mill,6
+Ablauf2 100626,Module control state observed,5
+Ablauf2 100626,Order created: Receive the workpiece at the quality inspection station,5
+Ablauf2 100626,Transport departed from HBW to DPS,4
+Ablauf2 100626,Transport arrived at DPS from HBW,4
+Ablauf2 100626,Transport departed from DPS to Drill,4
+Ablauf2 100626,Transport arrived at Drill from DPS,4
+Ablauf2 100626,Order created: Receive the workpiece at the drilling station,4
+Ablauf2 100626,Drilling started,4
+Ablauf2 100626,Order created: Drill the workpiece,4
+Ablauf2 100626,Drilling completed,4
+Ablauf2 100626,Order created: Return the workpiece from the drilling station to the FTS,4
+Ablauf2 100626,Workpiece picked up by the FTS after drilling,4
+Ablauf2 100626,Order created: Receive the workpiece at the milling station,4
+Ablauf2 100626,Milling started,4
+Ablauf2 100626,Order created: Mill the workpiece,4
+Ablauf2 100626,Milling completed,4
+Ablauf2 100626,Transport departed from Drill to Mill,4
+Ablauf2 100626,Transport arrived at Mill from Drill,4
+Ablauf2 100626,Order created: Return the workpiece from the milling station to the FTS,4
+Ablauf2 100626,Workpiece picked up by the FTS after milling,4
+Ablauf2 100626,Quality inspection started,4
+Ablauf2 100626,Empty transport departed from HBW to Drill,3
+Ablauf2 100626,Empty transport arrived at Drill from HBW,3
+Ablauf2 100626,Transport departed from Drill to DPS,3
+Ablauf2 100626,Transport arrived at DPS from Drill,3
+Ablauf2 100626,Transport departed from HBW to AIQS,3
+Ablauf2 100626,Transport arrived at AIQS from HBW,3
+Ablauf2 100626,FTS control state observed,2
+Ablauf2 100626,Transport departed from DPS to HBW,2
+Ablauf2 100626,Transport arrived at HBW from DPS,2
+Ablauf2 100626,Transport departed from DPS to AIQS,2
+Ablauf2 100626,Transport arrived at AIQS from DPS,2
+Ablauf2 100626,Transport departed from AIQS to HBW,2
+Ablauf2 100626,Transport arrived at HBW from AIQS,2
+Ablauf2 100626,Transport departed from Drill to HBW,1
+Ablauf2 100626,Transport arrived at HBW from Drill,1
+Ablauf2 100626,Transport departed from HBW to Mill,1
+Ablauf2 100626,Transport arrived at Mill from HBW,1
+Ablauf2 100626,Transport departed from HBW to Drill,1
+Ablauf2 100626,Transport arrived at Drill from HBW,1
+Ablauf2 100626,Empty transport departed from AIQS to HBW,1
+Ablauf2 100626,Empty transport arrived at HBW from AIQS,1
+Ablauf2 100626,Transport departed from DPS to Mill,1
+Ablauf2 100626,Transport arrived at Mill from DPS,1
+Ablauf2 100626,Empty transport departed from AIQS to Mill,1
+Ablauf2 100626,Empty transport arrived at Mill from AIQS,1
+Ablauf2 100626,Transport departed from Mill to DPS,1
+Ablauf2 100626,Transport arrived at DPS from Mill,1

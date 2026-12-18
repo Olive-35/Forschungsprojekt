@@ -1,0 +1,2 @@
+﻿recording,order_id,workpiece_id,workpiece_type,variant,variant_length
+test2 allgemein 230326,292b5687-6c01-4488-a325-be2de25475a8,workpiece:test2%20allgemein%20230326:045c26aad87280,WHITE,Order created: Introduce a raw workpiece into the factory at the DPS -> Raw workpiece delivered to the FTS at the DPS -> Transport departed from DPS to HBW -> Transport arrived at HBW from DPS -> Order created: Store the workpiece in the HBW -> Workpiece stored in the HBW,6

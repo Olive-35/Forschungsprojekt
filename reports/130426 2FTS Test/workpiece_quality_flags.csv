@@ -1,0 +1,6 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+130426 2FTS Test,workpiece:130426%202FTS%20Test:045c26aad87280,35,33,True,True,False,False,0,0,True,clean
+130426 2FTS Test,workpiece:130426%202FTS%20Test:041b68ca341291,24,24,True,True,False,False,0,0,True,clean
+130426 2FTS Test,workpiece:130426%202FTS%20Test:045b27aad87280,20,20,True,True,False,False,0,0,True,clean
+130426 2FTS Test,workpiece:130426%202FTS%20Test:04e826aad87280,5,5,False,False,False,False,0,0,False,degraded
+130426 2FTS Test,workpiece:130426%202FTS%20Test:048926aad87280,4,4,False,False,False,False,0,0,False,degraded

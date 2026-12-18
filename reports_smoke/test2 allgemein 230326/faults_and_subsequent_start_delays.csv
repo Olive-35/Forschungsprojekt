@@ -1,0 +1,5 @@
+﻿recording,event_id,time,activity,resource,fault_kind,workpiece_id,next_start_event_id,seconds_until_next_start
+test2 allgemein 230326,event:test2%20allgemein%20230326:00000009,2026-03-23 10:41:18.838877+00:00,Module control state observed,SVR4H92774,module fault,,,
+test2 allgemein 230326,event:test2%20allgemein%20230326:00000100,2026-03-23 10:44:49.001000+00:00,Module control state changed,SVR4H92774,module fault,,,
+test2 allgemein 230326,event:test2%20allgemein%20230326:00000120,2026-03-23 10:45:05.575000+00:00,Module control state changed,SVR4H92774,module fault,,,
+test2 allgemein 230326,event:test2%20allgemein%20230326:00000132,2026-03-23 10:45:24.420000+00:00,Module control state changed,SVR4H92774,module fault,,,

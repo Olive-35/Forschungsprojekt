@@ -1,0 +1,3 @@
+﻿topic,previous_line,current_line,previous_event_time,current_event_time,backwards_seconds
+ccu/order/request,5476,5496,2026-08-12 08:33:03.477+00:00,2026-08-12 08:33:00.190+00:00,3.287
+ccu/order/response,5485,5503,2026-08-12 08:33:03.477+00:00,2026-08-12 08:33:00.190+00:00,3.287

@@ -1,0 +1,17 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.064085
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A4,Transport departed from HBW to DPS,loaded,2,True,HBW,DPS,2,9.516068
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A5,Transport departed from DPS to Drill,loaded,2,True,DPS,Drill,2,14.069252
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A6,Transport departed from Drill to HBW,loaded,1,False,Drill,HBW,3,15.641478
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A7,Empty transport departed from HBW to Drill,empty,1,False,HBW,Drill,3,18.270725
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A8,Transport departed from Drill to DPS,loaded,2,True,Drill,DPS,2,11.958635
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A9,Transport departed from DPS to HBW,loaded,3,True,DPS,HBW,2,10.129287
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A10,Transport departed from HBW to Mill,loaded,3,True,HBW,Mill,1,8.522447
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A11,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,8.182497
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A12,Transport departed from HBW to Drill,loaded,1,False,HBW,Drill,3,17.687284
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A13,Empty transport departed from Drill to Mill,empty,1,False,Drill,Mill,3,18.275947
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A14,Transport departed from Mill to Drill,loaded,2,True,Mill,Drill,3,19.398782
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A15,Transport departed from Drill to AIQS,loaded,2,True,Drill,AIQS,2,12.491018
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A16,Transport departed from AIQS to Mill,loaded,1,False,AIQS,Mill,2,11.887089
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A17,Transport departed from Mill to HBW,loaded,2,True,Mill,HBW,1,8.67382
+Ablauf 100926,transporttrip:Ablauf%20100926:ylK4%3A18,Transport departed from HBW to Mill,loaded,2,True,HBW,Mill,1,10.852307

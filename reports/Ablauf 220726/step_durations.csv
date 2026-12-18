@@ -1,0 +1,3 @@
+﻿recording,workpiece_id,order_id,resource,step,start_event_id,end_event_id,start_time,end_time,duration_seconds
+Ablauf 220726,workpiece:Ablauf%20220726:049627aad87280,8b679400-df59-4b2d-86ad-9fc67d96333b,SVR4H88474,Milling,event:Ablauf%20220726:00000249,event:Ablauf%20220726:00000289,2026-07-22 09:10:39.130+00:00,2026-07-22 09:10:49.086000+00:00,9.956
+Ablauf 220726,workpiece:Ablauf%20220726:049627aad87280,8b679400-df59-4b2d-86ad-9fc67d96333b,SVR4H77011,Quality inspection,event:Ablauf%20220726:00000488,event:Ablauf%20220726:00000518,2026-07-22 09:13:01.893+00:00,2026-07-22 09:13:09.525802+00:00,7.632802

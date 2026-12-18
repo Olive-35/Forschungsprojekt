@@ -1,0 +1,4 @@
+﻿recording,target_step,baseline,n_scored,MAE_seconds,MedAE_seconds,evaluation
+Ablauf3 030726,Transport departed from DPS to Unknown,global_median_LOORO,0,,,leave-one-recording-out
+Ablauf3 030726,Transport departed from DPS to Unknown,workpiece_type_median_LOORO,0,,,leave-one-recording-out
+Ablauf3 030726,Transport departed from DPS to Unknown,recording_median_in_sample,4,33.317850750000005,33.3037015,in-sample descriptive only

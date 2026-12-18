@@ -1,0 +1,10 @@
+﻿recording,workpiece_id,process_event_count,distinct_activities,has_start,has_end,left_censored,right_censored,starts_without_end,ends_without_start,complete_step_chain,quality_flag
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:048eb37adb7281,33,29,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:04e826aad87280,55,45,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:048127aad87280,38,34,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:04fe8eca341290,51,42,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:04c726aad87280,51,48,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:048926aad87280,54,42,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:045227aad87280,26,25,True,True,False,False,0,0,True,clean
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:047f26aad87280,12,11,False,False,False,False,0,0,False,degraded
+1. Ablauf 100626,workpiece:1.%20Ablauf%20100626:049627aad87280,10,10,False,False,False,False,0,0,False,degraded

@@ -1,0 +1,2 @@
+﻿recording,trip_id,trip_label,trip_load,workpiece_association_count,multi_workpiece_trip,origin,destination,route_node_count,duration_seconds
+test2 allgemein 230326,transporttrip:test2%20allgemein%20230326:ylK4%3A2,Transport departed from DPS to HBW,loaded,1,False,DPS,HBW,2,10.354647

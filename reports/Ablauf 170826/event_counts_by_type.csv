@@ -1,0 +1,43 @@
+﻿recording,event_type,count
+Ablauf 170826,FTS action state changed,86
+Ablauf 170826,Production step state changed,76
+Ablauf 170826,FTS control state changed,47
+Ablauf 170826,Resource availability changed,47
+Ablauf 170826,Module action state changed,37
+Ablauf 170826,Module control state changed,25
+Ablauf 170826,Control queue snapshot,25
+Ablauf 170826,Inventory snapshot observed,16
+Ablauf 170826,Storage slot state observed,9
+Ablauf 170826,Resource availability observed,8
+Ablauf 170826,Order control state changed,8
+Ablauf 170826,Resource connection state observed,7
+Ablauf 170826,Order requested,6
+Ablauf 170826,Module control state observed,5
+Ablauf 170826,Storage slot state changed,5
+Ablauf 170826,Order created: Read or write the workpiece NFC data,4
+Ablauf 170826,Order created: Introduce a raw workpiece into the factory at the DPS,3
+Ablauf 170826,Raw workpiece delivered to the FTS at the DPS,3
+Ablauf 170826,Order created: Read the workpiece color,3
+Ablauf 170826,FTS control state observed,2
+Ablauf 170826,Order created: Store the workpiece in the HBW,2
+Ablauf 170826,Workpiece stored in the HBW,2
+Ablauf 170826,Transport departed from DPS to HBW,1
+Ablauf 170826,Transport arrived at HBW from DPS,1
+Ablauf 170826,Order created: Retrieve the workpiece from the HBW,1
+Ablauf 170826,Workpiece retrieved from the HBW,1
+Ablauf 170826,Transport departed from HBW to DPS,1
+Ablauf 170826,Transport arrived at DPS from HBW,1
+Ablauf 170826,Transport departed from DPS to Drill,1
+Ablauf 170826,Transport arrived at Drill from DPS,1
+Ablauf 170826,Order created: Receive the workpiece at the drilling station,1
+Ablauf 170826,Drilling started,1
+Ablauf 170826,Order created: Drill the workpiece,1
+Ablauf 170826,Transport departed from Drill to HBW,1
+Ablauf 170826,Drilling completed,1
+Ablauf 170826,Transport arrived at HBW from Drill,1
+Ablauf 170826,Empty transport departed from HBW to Drill,1
+Ablauf 170826,Empty transport arrived at Drill from HBW,1
+Ablauf 170826,Order created: Return the workpiece from the drilling station to the FTS,1
+Ablauf 170826,Workpiece picked up by the FTS after drilling,1
+Ablauf 170826,Transport departed from Drill to DPS,1
+Ablauf 170826,Transport arrived at DPS from Drill,1
